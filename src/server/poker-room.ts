@@ -273,11 +273,15 @@ export class PokerRooms {
     const h = t.hand;
     const mySeat = t.seats.findIndex((s) => s?.kind === 'human' && s.id === userId);
     const complete = h?.phase === 'complete';
+    // once the completed hand is no longer shown and no new hand could start, the table is waiting:
+    // nothing of the previous hand (pot, board, commitments) is in play any more (its result stays in lastHand)
+    const waiting = !h || (complete && st.idle);
+    const live = waiting ? undefined : h;
     const shown = new Map<number, [Card, Card]>();
     if (complete && h?.result) h.result.showdown.forEach((s) => shown.set(s.seat, s.holeCards));
     const seats = t.seats.map((s, i) => {
       if (!s) return { seat: i, occupant: null };
-      const hp = h ? player(h, i) : undefined;
+      const hp = live ? player(live, i) : undefined;
       const hpCur = hp && hp.id === s.id ? hp : undefined;
       const member = s.kind === 'human' ? room.members.find((m) => m.userId === s.id) : undefined;
       return {
@@ -310,15 +314,15 @@ export class PokerRooms {
         }
       : null;
     return {
-      phase: !h || (complete && st.idle) ? 'waiting' : complete ? 'hand-complete' : h.phase,
+      phase: waiting ? 'waiting' : complete ? 'hand-complete' : h.phase,
       handNumber: t.handNumber,
       smallBlind: SMALL_BLIND,
       bigBlind: BIG_BLIND,
       handCap: HAND_CAP,
       buttonSeat: t.button,
       toActSeat: h && !complete ? h.toAct : null,
-      board: h ? [...h.board] : [],
-      pots: h ? computePots(h) : [],
+      board: live ? [...live.board] : [],
+      pots: live ? computePots(live) : [],
       seats,
       mySeat: mySeat >= 0 ? mySeat : null,
       myOptions: opts,

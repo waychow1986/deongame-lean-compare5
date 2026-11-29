@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { fmtInt } from '../api';
 import type { RoomView } from './Room';
+import { joinsNextHand } from '../seat-status';
 
 type Card = string;
 interface Occupant {
@@ -143,7 +144,7 @@ export function PokerView({ poker, act }: { view: RoomView; poker: PokerState; a
                         {occ.allIn && <span className="flag hot">全下</span>}
                         {!occ.connected && <span className="offline-tag">已断线</span>}
                         {occ.leavingAfterHand && <span className="flag">本手结束后移出</span>}
-                        {!occ.inHand && betting && !occ.leavingAfterHand && <span className="flag">下一手加入</span>}
+                        {joinsNextHand(occ, betting) && <span className="flag">下一手加入</span>}
                         {isTurn && <span className="flag turn">行动中</span>}
                       </div>
                       {occ.kind === 'bot' && !occ.leavingAfterHand && (

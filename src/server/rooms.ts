@@ -33,6 +33,8 @@ export interface ChessRoomState {
   game: ChessGame | null;
   /** userId per colour; 'ai' for computer */
   colors: Record<Color, string | null>;
+  /** usernames per colour captured at game start, so a player who leaves is still shown by name */
+  names: Record<Color, string | null>;
   ready: Set<string>;
   drawOffer: Color | null;
   result: (ChessResult & { settled: boolean; ratingChanges: RatingChange[] }) | null;
@@ -145,7 +147,7 @@ export class RoomManager {
     const room: Room = { id: roomId(), game, mode: game === 'poker' ? 'online' : mode, hostName: username, members: [], version: 1 };
     room.members.push(this.newMember(userId, username));
     if (game === 'chess') {
-      room.chess = { status: 'waiting', game: null, colors: { red: null, black: null }, ready: new Set(), drawOffer: null, result: null };
+      room.chess = { status: 'waiting', game: null, colors: { red: null, black: null }, names: { red: null, black: null }, ready: new Set(), drawOffer: null, result: null };
       if (room.mode === 'ai') this.startChess(room, userId);
     }
     this.rooms.set(room.id, room);
@@ -257,6 +259,8 @@ export class RoomManager {
       const flip = randomInt(2) === 0;
       c.colors = flip ? { red: firstUserId, black: secondUserId! } : { red: secondUserId!, black: firstUserId };
     }
+    const nameOf = (id: string | null) => (id === 'ai' ? '电脑' : (room.members.find((m) => m.userId === id)?.username ?? null));
+    c.names = { red: nameOf(c.colors.red), black: nameOf(c.colors.black) };
     c.game = newGame();
     c.status = 'playing';
     c.ready.clear();

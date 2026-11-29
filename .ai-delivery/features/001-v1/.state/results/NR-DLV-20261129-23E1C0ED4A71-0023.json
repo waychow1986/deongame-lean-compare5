@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S13",
+  "result": "done",
+  "summary": "根因：房间状态视图与界面状态标签没有区分“已离开 / 断线保留 / 等待玩家”——象棋离开者被移出成员后视图取不到用户名并按 connected=false 显示“已断线”（TS-53），德州进入等待玩家后视图仍输出上一手的底池、公共牌与本手投入（TS-56 f），“下一手加入”未排除断线中的真人（TS-56 e）；已修复：开局记录双方用户名并新增 left 字段显示“已离开”，等待阶段清空上一手的桌面数据，断线座位不显示“下一手加入”；复现测试（tests/integration/display-state.test.ts 2 条、tests/unit/seat-status.test.ts 中 2 条）修改前 4 条均以所报症状失败、修改后全部通过；实际运行了全量 npm run test:unit（32 条通过，约 1 秒）、全量 npm run test:integration（23 条通过，约 6 秒）以及 typecheck、lint、build（均通过）；未新增或改动端到端用例，既有端到端用例（functionalTests）未在会话中运行，由平台在准备测试环境时执行；“已离开”标签文字为按现有约定自定的显示，已记入实现报告。",
+  "asks": [],
+  "outputs": [
+    "src/server/rooms.ts",
+    "src/server/views.ts",
+    "src/server/poker-room.ts",
+    "src/web/seat-status.ts",
+    "src/web/pages/Chess.tsx",
+    "src/web/pages/Poker.tsx",
+    "tests/integration/display-state.test.ts",
+    "tests/unit/seat-status.test.ts",
+    ".ai-delivery/features/001-v1/reports/implementation.md"
+  ]
+}

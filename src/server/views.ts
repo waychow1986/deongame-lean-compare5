@@ -5,20 +5,22 @@ import type { Room, RoomManager } from './rooms.js';
 export function chessView(rm: RoomManager, room: Room, userId: string) {
   const c = room.chess!;
   const g = c.game;
-  const nameOf = (id: string | null) => (id === 'ai' ? '电脑' : (room.members.find((m) => m.userId === id)?.username ?? null));
   const memberOf = (id: string | null) => room.members.find((m) => m.userId === id);
   let players;
   if (c.status === 'waiting' && room.mode === 'online') {
-    players = room.members.map((m) => ({ username: m.username, isAI: false, color: null, ready: c.ready.has(m.userId), connected: m.connected }));
+    players = room.members.map((m) => ({ username: m.username, isAI: false, color: null, ready: c.ready.has(m.userId), connected: m.connected, left: false }));
   } else {
     players = (['red', 'black'] as const).map((color) => {
       const id = c.colors[color];
+      const member = memberOf(id);
       return {
-        username: nameOf(id),
+        username: id === 'ai' ? '电脑' : (member?.username ?? c.names[color]),
         isAI: id === 'ai',
         color,
         ready: id === 'ai' || (id ? c.ready.has(id) : false),
-        connected: id === 'ai' ? true : (memberOf(id)?.connected ?? false),
+        connected: id === 'ai' ? true : (member?.connected ?? false),
+        // the player left the room (FR-071), as opposed to being kept while disconnected (FR-073)
+        left: id !== null && id !== 'ai' && !member,
       };
     });
   }

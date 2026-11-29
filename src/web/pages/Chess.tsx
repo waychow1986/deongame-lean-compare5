@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { RoomView } from './Room';
+import { chessPlayerTag } from '../seat-status';
 
 type Color = 'red' | 'black';
 type PieceType = 'king' | 'advisor' | 'elephant' | 'horse' | 'chariot' | 'cannon' | 'soldier';
@@ -12,7 +13,7 @@ interface BoardPiece {
 }
 export interface ChessState {
   status: 'waiting' | 'playing' | 'finished';
-  players: { username: string | null; isAI: boolean; color: Color | null; ready: boolean; connected: boolean }[];
+  players: { username: string | null; isAI: boolean; color: Color | null; ready: boolean; connected: boolean; left: boolean }[];
   myColor: Color | null;
   turn: Color | null;
   inCheck: Color | null;
@@ -221,7 +222,7 @@ function PlayerBar({ p, turn, status, me }: { p?: ChessState['players'][number];
       {p.isAI && <span className="tag">电脑</span>}
       {me && <span className="tag">我</span>}
       {p.color && <span className="muted">{SIDE[p.color]}</span>}
-      {!p.connected && <span className="offline-tag">已断线</span>}
+      {chessPlayerTag(p) && <span className="offline-tag">{chessPlayerTag(p)}</span>}
       {status === 'waiting' && <span className={`tag ${p.ready ? 'ok' : ''}`}>{p.ready ? '已准备' : '未准备'}</span>}
       {active && <span className="thinking">行棋中</span>}
     </div>
