@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S9",
+  "result": "done",
+  "summary": "已处理 S10 退回的 4 项：最后一名真人在手牌中离开、仍有两名以上电脑在手时，房间关闭前立即把这一手打完并结算，离开者的投入计入余额（复现测试修改前失败：余额 990，应为 490；修改后通过）；补了排行榜（排序、名次、同分同名次、50 项上限）、同意和棋（积分不变、和场与总场 +1）与三次重复判和的测试，临时改坏实现时三项都失败；实现报告补列“走子后提和失效”等自定事项。实测：lint、typecheck、build 通过，单元 26 项全部通过（约 0.4 秒），集成 21 项全部通过（约 6 秒）；本次没有新写或改动端到端用例，既有端到端用例未在会话里运行，交由平台准备测试环境时执行。",
+  "asks": [],
+  "outputs": [
+    "src/server/poker-room.ts",
+    "tests/integration/poker-rooms.test.ts",
+    "tests/integration/chess-rooms.test.ts",
+    "tests/unit/chess-engine.test.ts",
+    ".ai-delivery/features/001-v1/reports/implementation.md"
+  ]
+}

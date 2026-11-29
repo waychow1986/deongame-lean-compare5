@@ -64,8 +64,38 @@ export class PokerRooms {
       if (room.game === 'poker') {
         const st = this.state(room);
         if (st.botTimer) clearTimeout(st.botTimer);
+        st.botTimer = null;
+        this.finishAbandonedHand(room);
       }
     };
+  }
+
+  /**
+   * The last human left while bots are still in the hand (FR-072): play the hand out with
+   * bot decisions right away so it settles and every human's committed chips are charged.
+   */
+  private finishAbandonedHand(room: Room) {
+    const st = this.state(room);
+    const h = st.table.hand;
+    if (!h || h.phase === 'complete' || st.done) return;
+    const complete = () => h.phase === 'complete'; // re-read: act() mutates the phase
+    try {
+      for (let i = 0; i < 1000 && !complete() && h.toAct !== null; i++) {
+        const seat = h.toAct;
+        const d = botDecision(h, seat, st.raisedStreets);
+        act(h, seat, d.type, d.amount);
+      }
+    } catch (e) {
+      this.hooks.onError('关闭房间时结束手牌失败', e, room.id);
+    }
+    if (complete()) {
+      this.onComplete(room);
+      return;
+    }
+    // Fallback: the hand could not be played out; humans have all folded, so they lose what they put in.
+    st.done = true;
+    const deltas = h.players.filter((p) => p.kind === 'human' && p.committedHand > 0).map((p) => ({ userId: p.id, delta: -p.committedHand }));
+    if (deltas.length) this.hooks.settle(deltas).catch((e) => this.hooks.onError('结算写库失败', e, room.id));
   }
 
   start() {

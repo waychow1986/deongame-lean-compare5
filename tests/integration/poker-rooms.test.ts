@@ -99,6 +99,36 @@ describe('texas hold\'em rooms (AC-3, AC-13, AC-14, AC-17, AC-19, AC-20)', () =>
     await a.post(`/api/rooms/${id}/leave`);
   });
 
+  it('last human leaving mid-hand with two bots still in: the hand is finished and the leaver is charged (AC-20, FR-072)', async () => {
+    const a = await registered(s.base);
+    const id = (await a.post('/api/rooms', { game: 'poker' })).body.roomId;
+    const delay = s.poker.botDelayMs;
+    s.poker.botDelayMs = 60_000; // bots must not act before the human leaves
+    try {
+      // hand 1: heads-up a (button/SB, acts first) vs bot; a folds at once
+      await a.post(`/api/test/rooms/${id}/poker/next-hand`, { buttonSeat: 0 }, hook);
+      await a.post(`/api/rooms/${id}/poker/bots`, { seat: 1 });
+      await a.post(`/api/rooms/${id}/poker/bots`, { seat: 2 });
+      await a.post(`/api/test/rooms/${id}/poker/next-hand`, { buttonSeat: 0 }, hook);
+      expect((await a.get(`/api/rooms/${id}/state`)).body.poker.toActSeat).toBe(0);
+      await a.post(`/api/rooms/${id}/poker/action`, { type: 'fold' });
+      await waitFor(async () => (await a.get(`/api/rooms/${id}/state`)).body.poker.lastHand?.settled);
+      const before = (await a.get('/api/me')).body.user.pokerBalance;
+      // hand 2: three-handed, a is button and first to act preflop
+      const p = await waitFor(async () => {
+        const v = (await a.get(`/api/rooms/${id}/state`)).body.poker;
+        return v.handNumber === 2 && v.phase === 'preflop' && v.toActSeat === 0 && v;
+      });
+      expect(p.seats.filter((x: Seat) => x.occupant?.inHand)).toHaveLength(3);
+      expect((await a.post(`/api/rooms/${id}/poker/action`, { type: 'raise', amount: 500 })).status).toBe(200);
+      expect((await a.post(`/api/rooms/${id}/leave`)).status).toBe(204);
+      await waitFor(async () => (await a.get('/api/me')).body.user.pokerBalance === before - 500, 3000).catch(() => undefined);
+      expect((await a.get('/api/me')).body.user.pokerBalance).toBe(before - 500);
+    } finally {
+      s.poker.botDelayMs = delay;
+    }
+  });
+
   it('room with 9 occupied seats shows full and rejects joins', async () => {
     const a = await registered(s.base);
     const b = await registered(s.base);

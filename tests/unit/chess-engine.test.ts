@@ -138,6 +138,27 @@ describe('check and termination (AC-11, FR-028, FR-035)', () => {
     expect(allLegalMoves(g.board, 'black')).toHaveLength(0);
     expect(g.result).toEqual({ winner: 'red', reason: 'stalemate' });
   });
+  it('threefold repetition without checks is a draw', () => {
+    const g = newGame(board([
+      { x: 3, y: 0, color: 'red', type: 'king' },
+      { x: 0, y: 5, color: 'red', type: 'chariot' },
+      { x: 5, y: 9, color: 'black', type: 'king' },
+      { x: 8, y: 8, color: 'black', type: 'chariot' },
+    ]));
+    setPosition(g, g.board, 'red');
+    const seq: [Color, number, number, number, number][] = [
+      ['red', 0, 5, 1, 5], ['black', 8, 8, 7, 8], ['red', 1, 5, 0, 5], ['black', 7, 8, 8, 8],
+      ['red', 0, 5, 1, 5], ['black', 8, 8, 7, 8], ['red', 1, 5, 0, 5], ['black', 7, 8, 8, 8],
+      ['red', 0, 5, 1, 5], ['black', 8, 8, 7, 8], ['red', 1, 5, 0, 5], ['black', 7, 8, 8, 8],
+    ];
+    for (const [c, a, b, x, y] of seq) {
+      if (g.result) break;
+      const r = makeMove(g, c, { x: a, y: b }, { x, y });
+      expect(r.ok, `${c} ${a},${b}->${x},${y}`).toBe(true);
+      expect(inCheck(g.board, 'red') || inCheck(g.board, 'black')).toBe(false);
+    }
+    expect(g.result).toEqual({ winner: null, reason: 'repetition' });
+  });
   it('perpetual check loses on third repetition', () => {
     const g = newGame(board([
       { x: 3, y: 0, color: 'red', type: 'king' },

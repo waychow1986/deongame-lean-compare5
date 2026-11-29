@@ -127,6 +127,49 @@ describe('online blind chess (AC-4, AC-6, AC-7, AC-9, AC-11, AC-12, AC-17)', () 
     await black.post(`/api/rooms/${id}/leave`);
   });
 
+  it('agreed draw: ratings unchanged, draws and total +1 for both (AC-12, AC-18)', async () => {
+    const { red, black, id } = await onlineGame();
+    const before = await Promise.all([red, black].map(async (u) => (await u.get('/api/me')).body.user));
+    expect((await red.post(`/api/rooms/${id}/chess/draw-offer`)).status).toBe(200);
+    expect((await black.post(`/api/rooms/${id}/chess/draw-response`, { accept: true })).status).toBe(200);
+    const res = await waitFor(async () => {
+      const v = (await red.get(`/api/rooms/${id}/state`)).body.chess;
+      return v.result?.settled && v.result;
+    });
+    expect(res).toMatchObject({ winner: null, reason: 'agreed-draw' });
+    for (const [i, u] of [red, black].entries()) {
+      const me = (await u.get('/api/me')).body.user;
+      expect(me.chessRating).toBe(before[i].chessRating);
+      expect(me.chessStats).toEqual({ ...before[i].chessStats, draws: before[i].chessStats.draws + 1, total: before[i].chessStats.total + 1 });
+      expect(res.ratingChanges.find((r: { username: string }) => r.username === u.username)).toMatchObject({ delta: 0 });
+    }
+    await red.post(`/api/rooms/${id}/leave`);
+    await black.post(`/api/rooms/${id}/leave`);
+  });
+
+  it('leaderboard: highest rating first, equal ratings share a rank, at most 50 entries (AC-18)', async () => {
+    const users = [];
+    for (let i = 0; i < 4; i++) users.push(await registered(s.base, 'l'));
+    // own users far above every other test user so they occupy the top ranks
+    const ratings = [900_300, 900_200, 900_200, 900_100];
+    for (const [i, u] of users.entries()) await s.db.query('UPDATE users SET chess_rating = $1 WHERE username = $2', [ratings[i], u.username]);
+    // enough other users to exceed 50 entries
+    const others = await s.db.query<{ n: string }>('SELECT count(*) AS n FROM users');
+    for (let i = Number(others.rows[0].n); i < 55; i++) await registered(s.base, 'f');
+    const lb = (await users[0].get('/api/leaderboard')).body.entries;
+    expect(lb).toHaveLength(50);
+    const top = lb.slice(0, 4);
+    expect(top[0]).toEqual({ rank: 1, username: users[0].username, chessRating: 900_300 });
+    expect(top.slice(1, 3).map((e: { username: string }) => e.username).sort()).toEqual([users[1].username, users[2].username].sort());
+    expect(top.slice(1, 3).map((e: { rank: number; chessRating: number }) => [e.rank, e.chessRating])).toEqual([[2, 900_200], [2, 900_200]]);
+    expect(top[3]).toEqual({ rank: 4, username: users[3].username, chessRating: 900_100 });
+    for (let i = 1; i < lb.length; i++) {
+      expect(lb[i].chessRating).toBeLessThanOrEqual(lb[i - 1].chessRating);
+      expect(lb[i].rank).toBe(lb[i].chessRating === lb[i - 1].chessRating ? lb[i - 1].rank : i + 1);
+    }
+    for (const u of users) await s.db.query('UPDATE users SET chess_rating = 1000 WHERE username = $1', [u.username]);
+  });
+
   it('resign, draw offer and leaving during a game', async () => {
     const { red, black, id } = await onlineGame();
     await red.post(`/api/rooms/${id}/chess/draw-offer`);
