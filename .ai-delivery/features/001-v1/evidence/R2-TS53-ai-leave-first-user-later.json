@@ -1,0 +1,18 @@
+{
+  "readAt": "2026-11-29T13:12:03.357Z",
+  "me": {
+    "user": {
+      "id": "199",
+      "username": "tmzbibutyu",
+      "chessRating": 990,
+      "pokerBalance": 1000,
+      "chessStats": {
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "total": 1
+      }
+    },
+    "currentRoomId": null
+  }
+}

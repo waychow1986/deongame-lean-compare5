@@ -1,0 +1,56 @@
+{
+  "room": "sgc6465l9v",
+  "users": {
+    "red": "txjt52i0t8",
+    "black": "t7cexwse0h"
+  },
+  "hook": {
+    "status": 200,
+    "body": "{\"ok\":true}"
+  },
+  "redResult": "红方胜\n\n将死\n\ntxjt52i0t8 1000 → 1010（+10）\nt7cexwse0h 1000 → 990（-10）\n\n点“开始”可以再来一局。",
+  "blackResult": "红方胜\n\n将死\n\ntxjt52i0t8 1000 → 1010（+10）\nt7cexwse0h 1000 → 990（-10）\n\n点“开始”可以再来一局。",
+  "result": {
+    "winner": "red",
+    "reason": "checkmate",
+    "settled": true,
+    "ratingChanges": [
+      {
+        "username": "txjt52i0t8",
+        "before": 1000,
+        "after": 1010,
+        "delta": 10
+      },
+      {
+        "username": "t7cexwse0h",
+        "before": 1000,
+        "after": 990,
+        "delta": -10
+      }
+    ]
+  },
+  "meRed": {
+    "id": "218",
+    "username": "txjt52i0t8",
+    "chessRating": 1010,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "total": 1
+    }
+  },
+  "meBlack": {
+    "id": "219",
+    "username": "t7cexwse0h",
+    "chessRating": 990,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "total": 1
+    }
+  }
+}
