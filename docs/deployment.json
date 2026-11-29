@@ -17,25 +17,23 @@
     "errorLogRules": [
       {
         "name": "app-error-log",
-        "structured": {
-          "field": "level",
-          "values": [
-            "error",
-            "fatal"
-          ],
-          "messageField": "msg"
-        },
+        "kind": "structured",
+        "field": "level",
+        "values": [
+          "error",
+          "fatal"
+        ],
+        "messageField": "msg",
         "severity": "high"
       },
       {
         "name": "app-warn-burst",
-        "structured": {
-          "field": "level",
-          "values": [
-            "warn"
-          ],
-          "messageField": "msg"
-        },
+        "kind": "structured",
+        "field": "level",
+        "values": [
+          "warn"
+        ],
+        "messageField": "msg",
         "severity": "low",
         "threshold": {
           "windowMinutes": 10,
@@ -44,6 +42,7 @@
       },
       {
         "name": "node-uncaught-error",
+        "kind": "pattern",
         "pattern": "^(?<message>[A-Za-z]*Error(?: \\[[A-Z_]+\\])?: .+)$",
         "severity": "high"
       }

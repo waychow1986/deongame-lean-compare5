@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S7",
+  "result": "done",
+  "summary": "按部署声明校验结果修订 docs/deployment.json 的 operations.errorLogRules：每条规则加 kind（structured / pattern），structured 规则的 field、values、messageField 平铺到规则对象上，规则含义不变；design.md 中对应描述同步更正，其余技术方案不变。",
+  "asks": [],
+  "outputs": [
+    "docs/deployment.json",
+    ".ai-delivery/features/001-v1/design.md",
+    ".ai-delivery/features/001-v1/.state/results/NR-DLV-20261129-23E1C0ED4A71-0006.json"
+  ]
+}

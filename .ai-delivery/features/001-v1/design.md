@@ -418,10 +418,10 @@ npm 脚本（开发者命令引用）：`lint`（ESLint）、`typecheck`（`tsc 
 
 - **配置来源**：`AIDH_DEP_POSTGRES_ADDRESS`（`主机:端口`）、`_DATABASE`、`_USERNAME`、`_PASSWORD`、`_SSLMODE`（`disable` | `require`；`require` 时 `pg` 用 TLS 且不校验证书链，适配托管实例的常见设置）；`AIDH_SECRET_TEST_HOOKS_TOKEN`（可选，存在时开启造数入口）；`PORT`（默认 8080）；`DEONGAME_DB_SCHEMA`（默认 `public`）。缺少数据库变量时启动失败并写 `fatal` 日志（不含取值）。
 - **日志**：单行 JSON（TD-16），字段 `level`（`info`/`warn`/`error`/`fatal`）、`time`、`msg`、可选 `reqId`、`userId`、`roomId`、`err`（类型与堆栈，不含请求数据）。`error`：未处理异常、结算写库最终失败、数据库连接失败；`warn`：结算重试、数据库查询慢于 1 秒；`fatal`：启动失败。
-- **错误日志识别规则**（`docs/deployment.json` 的 `operations.errorLogRules`）：
-  - `app-error-log`：`structured`，字段 `level` 取值 `error`、`fatal`，消息字段 `msg`，严重度 high，出现一次即报告。
-  - `app-warn-burst`：`structured`，字段 `level` 取值 `warn`，10 分钟内 20 次才报告，严重度 low。
-  - `node-uncaught-error`：`pattern`，匹配 Node 在 pino 之外直接打印到标准错误的未捕获异常首行（如 `TypeError: ...`），严重度 high。
+- **错误日志识别规则**（`docs/deployment.json` 的 `operations.errorLogRules`）：每条规则以 `kind` 区分写法，字段平铺在规则对象上（修订：按平台部署声明校验结果更正了规则结构）。
+  - `app-error-log`：`kind: "structured"`，字段 `level` 取值 `error`、`fatal`，消息字段 `msg`，严重度 high，出现一次即报告。
+  - `app-warn-burst`：`kind: "structured"`，字段 `level` 取值 `warn`，10 分钟内 20 次才报告，严重度 low。
+  - `node-uncaught-error`：`kind: "pattern"`，`pattern` 匹配 Node 在 pino 之外直接打印到标准错误的未捕获异常首行（如 `TypeError: ...`），严重度 high。
 
 ## SLO、限制、扩缩容、重试与恢复
 
