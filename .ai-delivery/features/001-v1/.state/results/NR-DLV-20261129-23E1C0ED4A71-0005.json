@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S7",
+  "result": "done",
+  "summary": "技术方案：单个 Node.js 22/TypeScript（Fastify 5 + React/Vite）单实例服务，账号数据存 PostgreSQL（平台容器），房间与对局在内存、服务端规则引擎与按观看者投影保证暗子与底牌不下发，浏览器以 1 秒轮询同步；给出字段级接口契约、数据模型、可测性约定（含仅测试环境开放的造数入口）、依赖声明与探测脚本、部署声明与错误日志规则；一项待验证假设（Playwright 浏览器版本）附后备做法，无需人决定的事项。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/design.md",
+    ".ai-delivery/features/001-v1/runtime/deployment.json",
+    "docs/dependencies.json",
+    "docs/deployment.json",
+    "scripts/probes/postgres.sh",
+    ".ai-delivery/features/001-v1/.state/results/NR-DLV-20261129-23E1C0ED4A71-0005.json"
+  ]
+}

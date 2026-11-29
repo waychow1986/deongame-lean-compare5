@@ -1,0 +1,95 @@
+{
+  "xFolded": true,
+  "stallPhase": "flop",
+  "e_handWhileDisc": {
+    "hn": 3,
+    "xSeat": {
+      "kind": "human",
+      "username": "tlkwzc5osf",
+      "balance": 970,
+      "connected": false,
+      "leavingAfterHand": false,
+      "inHand": false,
+      "folded": false,
+      "allIn": false,
+      "committedThisHand": 0,
+      "committedThisStreet": 0,
+      "holeCards": null
+    },
+    "inHandCount": 2
+  },
+  "e_ui": "tlkwzc5osf\n余额\n970\n本手投入\n0\n已断线\n下一手加入",
+  "e_afterReturn": {
+    "hn": 4,
+    "xInHand": true,
+    "connected": true
+  },
+  "f_samples": [
+    {
+      "t": "2026-11-29T12:58:46.968Z",
+      "api": true,
+      "ui": 1
+    },
+    {
+      "t": "2026-11-29T12:58:57.025Z",
+      "api": true,
+      "ui": 1
+    },
+    {
+      "t": "2026-11-29T12:59:07.070Z",
+      "api": true,
+      "ui": 1
+    },
+    {
+      "t": "2026-11-29T12:59:17.127Z",
+      "api": true,
+      "ui": 1
+    },
+    {
+      "t": "2026-11-29T12:59:27.170Z",
+      "api": true,
+      "ui": 1
+    },
+    {
+      "t": "2026-11-29T12:59:37.226Z",
+      "api": true,
+      "ui": 1
+    },
+    {
+      "t": "2026-11-29T12:59:47.271Z",
+      "api": true,
+      "ui": 1
+    }
+  ],
+  "f_url": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/v32wngawqy",
+  "f_back": {
+    "mySeat": 0,
+    "seatP": 0,
+    "phase": "waiting"
+  },
+  "t57": {
+    "folded": false,
+    "inHand": true,
+    "phase": "preflop",
+    "members": [
+      {
+        "username": "t60hgj36aj",
+        "connected": false
+      },
+      {
+        "username": "tb20irzzox",
+        "connected": true
+      }
+    ]
+  },
+  "t57_url": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/idec1h3mmk",
+  "t57_back": {
+    "mySeat": 0,
+    "phase": "preflop",
+    "folded": false,
+    "bal": [
+      1000,
+      1000
+    ]
+  }
+}

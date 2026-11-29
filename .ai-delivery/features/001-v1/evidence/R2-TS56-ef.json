@@ -1,0 +1,459 @@
+{
+  "e": {
+    "users": {
+      "X": "tgej31pam9",
+      "Z": "tukd6j8a0t"
+    },
+    "room": "ns46h9w0f1",
+    "addBot": 200,
+    "beforeFold": {
+      "phase": "preflop",
+      "hand": 2,
+      "toAct": 0,
+      "pots": [
+        {
+          "amount": 50,
+          "eligibleSeats": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "board": [],
+      "seats": [
+        {
+          "seat": 0,
+          "u": "tgej31pam9",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 10,
+          "bal": 1010
+        },
+        {
+          "seat": 1,
+          "u": "tukd6j8a0t",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 20,
+          "bal": 990
+        },
+        {
+          "seat": 2,
+          "u": "电脑 1",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 20,
+          "bal": 0
+        }
+      ]
+    },
+    "handOfDisconnect": 2,
+    "xFold": 200,
+    "nextHand": {
+      "phase": "preflop",
+      "hand": 3,
+      "toAct": 1,
+      "pots": [
+        {
+          "amount": 30,
+          "eligibleSeats": [
+            1,
+            2
+          ]
+        }
+      ],
+      "board": [],
+      "seats": [
+        {
+          "seat": 0,
+          "u": "tgej31pam9",
+          "conn": false,
+          "inHand": false,
+          "folded": false,
+          "c": 0,
+          "bal": 1000
+        },
+        {
+          "seat": 1,
+          "u": "tukd6j8a0t",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 10,
+          "bal": 950
+        },
+        {
+          "seat": 2,
+          "u": "电脑 1",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 20,
+          "bal": 50
+        }
+      ]
+    },
+    "zSeatXText": "tgej31pam9\n余额\n1,000\n本手投入\n0\n已断线",
+    "xBackUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/ns46h9w0f1",
+    "xBack": {
+      "phase": "preflop",
+      "hand": 3,
+      "toAct": 1,
+      "pots": [
+        {
+          "amount": 30,
+          "eligibleSeats": [
+            1,
+            2
+          ]
+        }
+      ],
+      "board": [],
+      "seats": [
+        {
+          "seat": 0,
+          "u": "tgej31pam9",
+          "conn": true,
+          "inHand": false,
+          "folded": false,
+          "c": 0,
+          "bal": 1000
+        },
+        {
+          "seat": 1,
+          "u": "tukd6j8a0t",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 10,
+          "bal": 950
+        },
+        {
+          "seat": 2,
+          "u": "电脑 1",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 20,
+          "bal": 50
+        }
+      ]
+    },
+    "xSeatOwnText": "tgej31pam9\n余额\n1,000\n本手投入\n0\n下一手加入",
+    "xPhaseText": "翻牌前",
+    "handAfterReturn": {
+      "phase": "preflop",
+      "hand": 4,
+      "toAct": 2,
+      "pots": [
+        {
+          "amount": 30,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [],
+      "seats": [
+        {
+          "seat": 0,
+          "u": "tgej31pam9",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 10,
+          "bal": 1000
+        },
+        {
+          "seat": 1,
+          "u": "tukd6j8a0t",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 20,
+          "bal": 940
+        },
+        {
+          "seat": 2,
+          "u": "电脑 1",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 0,
+          "bal": 60
+        }
+      ]
+    }
+  },
+  "f": {
+    "users": {
+      "P": "thg3jiypor",
+      "Q": "txr2a78g1k",
+      "R": "td71wm5ugh"
+    },
+    "room": "7hgw5xtrfz",
+    "pSeat": 0,
+    "atDisconnect": {
+      "phase": "preflop",
+      "hand": 2,
+      "toAct": 2,
+      "pots": [
+        {
+          "amount": 30,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [],
+      "seats": [
+        {
+          "seat": 0,
+          "u": "thg3jiypor",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 10,
+          "bal": 1010
+        },
+        {
+          "seat": 1,
+          "u": "txr2a78g1k",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 20,
+          "bal": 990
+        },
+        {
+          "seat": 2,
+          "u": "td71wm5ugh",
+          "conn": true,
+          "inHand": true,
+          "folded": false,
+          "c": 0,
+          "bal": 1000
+        }
+      ]
+    },
+    "qMembers": "thg3jiypor\n已断线\ntxr2a78g1k（我）\ntd71wm5ugh",
+    "qUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/",
+    "listChecks": [
+      {
+        "t": 0,
+        "api": {
+          "id": "7hgw5xtrfz",
+          "game": "poker",
+          "host": "thg3jiypor",
+          "members": [
+            "thg3jiypor"
+          ],
+          "playerCount": 1,
+          "capacity": 9,
+          "full": false,
+          "status": "waiting"
+        },
+        "uiHasHost": true
+      },
+      {
+        "t": 10,
+        "api": {
+          "id": "7hgw5xtrfz",
+          "game": "poker",
+          "host": "thg3jiypor",
+          "members": [
+            "thg3jiypor"
+          ],
+          "playerCount": 1,
+          "capacity": 9,
+          "full": false,
+          "status": "waiting"
+        },
+        "uiHasHost": true
+      },
+      {
+        "t": 20,
+        "api": {
+          "id": "7hgw5xtrfz",
+          "game": "poker",
+          "host": "thg3jiypor",
+          "members": [
+            "thg3jiypor"
+          ],
+          "playerCount": 1,
+          "capacity": 9,
+          "full": false,
+          "status": "waiting"
+        },
+        "uiHasHost": true
+      },
+      {
+        "t": 30,
+        "api": {
+          "id": "7hgw5xtrfz",
+          "game": "poker",
+          "host": "thg3jiypor",
+          "members": [
+            "thg3jiypor"
+          ],
+          "playerCount": 1,
+          "capacity": 9,
+          "full": false,
+          "status": "waiting"
+        },
+        "uiHasHost": true
+      },
+      {
+        "t": 40,
+        "api": {
+          "id": "7hgw5xtrfz",
+          "game": "poker",
+          "host": "thg3jiypor",
+          "members": [
+            "thg3jiypor"
+          ],
+          "playerCount": 1,
+          "capacity": 9,
+          "full": false,
+          "status": "waiting"
+        },
+        "uiHasHost": true
+      },
+      {
+        "t": 50,
+        "api": {
+          "id": "7hgw5xtrfz",
+          "game": "poker",
+          "host": "thg3jiypor",
+          "members": [
+            "thg3jiypor"
+          ],
+          "playerCount": 1,
+          "capacity": 9,
+          "full": false,
+          "status": "waiting"
+        },
+        "uiHasHost": true
+      },
+      {
+        "t": 60,
+        "api": {
+          "id": "7hgw5xtrfz",
+          "game": "poker",
+          "host": "thg3jiypor",
+          "members": [
+            "thg3jiypor"
+          ],
+          "playerCount": 1,
+          "capacity": 9,
+          "full": false,
+          "status": "waiting"
+        },
+        "uiHasHost": true
+      }
+    ],
+    "meQ": {
+      "id": "210",
+      "username": "txr2a78g1k",
+      "chessRating": 1000,
+      "pokerBalance": 970,
+      "chessStats": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "total": 0
+      }
+    },
+    "meR": {
+      "id": "211",
+      "username": "td71wm5ugh",
+      "chessRating": 1000,
+      "pokerBalance": 1000,
+      "chessStats": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "total": 0
+      }
+    },
+    "pBackUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/7hgw5xtrfz",
+    "pBack": {
+      "phase": "waiting",
+      "hand": 2,
+      "toAct": null,
+      "pots": [],
+      "board": [],
+      "seats": [
+        {
+          "seat": 0,
+          "u": "thg3jiypor",
+          "conn": true,
+          "inHand": false,
+          "folded": false,
+          "c": 0,
+          "bal": 1030
+        }
+      ]
+    },
+    "pBackLastHand": {
+      "handNumber": 2,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "thg3jiypor",
+          "amount": 30,
+          "handRank": null
+        }
+      ],
+      "showdown": [],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thg3jiypor",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": null,
+          "username": "txr2a78g1k",
+          "kind": "human",
+          "delta": -20
+        },
+        {
+          "seat": null,
+          "username": "td71wm5ugh",
+          "kind": "human",
+          "delta": 0
+        }
+      ],
+      "settled": true
+    },
+    "pMyRemaining": null,
+    "pTableText": "底池 0\n等待玩家 · 第 2 手\nthg3jiypor\n余额\n1,030\n本手投入\n0\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位",
+    "pPhaseText": "等待玩家",
+    "pPotText": "0",
+    "pSeatText": "thg3jiypor\n余额\n1,030\n本手投入\n0",
+    "pBodyText": "帅\nDeonGame\n对战游戏大厅\nT\nthg3jiypor\n退出登录\n德州扑克\n\n无限注 · 盲注 10/20 · 每手最多投入 1000 · 房主 thg3jiypor\n\nthg3jiypor（我）\n离开房间\n底池 0\n等待玩家 · 第 2 手\nthg3jiypor\n余额\n1,030\n本手投入\n0\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位\n当前行动\n—\n庄家\n—\n本手剩余可投入\n—\n\n盲注 10/20 · 每手每人最多投入 1,000，达到即全下；输掉的部分从账户余额扣除，余额可以为负。\n\n至少 2 人入座后自动开始发牌。人不够？加入电脑玩家补位。\n\n加入电脑玩家\n第 2 手结果\nthg3jiypor 赢得 30\nthg3jiypor\n+20\ntxr2a78g1k\n-20\ntd71wm5ugh\n0",
+    "p390": {
+      "sw": 516
+    },
+    "meP": {
+      "id": "209",
+      "username": "thg3jiypor",
+      "chessRating": 1000,
+      "pokerBalance": 1030,
+      "chessStats": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "total": 0
+      }
+    }
+  }
+}

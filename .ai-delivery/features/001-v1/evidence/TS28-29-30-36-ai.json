@@ -1,0 +1,406 @@
+{
+  "start": {
+    "myColor": "red",
+    "turn": "red",
+    "players": [
+      {
+        "username": "t4bpsgj6rs",
+        "isAI": false,
+        "color": "red",
+        "ready": false,
+        "connected": true
+      },
+      {
+        "username": "电脑",
+        "isAI": true,
+        "color": "black",
+        "ready": true,
+        "connected": true
+      }
+    ],
+    "status": "playing"
+  },
+  "aiMoves": [
+    {
+      "color": "black",
+      "from": {
+        "x": 7,
+        "y": 7
+      },
+      "to": {
+        "x": 7,
+        "y": 0
+      },
+      "revealedType": "soldier",
+      "captured": {
+        "color": "red",
+        "type": "soldier"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 7,
+        "y": 0
+      },
+      "to": {
+        "x": 6,
+        "y": 0
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "cannon"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 6,
+        "y": 0
+      },
+      "to": {
+        "x": 5,
+        "y": 0
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "soldier"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 1,
+        "y": 9
+      },
+      "to": {
+        "x": 2,
+        "y": 7
+      },
+      "revealedType": "soldier",
+      "captured": null,
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 5,
+        "y": 0
+      },
+      "to": {
+        "x": 4,
+        "y": 0
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "elephant"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 4,
+        "y": 0
+      },
+      "to": {
+        "x": 3,
+        "y": 0
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "cannon"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 3,
+        "y": 0
+      },
+      "to": {
+        "x": 2,
+        "y": 0
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "advisor"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 1,
+        "y": 7
+      },
+      "to": {
+        "x": 1,
+        "y": 1
+      },
+      "revealedType": "cannon",
+      "captured": null,
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 2,
+        "y": 0
+      },
+      "to": {
+        "x": 1,
+        "y": 0
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "horse"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 6,
+        "y": 6
+      },
+      "to": {
+        "x": 6,
+        "y": 5
+      },
+      "revealedType": "chariot",
+      "captured": null,
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 6,
+        "y": 5
+      },
+      "to": {
+        "x": 6,
+        "y": 3
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "elephant"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 6,
+        "y": 3
+      },
+      "to": {
+        "x": 4,
+        "y": 3
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "chariot"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 4,
+        "y": 3
+      },
+      "to": {
+        "x": 4,
+        "y": 4
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "chariot"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 4,
+        "y": 4
+      },
+      "to": {
+        "x": 0,
+        "y": 4
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "soldier"
+      },
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 0,
+        "y": 4
+      },
+      "to": {
+        "x": 0,
+        "y": 2
+      },
+      "revealedType": null,
+      "captured": null,
+      "reason": null
+    },
+    {
+      "color": "black",
+      "from": {
+        "x": 0,
+        "y": 2
+      },
+      "to": {
+        "x": 8,
+        "y": 2
+      },
+      "revealedType": null,
+      "captured": {
+        "color": "red",
+        "type": "horse"
+      },
+      "reason": null
+    }
+  ],
+  "invalid": [],
+  "attemptDuringAI": {
+    "status": 422,
+    "err": {
+      "code": "ILLEGAL_ACTION",
+      "message": "还没轮到你走棋"
+    },
+    "turn": "black"
+  },
+  "ts29b": {
+    "lastMove": {
+      "color": "black",
+      "from": {
+        "x": 8,
+        "y": 6
+      },
+      "to": {
+        "x": 8,
+        "y": 5
+      },
+      "revealedType": "horse",
+      "captured": null
+    },
+    "status": "playing"
+  },
+  "ts29a": {
+    "lastMove": {
+      "color": "black",
+      "from": {
+        "x": 3,
+        "y": 9
+      },
+      "to": {
+        "x": 3,
+        "y": 8
+      },
+      "revealedType": null,
+      "captured": null
+    },
+    "status": "playing"
+  },
+  "ts29c": {
+    "lastMove": {
+      "color": "black",
+      "from": {
+        "x": 6,
+        "y": 6
+      },
+      "to": {
+        "x": 7,
+        "y": 5
+      },
+      "revealedType": null,
+      "captured": null
+    },
+    "status": "playing"
+  },
+  "mateAI": {
+    "winner": "red",
+    "reason": "checkmate",
+    "settled": true,
+    "ratingChanges": [
+      {
+        "username": "t4bpsgj6rs",
+        "before": 1000,
+        "after": 1010,
+        "delta": 10
+      }
+    ]
+  },
+  "restart": 200,
+  "newBoardDark": 30,
+  "newTurn": "red",
+  "drawOfferAI": {
+    "error": {
+      "code": "ILLEGAL_ACTION",
+      "message": "人机对局不能提和"
+    }
+  },
+  "resignAI": {
+    "winner": "black",
+    "reason": "resign",
+    "settled": true,
+    "ratingChanges": [
+      {
+        "username": "t4bpsgj6rs",
+        "before": 1010,
+        "after": 1000,
+        "delta": -10
+      }
+    ]
+  },
+  "ratings": [
+    1000,
+    1010,
+    1000
+  ],
+  "relogin": {
+    "id": "54",
+    "username": "t4bpsgj6rs",
+    "chessRating": 1000,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "total": 2
+    }
+  },
+  "afterLeaveAI": {
+    "id": "54",
+    "username": "t4bpsgj6rs",
+    "chessRating": 990,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 1,
+      "losses": 2,
+      "draws": 0,
+      "total": 3
+    }
+  }
+}

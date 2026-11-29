@@ -1,0 +1,71 @@
+{
+  "user": "tr5vat5v2a",
+  "create": {
+    "status": 201,
+    "body": {
+      "roomId": "ov4f3q9l41"
+    }
+  },
+  "stateBefore": {
+    "status": "playing",
+    "players": [
+      {
+        "username": "tr5vat5v2a",
+        "isAI": false,
+        "color": "red",
+        "ready": false,
+        "connected": true,
+        "left": false
+      },
+      {
+        "username": "电脑",
+        "isAI": true,
+        "color": "black",
+        "ready": true,
+        "connected": true,
+        "left": false
+      }
+    ],
+    "turn": "red"
+  },
+  "leave": {
+    "status": 204,
+    "body": ""
+  },
+  "me_0": {
+    "id": "200",
+    "username": "tr5vat5v2a",
+    "chessRating": 990,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "total": 1
+    }
+  },
+  "me_2000": {
+    "id": "200",
+    "username": "tr5vat5v2a",
+    "chessRating": 990,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "total": 1
+    }
+  },
+  "me_5000": {
+    "id": "200",
+    "username": "tr5vat5v2a",
+    "chessRating": 990,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "total": 1
+    }
+  }
+}

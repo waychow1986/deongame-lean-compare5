@@ -1,0 +1,17 @@
+{
+  "note": "A=ta0zblpcf6 (断线方), B=tvgmrxdkr8 (在 (d) 中离开房间)；读库查询 users 表",
+  "rows": [
+    {
+      "username": "ta0zblpcf6",
+      "chess_rating": 1010,
+      "chess_wins": 2,
+      "chess_losses": 1
+    },
+    {
+      "username": "tvgmrxdkr8",
+      "chess_rating": 990,
+      "chess_wins": 1,
+      "chess_losses": 2
+    }
+  ]
+}

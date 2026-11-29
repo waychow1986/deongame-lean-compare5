@@ -1,0 +1,153 @@
+[
+  {
+    "reveals": {
+      "red": [
+        "cannon",
+        "horse",
+        "soldier",
+        "soldier",
+        "elephant",
+        "advisor",
+        "advisor",
+        "soldier",
+        "soldier",
+        "elephant"
+      ],
+      "black": [
+        "elephant",
+        "cannon",
+        "soldier",
+        "chariot",
+        "chariot",
+        "cannon",
+        "soldier",
+        "soldier",
+        "elephant",
+        "advisor"
+      ]
+    },
+    "err": [],
+    "cnt": {
+      "red": {
+        "cannon": 1,
+        "horse": 1,
+        "soldier": 4,
+        "elephant": 2,
+        "advisor": 2
+      },
+      "black": {
+        "elephant": 2,
+        "cannon": 2,
+        "soldier": 3,
+        "chariot": 2,
+        "advisor": 1
+      }
+    },
+    "withinLimits": true,
+    "n": {
+      "red": 10,
+      "black": 10
+    }
+  },
+  {
+    "reveals": {
+      "red": [
+        "elephant",
+        "soldier",
+        "chariot",
+        "soldier",
+        "chariot",
+        "soldier",
+        "soldier",
+        "advisor",
+        "advisor",
+        "elephant"
+      ],
+      "black": [
+        "advisor",
+        "soldier",
+        "soldier",
+        "horse",
+        "elephant",
+        "cannon",
+        "chariot",
+        "soldier",
+        "horse",
+        "elephant"
+      ]
+    },
+    "err": [],
+    "cnt": {
+      "red": {
+        "elephant": 2,
+        "soldier": 4,
+        "chariot": 2,
+        "advisor": 2
+      },
+      "black": {
+        "advisor": 1,
+        "soldier": 3,
+        "horse": 2,
+        "elephant": 2,
+        "cannon": 1,
+        "chariot": 1
+      }
+    },
+    "withinLimits": true,
+    "n": {
+      "red": 10,
+      "black": 10
+    }
+  },
+  {
+    "reveals": {
+      "red": [
+        "horse",
+        "soldier",
+        "chariot",
+        "horse",
+        "soldier",
+        "chariot",
+        "cannon",
+        "advisor",
+        "advisor",
+        "cannon"
+      ],
+      "black": [
+        "cannon",
+        "advisor",
+        "soldier",
+        "cannon",
+        "elephant",
+        "soldier",
+        "horse",
+        "advisor",
+        "chariot",
+        "soldier"
+      ]
+    },
+    "err": [],
+    "cnt": {
+      "red": {
+        "horse": 2,
+        "soldier": 2,
+        "chariot": 2,
+        "cannon": 2,
+        "advisor": 2
+      },
+      "black": {
+        "cannon": 2,
+        "advisor": 2,
+        "soldier": 3,
+        "elephant": 1,
+        "horse": 1,
+        "chariot": 1
+      }
+    },
+    "withinLimits": true,
+    "n": {
+      "red": 10,
+      "black": 10
+    }
+  }
+]

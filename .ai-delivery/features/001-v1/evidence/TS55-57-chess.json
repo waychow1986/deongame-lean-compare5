@@ -1,0 +1,90 @@
+{
+  "a_bMove": 200,
+  "a_disconnectShown_ms": 10085,
+  "a_stateA": [
+    [
+      "B",
+      true
+    ],
+    [
+      "A",
+      false
+    ]
+  ],
+  "a_status": "playing",
+  "b_urlAfterLogin": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/o05dgoou9z",
+  "b_turn": "black",
+  "b_myColor": "black",
+  "b_lastMove": {
+    "color": "red",
+    "from": {
+      "x": 0,
+      "y": 3
+    },
+    "to": {
+      "x": 0,
+      "y": 4
+    },
+    "revealedType": "cannon",
+    "captured": null
+  },
+  "b_aMove": 200,
+  "c_resign": 200,
+  "c_result": {
+    "winner": "black",
+    "reason": "resign",
+    "settled": true,
+    "ratingChanges": [
+      {
+        "username": "ta0zblpcf6",
+        "before": 990,
+        "after": 1000,
+        "delta": 10
+      },
+      {
+        "username": "tvgmrxdkr8",
+        "before": 1010,
+        "after": 1000,
+        "delta": -10
+      }
+    ]
+  },
+  "d_leave": 204,
+  "d_result": {
+    "winner": "red",
+    "reason": "left",
+    "settled": false,
+    "ratingChanges": []
+  },
+  "t57_urlAfterLogout": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/",
+  "t57_status": "playing",
+  "t57_result": null,
+  "t57_members": [
+    {
+      "username": "ted9gaaz9j",
+      "connected": false
+    },
+    {
+      "username": "tuc44gokow",
+      "connected": true
+    }
+  ],
+  "t57_urlRelogin": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/dfb7ke5wr3",
+  "t57_after": {
+    "status": "playing",
+    "myColor": "red"
+  },
+  "t57_ratings": [
+    1000,
+    1000
+  ],
+  "e_url": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/hliu660cwi",
+  "e": {
+    "status": "playing",
+    "turn": "red",
+    "result": null,
+    "sameBoard": true,
+    "moveCount": 2
+  },
+  "e_move": 200
+}

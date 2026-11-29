@@ -1,0 +1,369 @@
+{
+  "seat": {
+    "A": 0,
+    "B": 1,
+    "C": 2
+  },
+  "h2pre": {
+    "button": 0,
+    "toAct": 0,
+    "inHand": [
+      [
+        0,
+        true,
+        0
+      ],
+      [
+        1,
+        true,
+        10
+      ],
+      [
+        2,
+        true,
+        20
+      ]
+    ]
+  },
+  "h2": {
+    "handNumber": 2,
+    "winners": [
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "amount": 62,
+        "handRank": "straight"
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "amount": 61,
+        "handRank": "straight"
+      }
+    ],
+    "showdown": [
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "holeCards": [
+          "4c",
+          "5s"
+        ],
+        "handRank": "high-card",
+        "bestFive": [
+          "4c",
+          "5s",
+          "Tc",
+          "Jd",
+          "Qs"
+        ]
+      },
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "holeCards": [
+          "Kd",
+          "9h"
+        ],
+        "handRank": "straight",
+        "bestFive": [
+          "Kd",
+          "9h",
+          "Tc",
+          "Jd",
+          "Qs"
+        ]
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "holeCards": [
+          "Kh",
+          "9d"
+        ],
+        "handRank": "straight",
+        "bestFive": [
+          "Kh",
+          "9d",
+          "Tc",
+          "Jd",
+          "Qs"
+        ]
+      }
+    ],
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "kind": "human",
+        "delta": -41
+      },
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "kind": "human",
+        "delta": 21
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "kind": "human",
+        "delta": 20
+      }
+    ],
+    "settled": true
+  },
+  "h3": {
+    "handNumber": 3,
+    "winners": [
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "amount": 20,
+        "handRank": "straight"
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "amount": 20,
+        "handRank": "straight"
+      },
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "amount": 20,
+        "handRank": "straight"
+      }
+    ],
+    "showdown": [
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "holeCards": [
+          "Ah",
+          "Kc"
+        ],
+        "handRank": "straight",
+        "bestFive": [
+          "5c",
+          "6d",
+          "7s",
+          "8h",
+          "9c"
+        ]
+      },
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "holeCards": [
+          "2d",
+          "3s"
+        ],
+        "handRank": "straight",
+        "bestFive": [
+          "5c",
+          "6d",
+          "7s",
+          "8h",
+          "9c"
+        ]
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "holeCards": [
+          "2c",
+          "3h"
+        ],
+        "handRank": "straight",
+        "bestFive": [
+          "5c",
+          "6d",
+          "7s",
+          "8h",
+          "9c"
+        ]
+      }
+    ],
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "kind": "human",
+        "delta": 0
+      },
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "kind": "human",
+        "delta": 0
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "kind": "human",
+        "delta": 0
+      }
+    ],
+    "settled": true
+  },
+  "h4": {
+    "handNumber": 4,
+    "winners": [
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "amount": 30,
+        "handRank": null
+      }
+    ],
+    "showdown": [],
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "kind": "human",
+        "delta": 0
+      },
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "kind": "human",
+        "delta": -10
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "kind": "human",
+        "delta": 10
+      }
+    ],
+    "settled": true
+  },
+  "h4board": [],
+  "h4StateA": [
+    [
+      0,
+      [
+        "8c",
+        "8d"
+      ]
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      2,
+      null
+    ]
+  ],
+  "h5": {
+    "handNumber": 5,
+    "winners": [
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "amount": 100,
+        "handRank": null
+      }
+    ],
+    "showdown": [],
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "kind": "human",
+        "delta": -20
+      },
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "kind": "human",
+        "delta": 40
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "kind": "human",
+        "delta": -20
+      }
+    ],
+    "settled": true
+  },
+  "h5board": [
+    "Ac",
+    "Kh",
+    "4s"
+  ],
+  "h6": {
+    "handNumber": 6,
+    "winners": [
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "amount": 60,
+        "handRank": "one-pair"
+      }
+    ],
+    "showdown": [
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "holeCards": [
+          "Kc",
+          "Kd"
+        ],
+        "handRank": "one-pair",
+        "bestFive": [
+          "Kc",
+          "Kd",
+          "9c",
+          "Jd",
+          "Qh"
+        ]
+      },
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "holeCards": [
+          "Ac",
+          "Ad"
+        ],
+        "handRank": "one-pair",
+        "bestFive": [
+          "Ac",
+          "Ad",
+          "9c",
+          "Jd",
+          "Qh"
+        ]
+      }
+    ],
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "t9h3s5f0c1",
+        "kind": "human",
+        "delta": -20
+      },
+      {
+        "seat": 1,
+        "username": "tjqjq1jo69",
+        "kind": "human",
+        "delta": 40
+      },
+      {
+        "seat": 2,
+        "username": "tjaz8ipy5y",
+        "kind": "human",
+        "delta": -20
+      }
+    ],
+    "settled": true
+  },
+  "h6ResultText": "第 6 手结果\ntjqjq1jo69 赢得 60（一对）\nt9h3s5f0c1\nK\n♣\nK\n♦\n一对\ntjqjq1jo69\nA\n♣\nA\n♦\n一对\nt9h3s5f0c1\n-20\ntjqjq1jo69\n+40\ntjaz8ipy5y\n-20",
+  "capCount": 23,
+  "note": "deck(s1,s2,s0): seat1=B, seat2=C, seat0=A",
+  "leaks": []
+}

@@ -1,0 +1,1434 @@
+{
+  "hands": [
+    {
+      "hn": 1,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -1000
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": 1000
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          1000
+        ]
+      ]
+    },
+    {
+      "hn": 2,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -100
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": 100
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          1100
+        ]
+      ]
+    },
+    {
+      "hn": 3,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -1000
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": 1000
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2100
+        ]
+      ]
+    },
+    {
+      "hn": 4,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": 60
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": -60
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2040
+        ]
+      ]
+    },
+    {
+      "hn": 5,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -40
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": 40
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2080
+        ]
+      ]
+    },
+    {
+      "hn": 6,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -80
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": 80
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2160
+        ]
+      ]
+    },
+    {
+      "hn": 7,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -160
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": 160
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2320
+        ]
+      ]
+    },
+    {
+      "hn": 8,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": -20
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2300
+        ]
+      ]
+    },
+    {
+      "hn": 9,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": -20
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2280
+        ]
+      ]
+    },
+    {
+      "hn": 10,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -1000
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": 1000
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          3280
+        ]
+      ]
+    },
+    {
+      "hn": 11,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -1000
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": -1000
+        },
+        {
+          "seat": 2,
+          "username": "电脑 2",
+          "kind": "bot",
+          "delta": -1000
+        },
+        {
+          "seat": 3,
+          "username": "电脑 3",
+          "kind": "bot",
+          "delta": 3000
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2280
+        ],
+        [
+          2,
+          "电脑 2",
+          -1000
+        ],
+        [
+          3,
+          "电脑 3",
+          3000
+        ]
+      ]
+    },
+    {
+      "hn": 12,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": 1060
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": -20
+        },
+        {
+          "seat": 2,
+          "username": "电脑 2",
+          "kind": "bot",
+          "delta": -1000
+        },
+        {
+          "seat": 3,
+          "username": "电脑 3",
+          "kind": "bot",
+          "delta": -40
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2260
+        ],
+        [
+          2,
+          "电脑 2",
+          -2000
+        ],
+        [
+          3,
+          "电脑 3",
+          2960
+        ]
+      ]
+    },
+    {
+      "hn": 13,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -1000
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": -120
+        },
+        {
+          "seat": 2,
+          "username": "电脑 2",
+          "kind": "bot",
+          "delta": 1280
+        },
+        {
+          "seat": 3,
+          "username": "电脑 3",
+          "kind": "bot",
+          "delta": -160
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2140
+        ],
+        [
+          2,
+          "电脑 2",
+          -720
+        ],
+        [
+          3,
+          "电脑 3",
+          2800
+        ]
+      ]
+    },
+    {
+      "hn": 14,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": 0
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": -40
+        },
+        {
+          "seat": 2,
+          "username": "电脑 2",
+          "kind": "bot",
+          "delta": -40
+        },
+        {
+          "seat": 3,
+          "username": "电脑 3",
+          "kind": "bot",
+          "delta": 80
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2100
+        ],
+        [
+          2,
+          "电脑 2",
+          -760
+        ],
+        [
+          3,
+          "电脑 3",
+          2880
+        ]
+      ]
+    },
+    {
+      "hn": 15,
+      "sum": 0,
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "thr2dbmoll",
+          "kind": "human",
+          "delta": -80
+        },
+        {
+          "seat": 1,
+          "username": "电脑 1",
+          "kind": "bot",
+          "delta": -80
+        },
+        {
+          "seat": 2,
+          "username": "电脑 2",
+          "kind": "bot",
+          "delta": 240
+        },
+        {
+          "seat": 3,
+          "username": "电脑 3",
+          "kind": "bot",
+          "delta": -80
+        }
+      ],
+      "botBalances": [
+        [
+          1,
+          "电脑 1",
+          2020
+        ],
+        [
+          2,
+          "电脑 2",
+          -520
+        ],
+        [
+          3,
+          "电脑 3",
+          2800
+        ]
+      ]
+    }
+  ],
+  "illegal": [],
+  "alonePhase": "waiting",
+  "alonePhaseUI": "等待玩家",
+  "startedWithBot": true,
+  "botLabel": true,
+  "botActs": [
+    {
+      "hn": 2,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 2,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 2,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 60,
+      "added": 60,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 2,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 100
+    },
+    {
+      "hn": 2,
+      "seat": 1,
+      "phase": "river",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 120
+    },
+    {
+      "hn": 3,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 10,
+      "added": 30,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 3,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 3,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 3,
+      "seat": 1,
+      "phase": "river",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 4,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 4,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 4,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 40,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 4,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 5,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 10,
+      "added": 10,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 5,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 5,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 5,
+      "seat": 1,
+      "phase": "river",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 6,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 20,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 6,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 6,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 6,
+      "seat": 1,
+      "phase": "river",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 7,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 10,
+      "added": 10,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 7,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 40,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 7,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 7,
+      "seat": 1,
+      "phase": "river",
+      "facing": 40,
+      "added": 80,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 160
+    },
+    {
+      "hn": 9,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 10,
+      "added": 10,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 10,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 10,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 10,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 11,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 80,
+      "added": 80,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 11,
+      "seat": 2,
+      "phase": "preflop",
+      "facing": 70,
+      "added": 70,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 11,
+      "seat": 3,
+      "phase": "preflop",
+      "facing": 60,
+      "added": 60,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 11,
+      "seat": 2,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 11,
+      "seat": 3,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 11,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 11,
+      "seat": 2,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 11,
+      "seat": 3,
+      "phase": "turn",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 100
+    },
+    {
+      "hn": 11,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 100
+    },
+    {
+      "hn": 11,
+      "seat": 2,
+      "phase": "turn",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 100
+    },
+    {
+      "hn": 11,
+      "seat": 2,
+      "phase": "river",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 120
+    },
+    {
+      "hn": 11,
+      "seat": 3,
+      "phase": "river",
+      "facing": 20,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 140
+    },
+    {
+      "hn": 11,
+      "seat": 1,
+      "phase": "river",
+      "facing": 900,
+      "added": 900,
+      "folded": false,
+      "allIn": true,
+      "handTotal": 1000
+    },
+    {
+      "hn": 11,
+      "seat": 2,
+      "phase": "river",
+      "facing": 880,
+      "added": 880,
+      "folded": false,
+      "allIn": true,
+      "handTotal": 1000
+    },
+    {
+      "hn": 12,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 12,
+      "seat": 2,
+      "phase": "preflop",
+      "facing": 20,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 12,
+      "seat": 3,
+      "phase": "preflop",
+      "facing": 30,
+      "added": 30,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 12,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 980,
+      "added": 0,
+      "folded": true,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 12,
+      "seat": 2,
+      "phase": "preflop",
+      "facing": 960,
+      "added": 960,
+      "folded": false,
+      "allIn": true,
+      "handTotal": 1000
+    },
+    {
+      "hn": 13,
+      "seat": 2,
+      "phase": "preflop",
+      "facing": 20,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 13,
+      "seat": 3,
+      "phase": "preflop",
+      "facing": 40,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 13,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 13,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 13,
+      "seat": 2,
+      "phase": "flop",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 13,
+      "seat": 3,
+      "phase": "flop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 13,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 13,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 13,
+      "seat": 2,
+      "phase": "turn",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 13,
+      "seat": 3,
+      "phase": "turn",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 13,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 13,
+      "seat": 1,
+      "phase": "river",
+      "facing": 40,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 120
+    },
+    {
+      "hn": 13,
+      "seat": 2,
+      "phase": "river",
+      "facing": 40,
+      "added": 80,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 160
+    },
+    {
+      "hn": 13,
+      "seat": 3,
+      "phase": "river",
+      "facing": 80,
+      "added": 80,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 160
+    },
+    {
+      "hn": 13,
+      "seat": 1,
+      "phase": "river",
+      "facing": 880,
+      "added": 0,
+      "folded": true,
+      "allIn": false,
+      "handTotal": 120
+    },
+    {
+      "hn": 13,
+      "seat": 2,
+      "phase": "river",
+      "facing": 840,
+      "added": 840,
+      "folded": false,
+      "allIn": true,
+      "handTotal": 1000
+    },
+    {
+      "hn": 14,
+      "seat": 3,
+      "phase": "preflop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 10,
+      "added": 10,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 2,
+      "phase": "preflop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 2,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 3,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 2,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 3,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 1,
+      "phase": "river",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 2,
+      "phase": "river",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 20
+    },
+    {
+      "hn": 14,
+      "seat": 3,
+      "phase": "river",
+      "facing": 0,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 14,
+      "seat": 1,
+      "phase": "river",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 15,
+      "seat": 1,
+      "phase": "preflop",
+      "facing": 40,
+      "added": 40,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 15,
+      "seat": 2,
+      "phase": "preflop",
+      "facing": 30,
+      "added": 30,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 15,
+      "seat": 3,
+      "phase": "preflop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 15,
+      "seat": 2,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 15,
+      "seat": 3,
+      "phase": "flop",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 40
+    },
+    {
+      "hn": 15,
+      "seat": 1,
+      "phase": "flop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 15,
+      "seat": 2,
+      "phase": "flop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 15,
+      "seat": 3,
+      "phase": "flop",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 15,
+      "seat": 2,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 15,
+      "seat": 3,
+      "phase": "turn",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 60
+    },
+    {
+      "hn": 15,
+      "seat": 1,
+      "phase": "turn",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 15,
+      "seat": 2,
+      "phase": "turn",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 15,
+      "seat": 3,
+      "phase": "turn",
+      "facing": 20,
+      "added": 20,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 15,
+      "seat": 2,
+      "phase": "river",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    },
+    {
+      "hn": 15,
+      "seat": 3,
+      "phase": "river",
+      "facing": 0,
+      "added": 0,
+      "folded": false,
+      "allIn": false,
+      "handTotal": 80
+    }
+  ],
+  "aCheck": {
+    "me0": 1000,
+    "me1": -2280,
+    "aDeltaSum": -3280
+  },
+  "botCum": {
+    "电脑 1": 3280
+  },
+  "botShown": [
+    [
+      1,
+      "电脑 1",
+      3280
+    ]
+  ],
+  "add2": 200,
+  "add3": 200,
+  "lb": false
+}

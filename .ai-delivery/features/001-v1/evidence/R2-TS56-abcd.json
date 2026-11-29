@@ -1,0 +1,265 @@
+{
+  "users": {
+    "X": "t8qwxn9sgq",
+    "Y": "tfxoqmip8s",
+    "Z": "t8myrr6qk8"
+  },
+  "room": "jxs7gqg5cf",
+  "xSeat": 0,
+  "reachedXTurn": true,
+  "atDisconnect": {
+    "phase": "preflop",
+    "hand": 2,
+    "toAct": 0,
+    "pots": [
+      {
+        "amount": 50,
+        "eligibleSeats": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "board": [],
+    "seats": [
+      {
+        "seat": 0,
+        "u": "t8qwxn9sgq",
+        "conn": true,
+        "inHand": true,
+        "folded": false,
+        "c": 10,
+        "bal": 1010
+      },
+      {
+        "seat": 1,
+        "u": "tfxoqmip8s",
+        "conn": true,
+        "inHand": true,
+        "folded": false,
+        "c": 20,
+        "bal": 990
+      },
+      {
+        "seat": 2,
+        "u": "t8myrr6qk8",
+        "conn": true,
+        "inHand": true,
+        "folded": false,
+        "c": 20,
+        "bal": 1000
+      }
+    ]
+  },
+  "disconnect_ms": 11061,
+  "yMembersText": "t8qwxn9sgq\n已断线\ntfxoqmip8s（我）\nt8myrr6qk8",
+  "ySeatXText": "t8qwxn9sgq\n余额\n1,010\n本手投入\n10\n已断线\n行动中\n10",
+  "after30s": {
+    "phase": "preflop",
+    "hand": 2,
+    "toAct": 0,
+    "pots": [
+      {
+        "amount": 50,
+        "eligibleSeats": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "board": [],
+    "seats": [
+      {
+        "seat": 0,
+        "u": "t8qwxn9sgq",
+        "conn": false,
+        "inHand": true,
+        "folded": false,
+        "c": 10,
+        "bal": 1010
+      },
+      {
+        "seat": 1,
+        "u": "tfxoqmip8s",
+        "conn": true,
+        "inHand": true,
+        "folded": false,
+        "c": 20,
+        "bal": 990
+      },
+      {
+        "seat": 2,
+        "u": "t8myrr6qk8",
+        "conn": true,
+        "inHand": true,
+        "folded": false,
+        "c": 20,
+        "bal": 1000
+      }
+    ]
+  },
+  "yUrlAfterLeave": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/",
+  "afterYLeave": {
+    "phase": "preflop",
+    "hand": 2,
+    "toAct": 0,
+    "pots": [
+      {
+        "amount": 50,
+        "eligibleSeats": [
+          0,
+          2
+        ]
+      }
+    ],
+    "board": [],
+    "seats": [
+      {
+        "seat": 0,
+        "u": "t8qwxn9sgq",
+        "conn": false,
+        "inHand": true,
+        "folded": false,
+        "c": 10,
+        "bal": 1010
+      },
+      {
+        "seat": 2,
+        "u": "t8myrr6qk8",
+        "conn": true,
+        "inHand": true,
+        "folded": false,
+        "c": 20,
+        "bal": 1000
+      }
+    ]
+  },
+  "xBackUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/jxs7gqg5cf",
+  "xBack": {
+    "mySeat": 0,
+    "opts": {
+      "canFold": true,
+      "canCheck": false,
+      "callAmount": 10,
+      "minRaiseTo": 40,
+      "maxRaiseTo": 1000,
+      "remainingThisHand": 990
+    },
+    "phase": "preflop",
+    "hand": 2,
+    "toAct": 0,
+    "pots": [
+      {
+        "amount": 50,
+        "eligibleSeats": [
+          0,
+          2
+        ]
+      }
+    ],
+    "board": [],
+    "seats": [
+      {
+        "seat": 0,
+        "u": "t8qwxn9sgq",
+        "conn": true,
+        "inHand": true,
+        "folded": false,
+        "c": 10,
+        "bal": 1010
+      },
+      {
+        "seat": 2,
+        "u": "t8myrr6qk8",
+        "conn": true,
+        "inHand": true,
+        "folded": false,
+        "c": 20,
+        "bal": 1000
+      }
+    ]
+  },
+  "xPhaseText": "翻牌前",
+  "xAct": 200,
+  "handResult": {
+    "handNumber": 2,
+    "winners": [
+      {
+        "seat": 2,
+        "username": "t8myrr6qk8",
+        "amount": 60,
+        "handRank": "one-pair"
+      }
+    ],
+    "showdown": [
+      {
+        "seat": 0,
+        "username": "t8qwxn9sgq",
+        "holeCards": [
+          "Ac",
+          "5c"
+        ],
+        "handRank": "one-pair",
+        "bestFive": [
+          "Ac",
+          "5c",
+          "5d",
+          "Qs",
+          "7d"
+        ]
+      },
+      {
+        "seat": 2,
+        "username": "t8myrr6qk8",
+        "holeCards": [
+          "8h",
+          "Qd"
+        ],
+        "handRank": "one-pair",
+        "bestFive": [
+          "8h",
+          "Qd",
+          "5d",
+          "Qs",
+          "7d"
+        ]
+      }
+    ],
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "t8qwxn9sgq",
+        "kind": "human",
+        "delta": -20
+      },
+      {
+        "seat": null,
+        "username": "tfxoqmip8s",
+        "kind": "human",
+        "delta": -20
+      },
+      {
+        "seat": 2,
+        "username": "t8myrr6qk8",
+        "kind": "human",
+        "delta": 40
+      }
+    ],
+    "settled": true
+  },
+  "deltaSum": 0,
+  "meY": {
+    "id": "205",
+    "username": "tfxoqmip8s",
+    "chessRating": 1000,
+    "pokerBalance": 970,
+    "chessStats": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "total": 0
+    }
+  }
+}

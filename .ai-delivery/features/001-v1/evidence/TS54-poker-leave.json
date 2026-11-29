@@ -1,0 +1,52 @@
+{
+  "a1": 200,
+  "a2": 200,
+  "a3": 200,
+  "leaveA": 204,
+  "afterLeave": {
+    "seat0": null,
+    "pots": [
+      {
+        "amount": 360,
+        "eligibleSeats": [
+          1,
+          2
+        ]
+      }
+    ],
+    "phase": "flop"
+  },
+  "t54a": {
+    "deltas": [
+      {
+        "seat": null,
+        "username": "tgewumv8hb",
+        "kind": "human",
+        "delta": -120
+      },
+      {
+        "seat": 1,
+        "username": "tlbpgegzns",
+        "kind": "human",
+        "delta": 240
+      },
+      {
+        "seat": 2,
+        "username": "trsi804eyi",
+        "kind": "human",
+        "delta": -120
+      }
+    ],
+    "sum": 0,
+    "Abal": [
+      1010,
+      890
+    ],
+    "roomExists": true
+  },
+  "t54b_inHandOnRejoin": false,
+  "t54b": {
+    "before": 890,
+    "after": 890
+  }
+}

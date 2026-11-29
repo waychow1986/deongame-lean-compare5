@@ -1,0 +1,137 @@
+{
+  "betweenAdd": {
+    "status": 200,
+    "seat": 2,
+    "phase": "hand-complete"
+  },
+  "betweenRemove": {
+    "status": 200,
+    "occ": null
+  },
+  "readd": {
+    "seat": 2,
+    "balance": 0,
+    "name": "电脑 2"
+  },
+  "hnDuring": 2,
+  "during": {
+    "add": 200,
+    "newBot": {
+      "seat": 3,
+      "inHand": false
+    },
+    "rm": 200,
+    "rmRepeat": 200,
+    "bot1": {
+      "leaving": true,
+      "inHand": true
+    },
+    "phase": "preflop",
+    "hn": 2
+  },
+  "uiNewBot": "电脑\n电脑 3\n余额\n0\n本手投入\n0\n下一手加入\n移出电脑玩家",
+  "uiBot1": "电脑\n电脑 2\nD\n余额\n0\n本手投入\n20\n本手结束后移出\n20",
+  "handResult": {
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "t6oh0ewp88",
+        "kind": "human",
+        "delta": -10
+      },
+      {
+        "seat": 1,
+        "username": "tplv6wf520",
+        "kind": "human",
+        "delta": 30
+      },
+      {
+        "seat": 2,
+        "username": "电脑 2",
+        "kind": "bot",
+        "delta": -20
+      }
+    ],
+    "sum": 0,
+    "bot1In": true,
+    "newIn": false
+  },
+  "next": {
+    "bot1Seat": null,
+    "newBotInHand": true
+  },
+  "addFullErr": {
+    "error": {
+      "code": "ROOM_FULL",
+      "message": "房间已满"
+    }
+  },
+  "adds": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    409
+  ],
+  "listRow": {
+    "id": "mveni8yelq",
+    "game": "poker",
+    "host": "t6oh0ewp88",
+    "members": [
+      "t6oh0ewp88",
+      "tplv6wf520"
+    ],
+    "playerCount": 9,
+    "capacity": 9,
+    "full": true,
+    "status": "playing"
+  },
+  "cJoinFull": {
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "ROOM_FULL",
+        "message": "房间已满"
+      }
+    }
+  },
+  "uiRow": "德州扑克\tt6oh0ewp88\t9/9\t已满\t加入",
+  "uiJoinDisabled": true,
+  "hs1366": {
+    "sw": 1366,
+    "cw": 1366
+  },
+  "hs1920": {
+    "sw": 1920,
+    "cw": 1920
+  },
+  "hs390": {
+    "sw": 516,
+    "cw": 390
+  },
+  "rm4": 200,
+  "row8": {
+    "id": "mveni8yelq",
+    "game": "poker",
+    "host": "t6oh0ewp88",
+    "members": [
+      "t6oh0ewp88",
+      "tplv6wf520"
+    ],
+    "playerCount": 8,
+    "capacity": 9,
+    "full": false,
+    "status": "playing"
+  },
+  "cJoin": {
+    "status": 200,
+    "body": {
+      "roomId": "mveni8yelq"
+    }
+  },
+  "cSeat": 8,
+  "cInHandNow": false,
+  "cInHandNext": true
+}

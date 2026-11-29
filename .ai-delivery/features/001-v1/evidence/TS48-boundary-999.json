@@ -1,0 +1,34 @@
+{
+  "bcall": 200,
+  "a1001": {
+    "code": "ILLEGAL_ACTION",
+    "message": "超过本手可投入额，最多加注到 1000"
+  },
+  "a999": 200,
+  "after999": {
+    "commit": 999,
+    "allIn": false,
+    "remain": 1,
+    "phase": "preflop"
+  },
+  "bcall2": 200,
+  "flopOpts": {
+    "canFold": true,
+    "canCheck": true,
+    "callAmount": 0,
+    "minRaiseTo": 1,
+    "maxRaiseTo": 1,
+    "remainingThisHand": 1
+  },
+  "phase": "flop",
+  "a2": {
+    "code": "ILLEGAL_ACTION",
+    "message": "超过本手可投入额，最多加注到 1"
+  },
+  "aAll": 200,
+  "afterAll": {
+    "commit": 1000,
+    "allIn": true,
+    "myOptions": null
+  }
+}

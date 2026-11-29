@@ -1,0 +1,266 @@
+{
+  "r35": [
+    {
+      "case": "1000 vs 1000, B loses",
+      "rc": [
+        {
+          "username": "tsv1o9ty5y",
+          "before": 1000,
+          "after": 1010,
+          "delta": 10
+        },
+        {
+          "username": "twvcm5g8q0",
+          "before": 1000,
+          "after": 990,
+          "delta": -10
+        }
+      ],
+      "A": 1010,
+      "B": 990
+    },
+    {
+      "case": "B=11, B loses",
+      "rc": [
+        {
+          "username": "tsv1o9ty5y",
+          "before": 1010,
+          "after": 1020,
+          "delta": 10
+        },
+        {
+          "username": "twvcm5g8q0",
+          "before": 11,
+          "after": 1,
+          "delta": -10
+        }
+      ],
+      "Abefore": 1010,
+      "A": 1020,
+      "B": 1
+    },
+    {
+      "case": "B=10, B loses",
+      "rc": [
+        {
+          "username": "tsv1o9ty5y",
+          "before": 1020,
+          "after": 1030,
+          "delta": 10
+        },
+        {
+          "username": "twvcm5g8q0",
+          "before": 10,
+          "after": 0,
+          "delta": -10
+        }
+      ],
+      "Abefore": 1020,
+      "A": 1030,
+      "B": 0
+    },
+    {
+      "case": "B=5, B loses",
+      "rc": [
+        {
+          "username": "tsv1o9ty5y",
+          "before": 1030,
+          "after": 1040,
+          "delta": 10
+        },
+        {
+          "username": "twvcm5g8q0",
+          "before": 5,
+          "after": 0,
+          "delta": -5
+        }
+      ],
+      "Abefore": 1030,
+      "A": 1040,
+      "B": 0
+    },
+    {
+      "case": "B=0, B loses",
+      "rc": [
+        {
+          "username": "tsv1o9ty5y",
+          "before": 1040,
+          "after": 1050,
+          "delta": 10
+        },
+        {
+          "username": "twvcm5g8q0",
+          "before": 0,
+          "after": 0,
+          "delta": 0
+        }
+      ],
+      "Abefore": 1040,
+      "A": 1050,
+      "B": 0
+    },
+    {
+      "case": "B=0, B wins",
+      "rc": [
+        {
+          "username": "twvcm5g8q0",
+          "before": 0,
+          "after": 10,
+          "delta": 10
+        },
+        {
+          "username": "tsv1o9ty5y",
+          "before": 1050,
+          "after": 1040,
+          "delta": -10
+        }
+      ],
+      "A": 1040,
+      "B": 10
+    }
+  ],
+  "reloginB": 10,
+  "uiRatingB": "10",
+  "s39": [
+    {
+      "step": "resign before start",
+      "C": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "total": 0
+      },
+      "E": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "total": 0
+      }
+    },
+    {
+      "step": "C win",
+      "C": {
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "total": 1
+      },
+      "E": {
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "total": 1
+      }
+    },
+    {
+      "step": "C loss",
+      "C": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "total": 2
+      },
+      "E": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "total": 2
+      }
+    },
+    {
+      "step": "draw",
+      "C": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 1,
+        "total": 3
+      },
+      "E": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 1,
+        "total": 3
+      }
+    },
+    {
+      "step": "C left mid-game",
+      "C": {
+        "wins": 1,
+        "losses": 2,
+        "draws": 1,
+        "total": 4
+      },
+      "E": {
+        "wins": 2,
+        "losses": 1,
+        "draws": 1,
+        "total": 4
+      }
+    },
+    {
+      "step": "C AI win",
+      "C": {
+        "wins": 2,
+        "losses": 2,
+        "draws": 1,
+        "total": 5
+      },
+      "E": {
+        "wins": 2,
+        "losses": 1,
+        "draws": 1,
+        "total": 4
+      }
+    }
+  ],
+  "resignBeforeStart": {
+    "error": {
+      "code": "ILLEGAL_ACTION",
+      "message": "对局尚未开始"
+    }
+  },
+  "confirmDialog": "对局进行中离开房间将判负，确定离开吗？",
+  "cUrlAfterLeave": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/",
+  "eSeesResult_ms": 21,
+  "eResult": "黑方胜\n\n离开房间\n\nt4nbjgml03 1000 → 1010（+10）\ntgtngmc4rd 1000 → 990（-10）\n\n点“开始”可以再来一局。",
+  "after53": {
+    "C": 990,
+    "E": 1010,
+    "before": {
+      "C": 1000,
+      "E": 1000
+    }
+  },
+  "eAfterEndLeave": {
+    "before": 1010,
+    "after": 1010,
+    "stats": {
+      "wins": 2,
+      "losses": 1,
+      "draws": 1,
+      "total": 4
+    }
+  },
+  "cCanCreate": true,
+  "leaveBeforeStart": {
+    "before": [
+      990,
+      {
+        "wins": 1,
+        "losses": 2,
+        "draws": 1,
+        "total": 4
+      }
+    ],
+    "after": [
+      990,
+      {
+        "wins": 1,
+        "losses": 2,
+        "draws": 1,
+        "total": 4
+      }
+    ]
+  },
+  "uiStatsC": "我的战绩\n胜 2\n负 2\n和 1\n总场数 5"
+}

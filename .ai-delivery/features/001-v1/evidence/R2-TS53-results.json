@@ -1,0 +1,465 @@
+{
+  "users": {
+    "C": "tnkjz7w2d1",
+    "E": "twgubi2f3q"
+  },
+  "room": "o14x2dz5oa",
+  "join": 200,
+  "colorsAtStart": [
+    {
+      "username": "tnkjz7w2d1",
+      "isAI": false,
+      "color": "red",
+      "ready": false,
+      "connected": true,
+      "left": false
+    },
+    {
+      "username": "twgubi2f3q",
+      "isAI": false,
+      "color": "black",
+      "ready": false,
+      "connected": true,
+      "left": false
+    }
+  ],
+  "confirmDialog": "对局进行中离开房间将判负，确定离开吗？",
+  "cUrlAfterLeave": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/",
+  "eSawResultNoRefresh": true,
+  "eResultText": "黑方胜\n\n离开房间\n\ntwgubi2f3q 1000 → 1010（+10）\ntnkjz7w2d1 1000 → 990（-10）\n\n点“开始”可以再来一局。",
+  "eStateAfter": {
+    "roomId": "o14x2dz5oa",
+    "game": "chess",
+    "mode": "online",
+    "version": 6,
+    "host": "twgubi2f3q",
+    "members": [
+      {
+        "username": "twgubi2f3q",
+        "connected": true
+      }
+    ],
+    "chess": {
+      "status": "finished",
+      "players": [
+        {
+          "username": "tnkjz7w2d1",
+          "isAI": false,
+          "color": "red",
+          "ready": false,
+          "connected": false,
+          "left": true
+        },
+        {
+          "username": "twgubi2f3q",
+          "isAI": false,
+          "color": "black",
+          "ready": false,
+          "connected": true,
+          "left": false
+        }
+      ],
+      "myColor": "black",
+      "turn": null,
+      "inCheck": null,
+      "board": [
+        {
+          "x": 0,
+          "y": 0,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "color": "red",
+          "revealed": true,
+          "type": "king"
+        },
+        {
+          "x": 5,
+          "y": 0,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 6,
+          "y": 0,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 7,
+          "y": 0,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 8,
+          "y": 0,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "color": "red",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 0,
+          "y": 9,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 1,
+          "y": 9,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 2,
+          "y": 9,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 3,
+          "y": 9,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 4,
+          "y": 9,
+          "color": "black",
+          "revealed": true,
+          "type": "king"
+        },
+        {
+          "x": 5,
+          "y": 9,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 6,
+          "y": 9,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 7,
+          "y": 9,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        },
+        {
+          "x": 8,
+          "y": 9,
+          "color": "black",
+          "revealed": false,
+          "type": null
+        }
+      ],
+      "captured": [],
+      "lastMove": null,
+      "moveCount": 0,
+      "drawOffer": null,
+      "result": {
+        "winner": "black",
+        "reason": "left",
+        "settled": true,
+        "ratingChanges": [
+          {
+            "username": "twgubi2f3q",
+            "before": 1000,
+            "after": 1010,
+            "delta": 10
+          },
+          {
+            "username": "tnkjz7w2d1",
+            "before": 1000,
+            "after": 990,
+            "delta": -10
+          }
+        ]
+      }
+    }
+  },
+  "eBodyText": "帅\nDeonGame\n对战游戏大厅\nT\ntwgubi2f3q\n退出登录\n中国象棋盲棋\n\n联机对战 · 房主 twgubi2f3q\n\ntwgubi2f3q（我）\n离开房间\ntnkjz7w2d1\n红方\n已离开\n楚 河\n汉 界\n帅\n将\ntwgubi2f3q\n我\n黑方\n对局状态\n已结束\n轮到\n—\n我的执子\n黑方\n开始\n黑方胜\n\n离开房间\n\ntwgubi2f3q 1000 → 1010（+10）\ntnkjz7w2d1 1000 → 990（-10）\n\n点“开始”可以再来一局。\n\n被吃的棋子\n\n暂无\n\n盲棋规则\n除将帅外棋子开局随机打乱、背面朝上。\n暗子第一步按所在位置的棋子走法移动，走完即翻开。\n翻开后按真实身份走；士、象可以出九宫、过河。\n胜 +10 分，负 −10 分（最低 0），和棋不变。",
+  "eBodyText13s": "帅\nDeonGame\n对战游戏大厅\nT\ntwgubi2f3q\n退出登录\n中国象棋盲棋\n\n联机对战 · 房主 twgubi2f3q\n\ntwgubi2f3q（我）\n离开房间\ntnkjz7w2d1\n红方\n已离开\n楚 河\n汉 界\n帅\n将\ntwgubi2f3q\n我\n黑方\n对局状态\n已结束\n轮到\n—\n我的执子\n黑方\n开始\n黑方胜\n\n离开房间\n\ntwgubi2f3q 1000 → 1010（+10）\ntnkjz7w2d1 1000 → 990（-10）\n\n点“开始”可以再来一局。\n\n被吃的棋子\n\n暂无\n\n盲棋规则\n除将帅外棋子开局随机打乱、背面朝上。\n暗子第一步按所在位置的棋子走法移动，走完即翻开。\n翻开后按真实身份走；士、象可以出九宫、过河。\n胜 +10 分，负 −10 分（最低 0），和棋不变。",
+  "eState13s": [
+    {
+      "username": "tnkjz7w2d1",
+      "isAI": false,
+      "color": "red",
+      "ready": false,
+      "connected": false,
+      "left": true
+    },
+    {
+      "username": "twgubi2f3q",
+      "isAI": false,
+      "color": "black",
+      "ready": false,
+      "connected": true,
+      "left": false
+    }
+  ],
+  "e390": {
+    "sw": 654,
+    "cw": 390
+  },
+  "meC": {
+    "user": {
+      "id": "195",
+      "username": "tnkjz7w2d1",
+      "chessRating": 990,
+      "pokerBalance": 1000,
+      "chessStats": {
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "total": 1
+      }
+    },
+    "currentRoomId": null
+  },
+  "meE": {
+    "user": {
+      "id": "196",
+      "username": "twgubi2f3q",
+      "chessRating": 1010,
+      "pokerBalance": 1000,
+      "chessStats": {
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "total": 1
+      }
+    },
+    "currentRoomId": "o14x2dz5oa"
+  },
+  "cLobbyText": "帅\nDeonGame\n对战游戏大厅\nT\ntnkjz7w2d1\n退出登录\n游戏大厅\n\n加入别人的房间，或者自己开一个。房间列表自动刷新。\n\n创建房间\n游戏类型\t房主\t人数\t状态\t\n操作\n\n中国象棋盲棋\ttwgubi2f3q\t1/2\t可加入\t加入\n我的资产\n象棋积分\n990\n德州筹码余额\n1,000\n我的战绩\n胜 0\n负 1\n和 0\n总场数 1\n象棋积分排行榜\n名次\t用户名\t积分\n1\ttkno3medpw\t1230\n2\ttsv1o9ty5y\t1040\n3\tt0hu2zmsza\t1010\n3\tt4nbjgml03\t1010\n3\tt5kxpc41kv\t1010\n3\tt7z9be5bwe\t1010\n3\tta0zblpcf6\t1010\n3\ttbdt21rvdt\t1010\n3\tte1vyph6ho\t1010\n3\tteau0qwd18\t1010\n3\ttizul8dciq\t1010\n3\ttk4rv6eszx\t1010\n3\ttkcquhq33c\t1010\n3\ttkok4jxle9\t1010\n3\ttlzwk7ntw1\t1010\n3\ttrnw9fdhnd\t1010\n3\ttsrfdtvu5o\t1010\n3\tttq6pg13ro\t1010\n3\ttuc44gokow\t1010\n3\ttwgubi2f3q\t1010\n3\ttyj8fg2b62\t1010\n22\tTe0ez4oynr\t1000\n22\tt0hj9uh56o\t1000\n22\tt1wqz7f2w5\t1000\n22\tt24mc55hs8\t1000\n22\tt27ejjh4pv\t1000\n22\tt29v0c3qm8\t1000\n22\tt2itgm4bxz\t1000\n22\tt39npi5n82\t1000\n22\tt4tp8dc7zd\t1000\n22\tt52g7ectq9\t1000\n22\tt60hgj36aj\t1000\n22\tt68ia0hmez\t1000\n22\tt6oh0ewp88\t1000\n22\tt7iru8touc\t1000\n22\tt7xijj9li1\t1000\n22\tt9dxqomx1v\t1000\n22\tt9h3s5f0c1\t1000\n22\tt9rdgf7o2e\t1000\n22\tta81h6mi7e\t1000\n22\ttanmpjeobn\t1000\n22\ttav18fsozd\t1000\n22\ttb20irzzox\t1000\n22\ttb5wkp20m3\t1000\n22\ttbfpat8eyt\t1000\n22\ttcdhgpgefe\t1000\n22\ttcwwiqrfdp\t1000\n22\ttd1pic3j08\t1000\n22\ttd9si0p8om\t1000\n22\tte0ez4oynr\t1000",
+  "cCreateNew": {
+    "status": 201,
+    "body": {
+      "roomId": "owwqhhstc6"
+    }
+  },
+  "eLeaveAfterEnd": 204,
+  "meEAfterLeave": {
+    "user": {
+      "id": "196",
+      "username": "twgubi2f3q",
+      "chessRating": 1010,
+      "pokerBalance": 1000,
+      "chessStats": {
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "total": 1
+      }
+    },
+    "currentRoomId": null
+  },
+  "beforeStartLeave": 204,
+  "beforeStart": {
+    "F": {
+      "user": {
+        "id": "197",
+        "username": "t4s884z42o",
+        "chessRating": 1000,
+        "pokerBalance": 1000,
+        "chessStats": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "total": 0
+        }
+      },
+      "currentRoomId": "k8ydaf2ixn"
+    },
+    "G": {
+      "user": {
+        "id": "198",
+        "username": "tpjqzli00n",
+        "chessRating": 1000,
+        "pokerBalance": 1000,
+        "chessStats": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "total": 0
+        }
+      },
+      "currentRoomId": null
+    },
+    "roomState": {
+      "status": "waiting",
+      "players": [
+        {
+          "username": "t4s884z42o",
+          "isAI": false,
+          "color": null,
+          "ready": true,
+          "connected": true,
+          "left": false
+        }
+      ],
+      "myColor": null,
+      "turn": null,
+      "inCheck": null,
+      "board": [],
+      "captured": [],
+      "lastMove": null,
+      "moveCount": 0,
+      "drawOffer": null,
+      "result": null
+    }
+  },
+  "aiStatus": "playing",
+  "aiLeave": 204,
+  "aiMe": {
+    "user": {
+      "id": "199",
+      "username": "tmzbibutyu",
+      "chessRating": 1000,
+      "pokerBalance": 1000,
+      "chessStats": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "total": 0
+      }
+    },
+    "currentRoomId": null
+  }
+}

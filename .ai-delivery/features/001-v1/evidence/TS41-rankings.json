@@ -1,0 +1,578 @@
+{
+  "hands": [
+    {
+      "label": "SF>quads",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "straight-flush"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "8h",
+            "9h"
+          ],
+          "rank": "straight-flush"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Ks",
+            "Kh"
+          ],
+          "rank": "four-of-a-kind"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "quads>FH (B quads)",
+      "expect": "B",
+      "got": "B",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "amount": 40,
+          "handRank": "four-of-a-kind"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "7h",
+            "2d"
+          ],
+          "rank": "full-house"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Ks",
+            "Kh"
+          ],
+          "rank": "four-of-a-kind"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": -20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": 20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "FH>flush",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "full-house"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "9c",
+            "9d"
+          ],
+          "rank": "full-house"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Ah",
+            "3h"
+          ],
+          "rank": "flush"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "flush>straight",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "flush"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "Ah",
+            "2h"
+          ],
+          "rank": "flush"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "7d",
+            "8d"
+          ],
+          "rank": "straight"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "straight>trips",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "straight"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "7h",
+            "8h"
+          ],
+          "rank": "straight"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Qd",
+            "Qs"
+          ],
+          "rank": "three-of-a-kind"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "trips>two pair",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "three-of-a-kind"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "Jd",
+            "Jh"
+          ],
+          "rank": "three-of-a-kind"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "9c",
+            "4d"
+          ],
+          "rank": "two-pair"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "two pair>pair",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "two-pair"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "9c",
+            "4d"
+          ],
+          "rank": "two-pair"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Ad",
+            "Ah"
+          ],
+          "rank": "one-pair"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "pair>high",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "one-pair"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "2d",
+            "3c"
+          ],
+          "rank": "one-pair"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Ah",
+            "Kd"
+          ],
+          "rank": "high-card"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "kicker",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "one-pair"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "Qh",
+            "Ad"
+          ],
+          "rank": "one-pair"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Qd",
+            "Kd"
+          ],
+          "rank": "one-pair"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "6-high straight > wheel",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "straight"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "2d",
+            "6h"
+          ],
+          "rank": "straight"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Ad",
+            "2c"
+          ],
+          "rank": "straight"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "board plays split",
+      "expect": "split",
+      "got": "split",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "amount": 20,
+          "handRank": "straight"
+        },
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 20,
+          "handRank": "straight"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "2d",
+            "3c"
+          ],
+          "rank": "straight"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "4d",
+            "5h"
+          ],
+          "rank": "straight"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 0
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": 0
+        }
+      ],
+      "sum": 0
+    },
+    {
+      "label": "one hole card better",
+      "expect": "A",
+      "got": "A",
+      "pass": true,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "amount": 40,
+          "handRank": "two-pair"
+        }
+      ],
+      "showdown": [
+        {
+          "u": "A",
+          "hole": [
+            "Kd",
+            "3h"
+          ],
+          "rank": "two-pair"
+        },
+        {
+          "u": "B",
+          "hole": [
+            "Qd",
+            "3s"
+          ],
+          "rank": "one-pair"
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "ta81h6mi7e",
+          "kind": "human",
+          "delta": 20
+        },
+        {
+          "seat": 1,
+          "username": "tcwwiqrfdp",
+          "kind": "human",
+          "delta": -20
+        }
+      ],
+      "sum": 0
+    }
+  ],
+  "balances": {
+    "A": 1180,
+    "B": 820
+  }
+}

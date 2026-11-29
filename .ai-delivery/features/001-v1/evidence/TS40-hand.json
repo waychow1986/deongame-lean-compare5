@@ -1,0 +1,375 @@
+{
+  "log": [
+    {
+      "label": "A call (UI)",
+      "commit": [
+        20,
+        20
+      ]
+    },
+    {
+      "label": "B check",
+      "st": 200,
+      "phase": "flop",
+      "pots": [
+        {
+          "amount": 40,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [
+        "Ad",
+        "Kc",
+        "9s"
+      ],
+      "commit": [
+        [
+          "A",
+          20
+        ],
+        [
+          "B",
+          20
+        ]
+      ]
+    },
+    {
+      "label": "B bet 40",
+      "st": 200,
+      "phase": "flop",
+      "pots": [
+        {
+          "amount": 80,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [
+        "Ad",
+        "Kc",
+        "9s"
+      ],
+      "commit": [
+        [
+          "A",
+          20
+        ],
+        [
+          "B",
+          60
+        ]
+      ]
+    },
+    {
+      "label": "A raise to 120",
+      "st": 200,
+      "phase": "flop",
+      "pots": [
+        {
+          "amount": 200,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [
+        "Ad",
+        "Kc",
+        "9s"
+      ],
+      "commit": [
+        [
+          "A",
+          140
+        ],
+        [
+          "B",
+          60
+        ]
+      ]
+    },
+    {
+      "label": "B call",
+      "st": 200,
+      "phase": "turn",
+      "pots": [
+        {
+          "amount": 280,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [
+        "Ad",
+        "Kc",
+        "9s",
+        "4h"
+      ],
+      "commit": [
+        [
+          "A",
+          140
+        ],
+        [
+          "B",
+          140
+        ]
+      ]
+    },
+    {
+      "label": "turn B check",
+      "st": 200,
+      "phase": "turn",
+      "pots": [
+        {
+          "amount": 280,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [
+        "Ad",
+        "Kc",
+        "9s",
+        "4h"
+      ],
+      "commit": [
+        [
+          "A",
+          140
+        ],
+        [
+          "B",
+          140
+        ]
+      ]
+    },
+    {
+      "label": "turn A check",
+      "st": 200,
+      "phase": "river",
+      "pots": [
+        {
+          "amount": 280,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [
+        "Ad",
+        "Kc",
+        "9s",
+        "4h",
+        "3c"
+      ],
+      "commit": [
+        [
+          "A",
+          140
+        ],
+        [
+          "B",
+          140
+        ]
+      ]
+    },
+    {
+      "label": "river B bet 100",
+      "st": 200,
+      "phase": "river",
+      "pots": [
+        {
+          "amount": 380,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [
+        "Ad",
+        "Kc",
+        "9s",
+        "4h",
+        "3c"
+      ],
+      "commit": [
+        [
+          "A",
+          140
+        ],
+        [
+          "B",
+          240
+        ]
+      ]
+    },
+    {
+      "label": "river A call",
+      "st": 200,
+      "phase": "hand-complete",
+      "pots": [
+        {
+          "amount": 480,
+          "eligibleSeats": [
+            0,
+            1
+          ]
+        }
+      ],
+      "board": [
+        "Ad",
+        "Kc",
+        "9s",
+        "4h",
+        "3c"
+      ],
+      "commit": [
+        [
+          "A",
+          240
+        ],
+        [
+          "B",
+          240
+        ]
+      ]
+    }
+  ],
+  "seatA": 0,
+  "phase0": "waiting",
+  "hook": {
+    "status": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "pre": {
+    "button": 0,
+    "toAct": 0,
+    "seats": [
+      {
+        "seat": 0,
+        "u": "t9rdgf7o2e",
+        "c": 10,
+        "hole": [
+          "As",
+          "Ah"
+        ]
+      },
+      {
+        "seat": 1,
+        "u": "topwd83keu",
+        "c": 20,
+        "hole": null
+      }
+    ],
+    "Bview": [
+      {
+        "seat": 0,
+        "hole": null
+      },
+      {
+        "seat": 1,
+        "hole": [
+          "7c",
+          "2d"
+        ]
+      }
+    ],
+    "handNumber": 1,
+    "opts": {
+      "canFold": true,
+      "canCheck": false,
+      "callAmount": 10,
+      "minRaiseTo": 40,
+      "maxRaiseTo": 1000,
+      "remainingThisHand": 990
+    }
+  },
+  "lfA": {
+    "pot": "30",
+    "phase": "翻牌前",
+    "cur": "t9rdgf7o2e",
+    "dealer": "座位 0 · t9rdgf7o2e",
+    "remain": "990"
+  },
+  "lastHand": {
+    "handNumber": 1,
+    "winners": [
+      {
+        "seat": 0,
+        "username": "t9rdgf7o2e",
+        "amount": 480,
+        "handRank": "three-of-a-kind"
+      }
+    ],
+    "showdown": [
+      {
+        "seat": 0,
+        "username": "t9rdgf7o2e",
+        "holeCards": [
+          "As",
+          "Ah"
+        ],
+        "handRank": "three-of-a-kind",
+        "bestFive": [
+          "As",
+          "Ah",
+          "Ad",
+          "Kc",
+          "9s"
+        ]
+      },
+      {
+        "seat": 1,
+        "username": "topwd83keu",
+        "holeCards": [
+          "7c",
+          "2d"
+        ],
+        "handRank": "high-card",
+        "bestFive": [
+          "7c",
+          "Ad",
+          "Kc",
+          "9s",
+          "4h"
+        ]
+      }
+    ],
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "t9rdgf7o2e",
+        "kind": "human",
+        "delta": 240
+      },
+      {
+        "seat": 1,
+        "username": "topwd83keu",
+        "kind": "human",
+        "delta": -240
+      }
+    ],
+    "settled": false
+  },
+  "resultTextB": "第 1 手结果\nt9rdgf7o2e 赢得 480（三条）\nt9rdgf7o2e\nA\n♠\nA\n♥\n三条\ntopwd83keu\n7\n♣\n2\n♦\n高牌\nt9rdgf7o2e\n+240\ntopwd83keu\n-240",
+  "balances": {
+    "A": 1240,
+    "B": 760
+  },
+  "reloginA": 1240
+}

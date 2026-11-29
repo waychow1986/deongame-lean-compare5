@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "dependencies": [
+    {
+      "name": "postgres",
+      "kind": "postgresql",
+      "purpose": "持久保存账号（用户名、密码散列）、登录会话、象棋积分与战绩、德州筹码余额。进行中的房间与对局只在应用内存中，不写入数据库。需要 PostgreSQL 12 或更高版本。",
+      "recommendation": {
+        "form": "container",
+        "reason": "项目还没有系统现状与客户偏好记录；PostgreSQL 是开源组件，由平台以容器运行最简单，dev 与 test 各一个独立实例即可。客户有现成的 PostgreSQL（含托管 PostgreSQL）时可改为客户提供，应用支持 SSLMODE=require。"
+      },
+      "realInstance": {
+        "dev": true,
+        "test": true
+      },
+      "access": {
+        "fields": [
+          {
+            "name": "ADDRESS",
+            "purpose": "PostgreSQL 服务地址",
+            "target": true,
+            "example": "<主机名>:<端口>"
+          },
+          {
+            "name": "DATABASE",
+            "purpose": "应用使用的数据库名",
+            "example": "<数据库名>"
+          },
+          {
+            "name": "USERNAME",
+            "purpose": "应用连接数据库的用户名，需要在该数据库中建表、建 schema 的权限",
+            "example": "<用户名>"
+          },
+          {
+            "name": "PASSWORD",
+            "purpose": "应用连接数据库的口令",
+            "secret": true
+          },
+          {
+            "name": "SSLMODE",
+            "purpose": "连接是否使用 TLS：disable 或 require",
+            "example": "disable"
+          }
+        ]
+      },
+      "probe": {
+        "path": "scripts/probes/postgres.sh"
+      },
+      "container": {
+        "image": "docker.io/library/postgres:16-bookworm",
+        "ports": [
+          {
+            "name": "postgres",
+            "port": 5432
+          }
+        ],
+        "health": {
+          "port": "postgres"
+        },
+        "env": {
+          "POSTGRES_USER": "deongame",
+          "POSTGRES_DB": "deongame",
+          "POSTGRES_PASSWORD": "{{secret.DB_PASSWORD}}",
+          "PGDATA": "/var/lib/postgresql/data/pgdata"
+        },
+        "generatedSecrets": [
+          "DB_PASSWORD"
+        ],
+        "storage": {
+          "path": "/var/lib/postgresql/data",
+          "sizeGi": 2
+        },
+        "runAs": {
+          "user": 999,
+          "group": 999
+        },
+        "connection": {
+          "ADDRESS": "{{host}}:{{port.postgres}}",
+          "DATABASE": "deongame",
+          "USERNAME": "deongame",
+          "PASSWORD": "{{secret.DB_PASSWORD}}",
+          "SSLMODE": "disable"
+        }
+      },
+      "sharing": {
+        "description": "复用其他项目的 PostgreSQL 实例时，为本项目单独建一个数据库与只属于它的登录用户（该用户拥有该数据库），不与其他项目共用数据库；应用的表都建在该数据库中。编码与部署前验证共用 dev 实例时，集成测试每个进程使用自己的 schema（it_<运行编号>_<进程号>），结束时删除，与应用默认的 public schema 互不干扰。"
+      }
+    }
+  ],
+  "secrets": [
+    {
+      "name": "TEST_HOOKS_TOKEN",
+      "purpose": "测试造数入口（/api/test/*，指定象棋局面与德州发牌顺序）的开关与口令：应用只在设置了该值时开放这些入口，请求须在 X-Test-Hooks-Token 头中带同一个值。只为 dev 与 test 环境提供；正式运行环境不提供，造数入口即不存在（返回 404）。dev 与 test 各用一个随机的长字符串（至少 32 个字符）。",
+      "environments": [
+        "dev",
+        "test"
+      ],
+      "required": true
+    }
+  ]
+}

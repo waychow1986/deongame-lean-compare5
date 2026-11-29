@@ -1,0 +1,76 @@
+{
+  "pokerRow1": "德州扑克\ttnlu395o25\t1/9\t可加入\t加入",
+  "bTableText": "底池 30\n翻牌前 · 第 1 手\ntnlu395o25\n余额\n1,000\n本手投入\n20\n20\nQ\n♦\n6\n♣\ntcdhgpgefe\nD\n余额\n1,000\n本手投入\n10\n行动中\n10\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位",
+  "aTableText": "底池 30\n翻牌前 · 第 1 手\n8\n♠\n4\n♠\ntnlu395o25\n余额\n1,000\n本手投入\n20\n20\ntcdhgpgefe\nD\n余额\n1,000\n本手投入\n10\n行动中\n10\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位\n空座位",
+  "pokerRow2": [
+    {
+      "id": "cdbyk72j6e",
+      "game": "poker",
+      "host": "tnlu395o25",
+      "members": [
+        "tnlu395o25",
+        "tcdhgpgefe"
+      ],
+      "playerCount": 2,
+      "capacity": 9,
+      "full": false,
+      "status": "playing"
+    }
+  ],
+  "cRowCountImmediately": 1,
+  "cJoinAlert": [
+    "房间不存在或已关闭×"
+  ],
+  "joinClosedApi": {
+    "status": 404,
+    "body": {
+      "error": {
+        "code": "NOT_FOUND",
+        "message": "房间不存在或已关闭"
+      }
+    }
+  },
+  "cMe": null,
+  "cDirectUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/cdbyk72j6e",
+  "cDirectAlerts": [
+    "房间不存在或已关闭"
+  ],
+  "aiListed": false,
+  "aiRowUI": 0,
+  "aiListedAfter": false,
+  "st13": "playing",
+  "gJoinPlaying": {
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "ROOM_FULL",
+        "message": "房间已满"
+      }
+    }
+  },
+  "members13": [
+    "tpdb8r9pmq",
+    "tyj8fg2b62"
+  ],
+  "concurrent": [
+    {
+      "status": 200,
+      "body": {
+        "roomId": "cssaqrs9pd"
+      }
+    },
+    {
+      "status": 409,
+      "body": {
+        "error": {
+          "code": "ROOM_FULL",
+          "message": "房间已满"
+        }
+      }
+    }
+  ],
+  "members13c": [
+    "td1pic3j08",
+    "t2itgm4bxz"
+  ]
+}

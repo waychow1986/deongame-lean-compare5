@@ -1,0 +1,231 @@
+{
+  "r47": [
+    {
+      "label": "bal1",
+      "v": 1,
+      "before": 1,
+      "join": 200,
+      "inHand": true,
+      "committed": 20,
+      "myRemaining": 980,
+      "uiRemain": "980",
+      "uiSeatBal": "1",
+      "delta": -20,
+      "after": -19,
+      "sum": 0
+    },
+    {
+      "label": "bal0",
+      "v": 0,
+      "before": 0,
+      "join": 200,
+      "inHand": true,
+      "committed": 20,
+      "myRemaining": 980,
+      "uiRemain": "980",
+      "uiSeatBal": "0",
+      "delta": -20,
+      "after": -20,
+      "sum": 0
+    },
+    {
+      "label": "bal-1",
+      "v": -1,
+      "before": -1,
+      "join": 200,
+      "inHand": true,
+      "committed": 20,
+      "myRemaining": 980,
+      "uiRemain": "980",
+      "uiSeatBal": "-1",
+      "delta": -20,
+      "after": -21,
+      "sum": 0
+    },
+    {
+      "label": "bal-5000",
+      "v": -5000,
+      "before": -5000,
+      "join": 200,
+      "inHand": true,
+      "committed": 20,
+      "myRemaining": 980,
+      "uiRemain": "980",
+      "uiSeatBal": "-5,000",
+      "delta": -20,
+      "after": -5020,
+      "sum": 0
+    },
+    {
+      "label": "neg-win",
+      "v": null,
+      "before": -5020,
+      "join": 200,
+      "inHand": true,
+      "committed": 20,
+      "myRemaining": 980,
+      "uiRemain": "980",
+      "uiSeatBal": "-5,020",
+      "delta": 20,
+      "after": -5000,
+      "sum": 0
+    }
+  ],
+  "relogin": -5000,
+  "lobbyBal": "-5,000",
+  "chess": [
+    1000,
+    1000
+  ],
+  "t48": {
+    "Aopts0": null,
+    "Bopts0": {
+      "canFold": true,
+      "canCheck": false,
+      "callAmount": 10,
+      "minRaiseTo": 40,
+      "maxRaiseTo": 1000,
+      "remainingThisHand": 990
+    },
+    "Bcall": 200,
+    "AoptsAfterBcall": {
+      "canFold": true,
+      "canCheck": true,
+      "callAmount": 0,
+      "minRaiseTo": 40,
+      "maxRaiseTo": 1000,
+      "remainingThisHand": 980
+    },
+    "A1001": {
+      "code": "ILLEGAL_ACTION",
+      "message": "超过本手可投入额，最多加注到 1000"
+    },
+    "A999": 422,
+    "afterA999": {
+      "A": {
+        "kind": "human",
+        "username": "t39npi5n82",
+        "balance": 5,
+        "connected": true,
+        "leavingAfterHand": false,
+        "inHand": true,
+        "folded": false,
+        "allIn": false,
+        "committedThisHand": 981,
+        "committedThisStreet": 981,
+        "holeCards": [
+          "2c",
+          "7d"
+        ]
+      },
+      "remain": 19
+    },
+    "uiRemainAfter999": "19",
+    "Bopts": {
+      "canFold": true,
+      "canCheck": false,
+      "callAmount": 961,
+      "minRaiseTo": 1000,
+      "maxRaiseTo": 1000,
+      "remainingThisHand": 980
+    },
+    "Ballin": 200,
+    "AoptsFacingAllin": {
+      "canFold": true,
+      "canCheck": false,
+      "callAmount": 19,
+      "minRaiseTo": null,
+      "maxRaiseTo": 1000,
+      "remainingThisHand": 19
+    },
+    "Araise1001": {
+      "code": "ILLEGAL_ACTION",
+      "message": "当前不能加注"
+    },
+    "Acall": 200,
+    "afterCall": {
+      "A": {
+        "kind": "human",
+        "username": "t39npi5n82",
+        "balance": 5,
+        "connected": true,
+        "leavingAfterHand": false,
+        "inHand": false,
+        "folded": false,
+        "allIn": true,
+        "committedThisHand": 1000,
+        "committedThisStreet": 0,
+        "holeCards": [
+          "2c",
+          "7d"
+        ]
+      },
+      "phase": "hand-complete",
+      "myOptions": null
+    },
+    "lastHand": {
+      "handNumber": 6,
+      "winners": [
+        {
+          "seat": 0,
+          "username": "t68ia0hmez",
+          "amount": 2000,
+          "handRank": "one-pair"
+        }
+      ],
+      "showdown": [
+        {
+          "seat": 0,
+          "username": "t68ia0hmez",
+          "holeCards": [
+            "As",
+            "Ah"
+          ],
+          "handRank": "one-pair",
+          "bestFive": [
+            "As",
+            "Ah",
+            "Kd",
+            "Qs",
+            "9h"
+          ]
+        },
+        {
+          "seat": 1,
+          "username": "t39npi5n82",
+          "holeCards": [
+            "2c",
+            "7d"
+          ],
+          "handRank": "high-card",
+          "bestFive": [
+            "7d",
+            "Kd",
+            "Qs",
+            "9h",
+            "4c"
+          ]
+        }
+      ],
+      "deltas": [
+        {
+          "seat": 0,
+          "username": "t68ia0hmez",
+          "kind": "human",
+          "delta": 1000
+        },
+        {
+          "seat": 1,
+          "username": "t39npi5n82",
+          "kind": "human",
+          "delta": -1000
+        }
+      ],
+      "settled": true
+    },
+    "balances": {
+      "A": -995,
+      "B": 101000
+    }
+  }
+}

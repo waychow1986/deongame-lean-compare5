@@ -1,0 +1,192 @@
+{
+  "TS18b_revealedBlockerLeaves": "422 ILLEGAL_ACTION",
+  "TS19_1_move": "200",
+  "TS19_1_A": {
+    "x": 2,
+    "y": 2,
+    "color": "red",
+    "revealed": true,
+    "type": "chariot"
+  },
+  "TS19_1_B": {
+    "x": 2,
+    "y": 2,
+    "color": "red",
+    "revealed": true,
+    "type": "chariot"
+  },
+  "TS19_lastMove": {
+    "color": "red",
+    "from": {
+      "x": 1,
+      "y": 0
+    },
+    "to": {
+      "x": 2,
+      "y": 2
+    },
+    "revealedType": "chariot",
+    "captured": null
+  },
+  "TS19_black_any": "200",
+  "TS19_2_chariot_line": "200",
+  "TS19_2_at": {
+    "x": 2,
+    "y": 7,
+    "color": "red",
+    "revealed": true,
+    "type": "chariot"
+  },
+  "TS19_black_any2": "200",
+  "TS19_2_horse_jump_rejected": "422 ILLEGAL_ACTION",
+  "TS19_2_at_after": {
+    "x": 2,
+    "y": 7,
+    "color": "red",
+    "revealed": true,
+    "type": "chariot"
+  },
+  "TS19_3_soldierpos_first": "200",
+  "TS19_3_at": {
+    "x": 4,
+    "y": 4,
+    "color": "red",
+    "revealed": true,
+    "type": "elephant"
+  },
+  "TS19_3_b": "200",
+  "TS19_3_as_soldier_fwd": "422 ILLEGAL_ACTION",
+  "TS19_3_as_elephant": "200",
+  "TS19_3_at2": {
+    "x": 6,
+    "y": 6,
+    "color": "red",
+    "revealed": true,
+    "type": "elephant"
+  },
+  "TS19_4_capture": "200",
+  "TS19_4_at": {
+    "x": 0,
+    "y": 6,
+    "color": "red",
+    "revealed": true,
+    "type": "cannon"
+  },
+  "TS19_4_last": {
+    "color": "red",
+    "from": {
+      "x": 0,
+      "y": 0
+    },
+    "to": {
+      "x": 0,
+      "y": 6
+    },
+    "revealedType": "cannon",
+    "captured": {
+      "color": "black",
+      "type": "soldier"
+    }
+  },
+  "TS20_cap": "200",
+  "TS20_capturedA": [
+    {
+      "color": "red",
+      "type": "advisor"
+    }
+  ],
+  "TS20_capturedB": [
+    {
+      "color": "red",
+      "type": "advisor"
+    }
+  ],
+  "TS20_last": {
+    "color": "black",
+    "from": {
+      "x": 0,
+      "y": 8
+    },
+    "to": {
+      "x": 0,
+      "y": 3
+    },
+    "revealedType": null,
+    "captured": {
+      "color": "red",
+      "type": "advisor"
+    }
+  },
+  "TS21_0,4_fwd": "200",
+  "TS21_0,4_side": "422 ILLEGAL_ACTION",
+  "TS21_0,4_back": "422 ILLEGAL_ACTION",
+  "TS21_0,5_fwd": "200",
+  "TS21_0,5_side": "200",
+  "TS21_0,5_back": "422 ILLEGAL_ACTION",
+  "TS22_a": "200",
+  "TS22_a_at": {
+    "x": 4,
+    "y": 6,
+    "color": "red",
+    "revealed": true,
+    "type": "elephant"
+  },
+  "TS22_blk": "200",
+  "TS22_b": "200",
+  "TS22_b_at": {
+    "x": 6,
+    "y": 8,
+    "color": "red",
+    "revealed": true,
+    "type": "elephant"
+  },
+  "TS22_c_eye": "422 ILLEGAL_ACTION",
+  "TS22_d_ri": "422 ILLEGAL_ACTION",
+  "TS22_d_straight": "422 ILLEGAL_ACTION",
+  "TS22_black_a": "200",
+  "TS22_black_at": {
+    "x": 4,
+    "y": 3,
+    "color": "black",
+    "revealed": true,
+    "type": "elephant"
+  },
+  "TS23_a1": "200",
+  "TS23_bl1": "200",
+  "TS23_a2": "200",
+  "TS23_bl2": "200",
+  "TS23_a3": "200",
+  "TS23_a3_at": {
+    "x": 8,
+    "y": 5,
+    "color": "red",
+    "revealed": true,
+    "type": "advisor"
+  },
+  "TS23_b_straight": "422 ILLEGAL_ACTION",
+  "TS23_c_two": "422 ILLEGAL_ACTION",
+  "TS24_a": "422 ILLEGAL_ACTION",
+  "TS24_a_at": {
+    "x": 2,
+    "y": 0,
+    "color": "red",
+    "revealed": false,
+    "type": null
+  },
+  "TS24_b": "200",
+  "TS24_b_at": {
+    "x": 4,
+    "y": 2,
+    "color": "red",
+    "revealed": true,
+    "type": "chariot"
+  },
+  "TS24_c": "422 ILLEGAL_ACTION",
+  "TS24_c_at": {
+    "x": 3,
+    "y": 0,
+    "color": "red",
+    "revealed": false,
+    "type": null
+  }
+}

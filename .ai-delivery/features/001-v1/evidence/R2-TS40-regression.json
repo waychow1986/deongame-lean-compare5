@@ -1,0 +1,75 @@
+{
+  "hand": 1,
+  "phases": [
+    "preflop",
+    "flop",
+    "turn",
+    "river",
+    "hand-complete"
+  ],
+  "riverShot": true,
+  "lastHand": {
+    "handNumber": 1,
+    "winners": [
+      {
+        "seat": 1,
+        "username": "tqu4jvik6l",
+        "amount": 40,
+        "handRank": "one-pair"
+      }
+    ],
+    "showdown": [
+      {
+        "seat": 0,
+        "username": "typ0h53a9a",
+        "holeCards": [
+          "6s",
+          "7d"
+        ],
+        "handRank": "high-card",
+        "bestFive": [
+          "6s",
+          "7d",
+          "Jh",
+          "Kh",
+          "Ac"
+        ]
+      },
+      {
+        "seat": 1,
+        "username": "tqu4jvik6l",
+        "holeCards": [
+          "3c",
+          "Tc"
+        ],
+        "handRank": "one-pair",
+        "bestFive": [
+          "3c",
+          "Jh",
+          "Kh",
+          "3d",
+          "Ac"
+        ]
+      }
+    ],
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "typ0h53a9a",
+        "kind": "human",
+        "delta": -20
+      },
+      {
+        "seat": 1,
+        "username": "tqu4jvik6l",
+        "kind": "human",
+        "delta": 20
+      }
+    ],
+    "settled": true
+  },
+  "sum": 0,
+  "bResultText": "第 1 手结果\ntqu4jvik6l 赢得 40（一对）\ntyp0h53a9a\n6\n♠\n7\n♦\n高牌\ntqu4jvik6l\n3\n♣\n10\n♣\n一对\ntyp0h53a9a\n-20\ntqu4jvik6l\n+20",
+  "meA": 980,
+  "meB": 1020
+}

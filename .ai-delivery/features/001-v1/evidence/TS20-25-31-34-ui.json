@@ -1,0 +1,168 @@
+{
+  "capSeen": true,
+  "capBlack": "黑马\n馬",
+  "capRed": "黑马\n馬",
+  "black09": "0,9 红车",
+  "c_status": "playing",
+  "c_turn": "black",
+  "c_inCheck": "black",
+  "d": 200,
+  "d_status": "playing",
+  "d_turn": "black",
+  "b": 200,
+  "b_result": {
+    "winner": "red",
+    "reason": "stalemate",
+    "settled": false,
+    "ratingChanges": []
+  },
+  "b_inCheck": null,
+  "b_resultTextBlack": "红方胜\n\n困毙\n\ntpeur7np3d 1000 → 1010（+10）\ntu4pu2bqi4 1000 → 990（-10）\n\n点“开始”可以再来一局。",
+  "b_resultTextRed": "红方胜\n\n困毙\n\ntpeur7np3d 1000 → 1010（+10）\ntu4pu2bqi4 1000 → 990（-10）\n\n点“开始”可以再来一局。",
+  "newGameColorsA": "black",
+  "dbg": {
+    "status": "finished",
+    "players": [
+      {
+        "username": "tu4pu2bqi4",
+        "isAI": false,
+        "color": "red",
+        "ready": false,
+        "connected": true
+      },
+      {
+        "username": "tpeur7np3d",
+        "isAI": false,
+        "color": "black",
+        "ready": false,
+        "connected": true
+      }
+    ],
+    "myColor": "black",
+    "turn": null,
+    "inCheck": null,
+    "board": [
+      {
+        "x": 4,
+        "y": 0,
+        "color": "red",
+        "revealed": true,
+        "type": "king"
+      },
+      {
+        "x": 0,
+        "y": 8,
+        "color": "red",
+        "revealed": true,
+        "type": "chariot"
+      },
+      {
+        "x": 3,
+        "y": 9,
+        "color": "black",
+        "revealed": true,
+        "type": "king"
+      },
+      {
+        "x": 8,
+        "y": 9,
+        "color": "red",
+        "revealed": true,
+        "type": "chariot"
+      }
+    ],
+    "captured": [],
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 8,
+        "y": 0
+      },
+      "to": {
+        "x": 8,
+        "y": 9
+      },
+      "revealedType": null,
+      "captured": null
+    },
+    "moveCount": 1,
+    "drawOffer": null,
+    "result": {
+      "winner": "red",
+      "reason": "checkmate",
+      "settled": true,
+      "ratingChanges": [
+        {
+          "username": "tu4pu2bqi4",
+          "before": 990,
+          "after": 1000,
+          "delta": 10
+        },
+        {
+          "username": "tpeur7np3d",
+          "before": 1010,
+          "after": 1000,
+          "delta": -10
+        }
+      ]
+    }
+  },
+  "mateNoRefresh_ms": 2,
+  "mateBlack": "红方胜\n\n将死\n\ntu4pu2bqi4 990 → 1000（+10）\ntpeur7np3d 1010 → 1000（-10）\n\n点“开始”可以再来一局。",
+  "mateRed": "红方胜\n\n将死\n\ntu4pu2bqi4 990 → 1000（+10）\ntpeur7np3d 1010 → 1000（-10）\n\n点“开始”可以再来一局。",
+  "mateResult": {
+    "winner": "red",
+    "reason": "checkmate",
+    "settled": true,
+    "ratingChanges": [
+      {
+        "username": "tu4pu2bqi4",
+        "before": 990,
+        "after": 1000,
+        "delta": 10
+      },
+      {
+        "username": "tpeur7np3d",
+        "before": 1010,
+        "after": 1000,
+        "delta": -10
+      }
+    ]
+  },
+  "afterEndMove": {
+    "error": {
+      "code": "ILLEGAL_ACTION",
+      "message": "对局已结束"
+    }
+  },
+  "afterEndResign": {
+    "error": {
+      "code": "ILLEGAL_ACTION",
+      "message": "对局已结束"
+    }
+  },
+  "meA": {
+    "id": "48",
+    "username": "tpeur7np3d",
+    "chessRating": 1000,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "total": 2
+    }
+  },
+  "meB": {
+    "id": "49",
+    "username": "tu4pu2bqi4",
+    "chessRating": 1000,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "total": 2
+    }
+  }
+}

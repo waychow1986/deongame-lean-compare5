@@ -1,0 +1,16 @@
+{
+  "dialog": "确定认输吗？",
+  "redSees_ms": 526,
+  "redResult": "红方胜\n\n认输\n\ntlzwk7ntw1 1000 → 1010（+10）\ntuefovjshn 1000 → 990（-10）\n\n点“开始”可以再来一局。",
+  "blackResult": "红方胜\n\n认输\n\ntlzwk7ntw1 1000 → 1010（+10）\ntuefovjshn 1000 → 990（-10）\n\n点“开始”可以再来一局。",
+  "ratings": {
+    "red": [
+      1000,
+      1010
+    ],
+    "black": [
+      1000,
+      990
+    ]
+  }
+}
