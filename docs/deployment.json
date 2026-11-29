@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "services": [
+    {
+      "name": "deongame",
+      "description": "DeonGame 游戏大厅：一个 Node.js 进程同时提供浏览器界面（静态文件）、/api 下的 HTTP JSON 接口、对局规则引擎与电脑对手；账号数据存 PostgreSQL，房间与进行中的对局在进程内存中（单实例）。",
+      "build": {
+        "context": ".",
+        "file": "Dockerfile"
+      },
+      "port": 8080,
+      "healthPath": "/healthz",
+      "exposed": true
+    }
+  ],
+  "operations": {
+    "errorLogRules": [
+      {
+        "name": "app-error-log",
+        "structured": {
+          "field": "level",
+          "values": [
+            "error",
+            "fatal"
+          ],
+          "messageField": "msg"
+        },
+        "severity": "high"
+      },
+      {
+        "name": "app-warn-burst",
+        "structured": {
+          "field": "level",
+          "values": [
+            "warn"
+          ],
+          "messageField": "msg"
+        },
+        "severity": "low",
+        "threshold": {
+          "windowMinutes": 10,
+          "count": 20
+        }
+      },
+      {
+        "name": "node-uncaught-error",
+        "pattern": "^(?<message>[A-Za-z]*Error(?: \\[[A-Z_]+\\])?: .+)$",
+        "severity": "high"
+      }
+    ]
+  }
+}
