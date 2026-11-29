@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S9",
+  "result": "done",
+  "summary": "批次 1 的 AC-1～AC-20 都已实现（账号、大厅与房间、盲棋联机与人机、积分/战绩/排行榜、德州扑克含电脑玩家与负余额、断线与离开、测试造数入口、浏览器界面、Dockerfile）。实测：lint、typecheck、build 通过；单元测试 25 项通过（约 0.3 秒）；集成测试 18 项通过（连 dev PostgreSQL，约 2 秒）；新写的端到端用例 8 个在本机 localhost + dev 实例运行全部通过（约 16 秒）；没有既有端到端用例，部署到测试环境与 functionalTests 由平台执行，本会话未验证。",
+  "asks": [],
+  "outputs": [
+    "package.json",
+    "package-lock.json",
+    "Dockerfile",
+    ".dockerignore",
+    ".gitignore",
+    "tsconfig.json",
+    "tsconfig.server.json",
+    "tsconfig.web.json",
+    "vite.config.ts",
+    "vitest.unit.config.ts",
+    "vitest.integration.config.ts",
+    "playwright.config.ts",
+    "eslint.config.js",
+    "src/server",
+    "src/web",
+    "tests/unit",
+    "tests/integration",
+    "tests/e2e",
+    ".ai-delivery/features/001-v1/reports/implementation.md",
+    ".ai-delivery/features/001-v1/reports/screenshots"
+  ]
+}
