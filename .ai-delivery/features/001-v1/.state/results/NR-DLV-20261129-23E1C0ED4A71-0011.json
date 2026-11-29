@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S7",
+  "result": "done",
+  "summary": "按 G2 第 1 轮意见修订技术方案：新增 TD-21，增减电脑玩家的请求在任何阶段都接受、在两手之间生效（手牌中加入的电脑本手不发牌，被移出的电脑打完本手后离座），相应更新房间生命周期、bots 接口说明、座位字段 leavingAfterHand 的公开观察点与无障碍控件；核对修订后的规格 FR-017 与原方案的房间生命周期一致，无需改动；登录失败次数限制、重启恢复对局两项改记为 G2 决定不纳入。依赖声明、部署声明、探测脚本与开发者命令不变。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/design.md",
+    ".ai-delivery/features/001-v1/.state/results/NR-DLV-20261129-23E1C0ED4A71-0011.json"
+  ]
+}
