@@ -1,0 +1,311 @@
+{
+  "t44": [
+    {
+      "label": "未轮到的玩家行动(B)",
+      "status": 422,
+      "msg": "还没轮到你行动",
+      "unchanged": true,
+      "before": {
+        "toAct": 0,
+        "phase": "preflop",
+        "pots": "[{\"amount\":30,\"eligibleSeats\":[1,2]}]",
+        "commit": [
+          0,
+          10,
+          20
+        ]
+      }
+    },
+    {
+      "label": "需要跟注时过牌(A)",
+      "status": 422,
+      "msg": "当前需要跟注，不能过牌",
+      "unchanged": true,
+      "before": {
+        "toAct": 0,
+        "phase": "preflop",
+        "pots": "[{\"amount\":30,\"eligibleSeats\":[1,2]}]",
+        "commit": [
+          0,
+          10,
+          20
+        ]
+      }
+    },
+    {
+      "label": "B call",
+      "status": 200,
+      "after": {
+        "toAct": 2,
+        "phase": "preflop",
+        "pots": "[{\"amount\":60,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          20,
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "label": "C check",
+      "status": 200,
+      "after": {
+        "toAct": 1,
+        "phase": "flop",
+        "pots": "[{\"amount\":60,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          20,
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "label": "下注 19（小于大盲）",
+      "status": 422,
+      "msg": "加注额不足，最少加注到 20",
+      "unchanged": true,
+      "before": {
+        "toAct": 1,
+        "phase": "flop",
+        "pots": "[{\"amount\":60,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          20,
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "label": "下注 20",
+      "status": 200,
+      "after": {
+        "toAct": 2,
+        "phase": "flop",
+        "pots": "[{\"amount\":80,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          20,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "label": "C call",
+      "status": 200,
+      "after": {
+        "toAct": 0,
+        "phase": "flop",
+        "pots": "[{\"amount\":100,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          20,
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "label": "A call",
+      "status": 200,
+      "after": {
+        "toAct": 1,
+        "phase": "turn",
+        "pots": "[{\"amount\":120,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          40,
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "label": "turn B bet 40",
+      "status": 200,
+      "after": {
+        "toAct": 2,
+        "phase": "turn",
+        "pots": "[{\"amount\":160,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          40,
+          80,
+          40
+        ]
+      }
+    },
+    {
+      "label": "加注到 79",
+      "status": 422,
+      "msg": "加注额不足，最少加注到 80",
+      "unchanged": true,
+      "before": {
+        "toAct": 2,
+        "phase": "turn",
+        "pots": "[{\"amount\":160,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          40,
+          80,
+          40
+        ]
+      }
+    },
+    {
+      "label": "加注到 80",
+      "status": 200,
+      "after": {
+        "toAct": 0,
+        "phase": "turn",
+        "pots": "[{\"amount\":240,\"eligibleSeats\":[0,1,2]}]",
+        "commit": [
+          40,
+          80,
+          120
+        ]
+      }
+    },
+    {
+      "label": "A fold",
+      "status": 200,
+      "after": {
+        "toAct": 1,
+        "phase": "turn",
+        "pots": "[{\"amount\":240,\"eligibleSeats\":[1,2]}]",
+        "commit": [
+          40,
+          80,
+          120
+        ]
+      }
+    },
+    {
+      "label": "B call",
+      "status": 200,
+      "after": {
+        "toAct": 1,
+        "phase": "river",
+        "pots": "[{\"amount\":280,\"eligibleSeats\":[1,2]}]",
+        "commit": [
+          40,
+          120,
+          120
+        ]
+      }
+    },
+    {
+      "label": "B check",
+      "status": 200,
+      "after": {
+        "toAct": 2,
+        "phase": "river",
+        "pots": "[{\"amount\":280,\"eligibleSeats\":[1,2]}]",
+        "commit": [
+          40,
+          120,
+          120
+        ]
+      }
+    },
+    {
+      "label": "C check",
+      "status": 200,
+      "after": {
+        "toAct": null,
+        "phase": "hand-complete",
+        "pots": "[{\"amount\":280,\"eligibleSeats\":[1,2]}]",
+        "commit": [
+          40,
+          120,
+          120
+        ]
+      }
+    },
+    {
+      "label": "本手结束展示期间行动",
+      "status": 422,
+      "msg": "当前没有进行中的牌局",
+      "unchanged": true,
+      "before": {
+        "toAct": null,
+        "phase": "hand-complete",
+        "pots": "[{\"amount\":280,\"eligibleSeats\":[1,2]}]",
+        "commit": [
+          40,
+          120,
+          120
+        ]
+      }
+    }
+  ],
+  "h2": {
+    "button": 0,
+    "toAct": 0
+  },
+  "doubleCall": {
+    "s": [
+      200,
+      422
+    ],
+    "after": {
+      "toAct": 1,
+      "phase": "preflop",
+      "pots": "[{\"amount\":50,\"eligibleSeats\":[0,1,2]}]",
+      "commit": [
+        20,
+        10,
+        20
+      ]
+    }
+  },
+  "t46_Bsees_A_call_ms": 545,
+  "t46_Bsees_flop_ms": 921,
+  "t46_flopB": "10\n♣\n7\n♠\nJ\n♣",
+  "flopAPI": [
+    "Tc",
+    "7s",
+    "Jc"
+  ],
+  "t46_Bsees_fold_ms": 821,
+  "t46_Bsees_result_ms": 1020,
+  "t46_resultB": "第 2 手结果\nt0hj9uh56o 赢得 280（一对）\ntd9si0p8om\n8\n♥\nK\n♣\n高牌\nt0hj9uh56o\n8\n♣\n2\n♥\n一对\nthgv9ebn54\n-40\ntd9si0p8om\n-120\nt0hj9uh56o\n+160",
+  "t45": [
+    {
+      "hand": 3,
+      "button": 1,
+      "commits": [
+        20,
+        0,
+        10
+      ],
+      "firstToAct": 1
+    },
+    {
+      "hand": 4,
+      "button": 2,
+      "commits": [
+        10,
+        20,
+        0
+      ],
+      "firstToAct": 2
+    },
+    {
+      "hand": 5,
+      "button": 0,
+      "commits": [
+        0,
+        10,
+        20
+      ],
+      "firstToAct": 0
+    },
+    {
+      "hand": 6,
+      "button": 1,
+      "commits": [
+        20,
+        0,
+        10
+      ],
+      "firstToAct": 1
+    }
+  ]
+}

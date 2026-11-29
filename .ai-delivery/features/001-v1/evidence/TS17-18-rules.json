@@ -1,0 +1,964 @@
+[
+  {
+    "label": "TS17-1 车位 直走多格",
+    "from": [
+      0,
+      0
+    ],
+    "to": [
+      0,
+      5
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 0,
+      "y": 5,
+      "color": "red",
+      "revealed": true,
+      "type": "horse"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 0,
+        "y": 0
+      },
+      "to": {
+        "x": 0,
+        "y": 5
+      },
+      "revealedType": "horse",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-1 车位 斜走",
+    "from": [
+      0,
+      0
+    ],
+    "to": [
+      1,
+      1
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 0,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-1 车位 日字",
+    "from": [
+      0,
+      0
+    ],
+    "to": [
+      1,
+      2
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 0,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-1 车位 越子直走",
+    "from": [
+      0,
+      0
+    ],
+    "to": [
+      0,
+      5
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 0,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-2 马位 日字",
+    "from": [
+      1,
+      0
+    ],
+    "to": [
+      2,
+      2
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 2,
+      "y": 2,
+      "color": "red",
+      "revealed": true,
+      "type": "chariot"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "x": 2,
+        "y": 2
+      },
+      "revealedType": "chariot",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-2 马位 直走",
+    "from": [
+      1,
+      0
+    ],
+    "to": [
+      1,
+      1
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 1,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-2 马位 蹩腿 2,2",
+    "from": [
+      1,
+      0
+    ],
+    "to": [
+      2,
+      2
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 1,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-2 马位 蹩腿 0,2",
+    "from": [
+      1,
+      0
+    ],
+    "to": [
+      0,
+      2
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 1,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-3 相位 田字",
+    "from": [
+      2,
+      0
+    ],
+    "to": [
+      4,
+      2
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 4,
+      "y": 2,
+      "color": "red",
+      "revealed": true,
+      "type": "chariot"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 2,
+        "y": 0
+      },
+      "to": {
+        "x": 4,
+        "y": 2
+      },
+      "revealedType": "chariot",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-3 相位 塞象眼",
+    "from": [
+      2,
+      0
+    ],
+    "to": [
+      4,
+      2
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 2,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-3 相位 直走",
+    "from": [
+      2,
+      0
+    ],
+    "to": [
+      2,
+      1
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 2,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-4 仕位 斜一格",
+    "from": [
+      3,
+      0
+    ],
+    "to": [
+      4,
+      1
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 4,
+      "y": 1,
+      "color": "red",
+      "revealed": true,
+      "type": "cannon"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 3,
+        "y": 0
+      },
+      "to": {
+        "x": 4,
+        "y": 1
+      },
+      "revealedType": "cannon",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-4 仕位 直一格",
+    "from": [
+      3,
+      0
+    ],
+    "to": [
+      3,
+      1
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 3,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-4 仕位 斜两格",
+    "from": [
+      3,
+      0
+    ],
+    "to": [
+      5,
+      2
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 3,
+      "y": 0,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-5 炮位 直走空位",
+    "from": [
+      1,
+      2
+    ],
+    "to": [
+      1,
+      5
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 1,
+      "y": 5,
+      "color": "red",
+      "revealed": true,
+      "type": "soldier"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 1,
+        "y": 2
+      },
+      "to": {
+        "x": 1,
+        "y": 5
+      },
+      "revealedType": "soldier",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-5 炮位 隔一子吃",
+    "from": [
+      1,
+      2
+    ],
+    "to": [
+      1,
+      7
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 1,
+      "y": 7,
+      "color": "red",
+      "revealed": true,
+      "type": "soldier"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 1,
+        "y": 2
+      },
+      "to": {
+        "x": 1,
+        "y": 7
+      },
+      "revealedType": "soldier",
+      "captured": {
+        "color": "black",
+        "type": "horse"
+      }
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-5 炮位 不隔子吃",
+    "from": [
+      1,
+      2
+    ],
+    "to": [
+      1,
+      7
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 1,
+      "y": 2,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": {
+      "x": 1,
+      "y": 7,
+      "color": "black",
+      "revealed": true,
+      "type": "horse"
+    },
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-5 炮位 隔两子吃",
+    "from": [
+      1,
+      2
+    ],
+    "to": [
+      1,
+      7
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 1,
+      "y": 2,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": {
+      "x": 1,
+      "y": 7,
+      "color": "black",
+      "revealed": true,
+      "type": "horse"
+    },
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-6 兵位 前一格",
+    "from": [
+      0,
+      3
+    ],
+    "to": [
+      0,
+      4
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 0,
+      "y": 4,
+      "color": "red",
+      "revealed": true,
+      "type": "chariot"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 0,
+        "y": 3
+      },
+      "to": {
+        "x": 0,
+        "y": 4
+      },
+      "revealedType": "chariot",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-6 兵位 横走",
+    "from": [
+      0,
+      3
+    ],
+    "to": [
+      1,
+      3
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 0,
+      "y": 3,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-6 兵位 前两格",
+    "from": [
+      0,
+      3
+    ],
+    "to": [
+      0,
+      5
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 0,
+      "y": 3,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-6 兵位 后退",
+    "from": [
+      0,
+      3
+    ],
+    "to": [
+      0,
+      2
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 0,
+      "y": 3,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-黑 马位 日字",
+    "from": [
+      1,
+      9
+    ],
+    "to": [
+      2,
+      7
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 2,
+      "y": 7,
+      "color": "black",
+      "revealed": true,
+      "type": "chariot"
+    },
+    "turn": "red",
+    "lastMove": {
+      "color": "black",
+      "from": {
+        "x": 1,
+        "y": 9
+      },
+      "to": {
+        "x": 2,
+        "y": 7
+      },
+      "revealedType": "chariot",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-黑 马位 直走",
+    "from": [
+      1,
+      9
+    ],
+    "to": [
+      1,
+      8
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 1,
+      "y": 9,
+      "color": "black",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "black",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-黑 马位 蹩腿",
+    "from": [
+      1,
+      9
+    ],
+    "to": [
+      2,
+      7
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 1,
+      "y": 9,
+      "color": "black",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "black",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-黑 卒位 前一格",
+    "from": [
+      0,
+      6
+    ],
+    "to": [
+      0,
+      5
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 0,
+      "y": 5,
+      "color": "black",
+      "revealed": true,
+      "type": "chariot"
+    },
+    "turn": "red",
+    "lastMove": {
+      "color": "black",
+      "from": {
+        "x": 0,
+        "y": 6
+      },
+      "to": {
+        "x": 0,
+        "y": 5
+      },
+      "revealedType": "chariot",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS17-黑 卒位 横走",
+    "from": [
+      0,
+      6
+    ],
+    "to": [
+      1,
+      6
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 0,
+      "y": 6,
+      "color": "black",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "black",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS17-黑 卒位 后退",
+    "from": [
+      0,
+      6
+    ],
+    "to": [
+      0,
+      7
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "不符合该棋子的走法",
+    "atFrom": {
+      "x": 0,
+      "y": 6,
+      "color": "black",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "black",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS18-a 不离线前进(合法)",
+    "from": [
+      4,
+      3
+    ],
+    "to": [
+      4,
+      4
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 4,
+      "y": 4,
+      "color": "red",
+      "revealed": true,
+      "type": "horse"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 4,
+        "y": 3
+      },
+      "to": {
+        "x": 4,
+        "y": 4
+      },
+      "revealedType": "horse",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  },
+  {
+    "label": "TS18-a 离线致将",
+    "from": [
+      1,
+      2
+    ],
+    "to": [
+      1,
+      5
+    ],
+    "status": 422,
+    "code": "ILLEGAL_ACTION",
+    "msg": "这步棋会让己方将帅被将军或照面",
+    "atFrom": {
+      "x": 1,
+      "y": 2,
+      "color": "red",
+      "revealed": false,
+      "type": null
+    },
+    "atTo": null,
+    "turn": "red",
+    "lastMove": null,
+    "expectOk": false,
+    "ok": false,
+    "pass": true
+  },
+  {
+    "label": "TS18-a 沿线移动(合法)",
+    "from": [
+      1,
+      2
+    ],
+    "to": [
+      2,
+      2
+    ],
+    "status": 200,
+    "atFrom": null,
+    "atTo": {
+      "x": 2,
+      "y": 2,
+      "color": "red",
+      "revealed": true,
+      "type": "soldier"
+    },
+    "turn": "black",
+    "lastMove": {
+      "color": "red",
+      "from": {
+        "x": 1,
+        "y": 2
+      },
+      "to": {
+        "x": 2,
+        "y": 2
+      },
+      "revealedType": "soldier",
+      "captured": null
+    },
+    "expectOk": true,
+    "ok": true,
+    "pass": true
+  }
+]

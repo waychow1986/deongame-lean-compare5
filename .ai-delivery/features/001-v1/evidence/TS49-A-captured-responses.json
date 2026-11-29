@@ -1,0 +1,42 @@
+[
+  {
+    "t": 1795956281642,
+    "url": "/api/rooms/wqhrqvh3v1/state",
+    "body": "{\"roomId\":\"wqhrqvh3v1\",\"game\":\"poker\",\"mode\":\"online\",\"version\":8,\"host\":\"t9h3s5f0c1\",\"members\":[{\"username\":\"t9h3s5f0c1\",\"connected\":true},{\"username\":\"tjqjq1jo69\",\"connected\":true},{\"username\":\"tjaz8ipy5y\",\"connected\":true}],\"poker\":{\"phase\":\"preflop\",\"handNumber\":1,\"smallBlind\":10,\"bigBlind\":20,\"handCap\":1000,\"buttonSeat\":0,\"toActSeat\":0,\"board\":[],\"pots\":[{\"amount\":30,\"eligibleSeats\":[0,1]}],\"seats\":[{\"seat\":0,\"occupant\":{\"kind\":\"human\",\"username\":\"t9h3s5f0c1\",\"balance\":1000,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":true,\"folded\":false,\"allIn\":false,\"committedThisHand\":10,\"committedThisStreet\":10,\"holeCards\":[\"Ts\",\"Qc\"]}},{\"seat\":1,\"occupant\":{\"kind\":\"human\",\"username\":\"tjqjq1jo69\",\"balance\":1000,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":true,\"folded\":false,\"allIn\":false,\"committedThisHand\":20,\"committedThisStreet\":20,\"holeCards\":null}},{\"seat\":2,\"occupant\":{\"kind\":\"human\",\"username\":\"tjaz8ipy5y\",\"balance\":1000,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":false,\"folded\":false,\"allIn\":false,\"committedThisHand\":0,\"committedThisStreet\":0,\"holeCards\":null}},{\"seat\":3,\"occupant\":null},{\"seat\":4,\"occupant\":null},{\"seat\":5,\"occupant\":null},{\"seat\":6,\"occupant\":null},{\"seat\":7,\"occupant\":null},{\"seat\":8,\"occupant\":null}],\"mySeat\":0,\"myOptions\":{\"canFold\":true,\"canCheck\":false,\"callAmount\":10,\"minRaiseTo\":40,\"maxRaiseTo\":1000,\"remainingThisHand\":990},\"myRemainingThisHand\":990,\"lastHand\":null}}"
+  },
+  {
+    "t": 1795956284655,
+    "url": "/api/rooms/wqhrqvh3v1/state?since=10",
+    "body": ""
+  },
+  {
+    "t": 1795956287667,
+    "url": "/api/rooms/wqhrqvh3v1/state?since=25",
+    "body": ""
+  },
+  {
+    "t": 1795956290679,
+    "url": "/api/rooms/wqhrqvh3v1/state?since=27",
+    "body": "{\"roomId\":\"wqhrqvh3v1\",\"game\":\"poker\",\"mode\":\"online\",\"version\":40,\"host\":\"t9h3s5f0c1\",\"members\":[{\"username\":\"t9h3s5f0c1\",\"connected\":true},{\"username\":\"tjqjq1jo69\",\"connected\":true},{\"username\":\"tjaz8ipy5y\",\"connected\":true}],\"poker\":{\"phase\":\"hand-complete\",\"handNumber\":3,\"smallBlind\":10,\"bigBlind\":20,\"handCap\":1000,\"buttonSeat\":0,\"toActSeat\":null,\"board\":[\"5c\",\"6d\",\"7s\",\"8h\",\"9c\"],\"pots\":[{\"amount\":60,\"eligibleSeats\":[0,1,2]}],\"seats\":[{\"seat\":0,\"occupant\":{\"kind\":\"human\",\"username\":\"t9h3s5f0c1\",\"balance\":949,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":false,\"folded\":false,\"allIn\":false,\"committedThisHand\":20,\"committedThisStreet\":0,\"holeCards\":[\"Ah\",\"Kc\"]}},{\"seat\":1,\"occupant\":{\"kind\":\"human\",\"username\":\"tjqjq1jo69\",\"balance\":1031,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":false,\"folded\":false,\"allIn\":false,\"committedThisHand\":20,\"committedThisStreet\":0,\"holeCards\":[\"2d\",\"3s\"]}},{\"seat\":2,\"occupant\":{\"kind\":\"human\",\"username\":\"tjaz8ipy5y\",\"balance\":1020,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":false,\"folded\":false,\"allIn\":false,\"committedThisHand\":20,\"committedThisStreet\":0,\"holeCards\":[\"2c\",\"3h\"]}},{\"seat\":3,\"occupant\":null},{\"seat\":4,\"occupant\":null},{\"seat\":5,\"occupant\":null},{\"seat\":6,\"occupant\":null},{\"seat\":7,\"occupant\":null},{\"seat\":8,\"occupant\":null}],\"mySeat\":0,\"myOptions\":null,\"myRemainingThisHand\":null,\"lastHand\":{\"handNumber\":3,\"winners\":[{\"seat\":1,\"username\":\"tjqjq1jo69\",\"amount\":20,\"handRank\":\"straight\"},{\"seat\":2,\"username\":\"tjaz8ipy5y\",\"amount\":20,\"handRank\":\"straight\"},{\"seat\":0,\"username\":\"t9h3s5f0c1\",\"amount\":20,\"handRank\":\"straight\"}],\"showdown\":[{\"seat\":0,\"username\":\"t9h3s5f0c1\",\"holeCards\":[\"Ah\",\"Kc\"],\"handRank\":\"straight\",\"bestFive\":[\"5c\",\"6d\",\"7s\",\"8h\",\"9c\"]},{\"seat\":1,\"username\":\"tjqjq1jo69\",\"holeCards\":[\"2d\",\"3s\"],\"handRank\":\"straight\",\"bestFive\":[\"5c\",\"6d\",\"7s\",\"8h\",\"9c\"]},{\"seat\":2,\"username\":\"tjaz8ipy5y\",\"holeCards\":[\"2c\",\"3h\"],\"handRank\":\"straight\",\"bestFive\":[\"5c\",\"6d\",\"7s\",\"8h\",\"9c\"]}],\"deltas\":[{\"seat\":0,\"username\":\"t9h3s5f0c1\",\"kind\":\"human\",\"delta\":0},{\"seat\":1,\"username\":\"tjqjq1jo69\",\"kind\":\"human\",\"delta\":0},{\"seat\":2,\"username\":\"tjaz8ipy5y\",\"kind\":\"human\",\"delta\":0}],\"settled\":true}}}"
+  },
+  {
+    "t": 1795956293690,
+    "url": "/api/rooms/wqhrqvh3v1/state?since=40",
+    "body": ""
+  },
+  {
+    "t": 1795956296702,
+    "url": "/api/rooms/wqhrqvh3v1/state?since=45",
+    "body": ""
+  },
+  {
+    "t": 1795956299714,
+    "url": "/api/rooms/wqhrqvh3v1/state?since=54",
+    "body": ""
+  },
+  {
+    "t": 1795956302728,
+    "url": "/api/rooms/wqhrqvh3v1/state?since=57",
+    "body": "{\"roomId\":\"wqhrqvh3v1\",\"game\":\"poker\",\"mode\":\"online\",\"version\":67,\"host\":\"t9h3s5f0c1\",\"members\":[{\"username\":\"t9h3s5f0c1\",\"connected\":true},{\"username\":\"tjqjq1jo69\",\"connected\":true},{\"username\":\"tjaz8ipy5y\",\"connected\":true}],\"poker\":{\"phase\":\"hand-complete\",\"handNumber\":6,\"smallBlind\":10,\"bigBlind\":20,\"handCap\":1000,\"buttonSeat\":0,\"toActSeat\":null,\"board\":[\"2s\",\"7h\",\"9c\",\"Jd\",\"Qh\"],\"pots\":[{\"amount\":60,\"eligibleSeats\":[0,1]}],\"seats\":[{\"seat\":0,\"occupant\":{\"kind\":\"human\",\"username\":\"t9h3s5f0c1\",\"balance\":909,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":false,\"folded\":false,\"allIn\":false,\"committedThisHand\":20,\"committedThisStreet\":0,\"holeCards\":[\"Kc\",\"Kd\"]}},{\"seat\":1,\"occupant\":{\"kind\":\"human\",\"username\":\"tjqjq1jo69\",\"balance\":1101,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":false,\"folded\":false,\"allIn\":false,\"committedThisHand\":20,\"committedThisStreet\":0,\"holeCards\":[\"Ac\",\"Ad\"]}},{\"seat\":2,\"occupant\":{\"kind\":\"human\",\"username\":\"tjaz8ipy5y\",\"balance\":990,\"connected\":true,\"leavingAfterHand\":false,\"inHand\":false,\"folded\":true,\"allIn\":false,\"committedThisHand\":20,\"committedThisStreet\":0,\"holeCards\":null}},{\"seat\":3,\"occupant\":null},{\"seat\":4,\"occupant\":null},{\"seat\":5,\"occupant\":null},{\"seat\":6,\"occupant\":null},{\"seat\":7,\"occupant\":null},{\"seat\":8,\"occupant\":null}],\"mySeat\":0,\"myOptions\":null,\"myRemainingThisHand\":null,\"lastHand\":{\"handNumber\":6,\"winners\":[{\"seat\":1,\"username\":\"tjqjq1jo69\",\"amount\":60,\"handRank\":\"one-pair\"}],\"showdown\":[{\"seat\":0,\"username\":\"t9h3s5f0c1\",\"holeCards\":[\"Kc\",\"Kd\"],\"handRank\":\"one-pair\",\"bestFive\":[\"Kc\",\"Kd\",\"9c\",\"Jd\",\"Qh\"]},{\"seat\":1,\"username\":\"tjqjq1jo69\",\"holeCards\":[\"Ac\",\"Ad\"],\"handRank\":\"one-pair\",\"bestFive\":[\"Ac\",\"Ad\",\"9c\",\"Jd\",\"Qh\"]}],\"deltas\":[{\"seat\":0,\"username\":\"t9h3s5f0c1\",\"kind\":\"human\",\"delta\":-20},{\"seat\":1,\"username\":\"tjqjq1jo69\",\"kind\":\"human\",\"delta\":40},{\"seat\":2,\"username\":\"tjaz8ipy5y\",\"kind\":\"human\",\"delta\":-20}],\"settled\":true}}}"
+  }
+]

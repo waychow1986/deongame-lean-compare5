@@ -1,0 +1,594 @@
+{
+  "seq": [
+    {
+      "by": "red",
+      "f": [
+        0,
+        3
+      ],
+      "t": [
+        0,
+        4
+      ],
+      "st": 200,
+      "revealed": "cannon",
+      "turn": "black"
+    },
+    {
+      "by": "black",
+      "f": [
+        0,
+        6
+      ],
+      "t": [
+        0,
+        5
+      ],
+      "st": 200,
+      "revealed": "elephant",
+      "turn": "red"
+    },
+    {
+      "by": "red",
+      "f": [
+        2,
+        3
+      ],
+      "t": [
+        2,
+        4
+      ],
+      "st": 200,
+      "revealed": "soldier",
+      "turn": "black"
+    },
+    {
+      "by": "black",
+      "f": [
+        2,
+        6
+      ],
+      "t": [
+        2,
+        5
+      ],
+      "st": 200,
+      "revealed": "cannon",
+      "turn": "red"
+    },
+    {
+      "by": "red",
+      "f": [
+        6,
+        3
+      ],
+      "t": [
+        6,
+        4
+      ],
+      "st": 200,
+      "revealed": "horse",
+      "turn": "black"
+    },
+    {
+      "by": "black",
+      "f": [
+        6,
+        6
+      ],
+      "t": [
+        6,
+        5
+      ],
+      "st": 200,
+      "revealed": "cannon",
+      "turn": "red"
+    },
+    {
+      "by": "red",
+      "f": [
+        8,
+        3
+      ],
+      "t": [
+        8,
+        4
+      ],
+      "st": 200,
+      "revealed": "elephant",
+      "turn": "black"
+    },
+    {
+      "by": "black",
+      "f": [
+        8,
+        6
+      ],
+      "t": [
+        8,
+        5
+      ],
+      "st": 200,
+      "revealed": "horse",
+      "turn": "red"
+    },
+    {
+      "by": "red",
+      "f": [
+        1,
+        0
+      ],
+      "t": [
+        2,
+        2
+      ],
+      "st": 200,
+      "revealed": "chariot",
+      "turn": "black"
+    },
+    {
+      "by": "black",
+      "f": [
+        1,
+        9
+      ],
+      "t": [
+        2,
+        7
+      ],
+      "st": 200,
+      "revealed": "elephant",
+      "turn": "red"
+    }
+  ],
+  "outOfTurnBlack": {
+    "code": "ILLEGAL_ACTION",
+    "message": "还没轮到你走棋"
+  },
+  "moveCount": 10,
+  "resignA": 200,
+  "resignAResult": {
+    "winner": "black",
+    "reason": "resign",
+    "settled": false,
+    "ratingChanges": []
+  },
+  "resignAfterEnd": {
+    "code": "ILLEGAL_ACTION",
+    "message": "对局已结束"
+  },
+  "resignWaiting": {
+    "code": "ILLEGAL_ACTION",
+    "message": "对局已结束"
+  },
+  "colors": [
+    {
+      "A": "red",
+      "turn": "red"
+    },
+    {
+      "A": "black",
+      "turn": "red"
+    },
+    {
+      "A": "red",
+      "turn": "red"
+    },
+    {
+      "A": "red",
+      "turn": "red"
+    },
+    {
+      "A": "red",
+      "turn": "red"
+    },
+    {
+      "A": "black",
+      "turn": "red"
+    },
+    {
+      "A": "black",
+      "turn": "red"
+    },
+    {
+      "A": "black",
+      "turn": "red"
+    },
+    {
+      "A": "red",
+      "turn": "red"
+    },
+    {
+      "A": "red",
+      "turn": "red"
+    }
+  ],
+  "doubleResignNonTurn": {
+    "r1": 200,
+    "r2": 422,
+    "before": 1010,
+    "after": 1000,
+    "result": {
+      "winner": "red",
+      "reason": "resign",
+      "settled": true,
+      "ratingChanges": [
+        {
+          "username": "t27ejjh4pv",
+          "before": 990,
+          "after": 1000,
+          "delta": 10
+        },
+        {
+          "username": "tsww0332zt",
+          "before": 1010,
+          "after": 1000,
+          "delta": -10
+        }
+      ]
+    }
+  },
+  "offer1": 200,
+  "drawOffer1": {
+    "by": "red"
+  },
+  "reject": 200,
+  "afterReject": {
+    "status": "playing",
+    "turn": "red",
+    "turn0": "red",
+    "drawOffer": null
+  },
+  "offer2": 200,
+  "accept": 200,
+  "drawResult": {
+    "winner": null,
+    "reason": "agreed-draw",
+    "settled": true,
+    "ratingChanges": [
+      {
+        "username": "t27ejjh4pv",
+        "before": 1010,
+        "after": 1010,
+        "delta": 0
+      },
+      {
+        "username": "tsww0332zt",
+        "before": 990,
+        "after": 990,
+        "delta": 0
+      }
+    ]
+  },
+  "drawRatings": {
+    "A": [
+      1010,
+      1010,
+      {
+        "wins": 6,
+        "losses": 5,
+        "draws": 0,
+        "total": 11
+      },
+      {
+        "wins": 6,
+        "losses": 5,
+        "draws": 1,
+        "total": 12
+      }
+    ],
+    "B": [
+      990,
+      990
+    ]
+  },
+  "perp": [
+    {
+      "f": [
+        0,
+        7
+      ],
+      "t": [
+        0,
+        8
+      ],
+      "st": 422,
+      "err": "还没轮到你走棋",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        3,
+        8
+      ],
+      "t": [
+        3,
+        9
+      ],
+      "st": 422,
+      "err": "请选择本方的棋子",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        8
+      ],
+      "t": [
+        0,
+        9
+      ],
+      "st": 422,
+      "err": "还没轮到你走棋",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        3,
+        9
+      ],
+      "t": [
+        3,
+        8
+      ],
+      "st": 422,
+      "err": "请选择本方的棋子",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        9
+      ],
+      "t": [
+        0,
+        8
+      ],
+      "st": 422,
+      "err": "还没轮到你走棋",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        3,
+        8
+      ],
+      "t": [
+        3,
+        9
+      ],
+      "st": 422,
+      "err": "请选择本方的棋子",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        8
+      ],
+      "t": [
+        0,
+        9
+      ],
+      "st": 422,
+      "err": "还没轮到你走棋",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        3,
+        9
+      ],
+      "t": [
+        3,
+        8
+      ],
+      "st": 422,
+      "err": "请选择本方的棋子",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        9
+      ],
+      "t": [
+        0,
+        8
+      ],
+      "st": 422,
+      "err": "还没轮到你走棋",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        3,
+        8
+      ],
+      "t": [
+        3,
+        9
+      ],
+      "st": 422,
+      "err": "请选择本方的棋子",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        8
+      ],
+      "t": [
+        0,
+        9
+      ],
+      "st": 422,
+      "err": "还没轮到你走棋",
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    }
+  ],
+  "rep": [
+    {
+      "f": [
+        0,
+        0
+      ],
+      "t": [
+        0,
+        1
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        8,
+        9
+      ],
+      "t": [
+        8,
+        8
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        1
+      ],
+      "t": [
+        0,
+        0
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        8,
+        8
+      ],
+      "t": [
+        8,
+        9
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        0
+      ],
+      "t": [
+        0,
+        1
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        8,
+        9
+      ],
+      "t": [
+        8,
+        8
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        1
+      ],
+      "t": [
+        0,
+        0
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        8,
+        8
+      ],
+      "t": [
+        8,
+        9
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        0,
+        0
+      ],
+      "t": [
+        0,
+        1
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    },
+    {
+      "f": [
+        8,
+        9
+      ],
+      "t": [
+        8,
+        8
+      ],
+      "st": 422,
+      "status": "playing",
+      "reason": null,
+      "winner": null
+    }
+  ]
+}

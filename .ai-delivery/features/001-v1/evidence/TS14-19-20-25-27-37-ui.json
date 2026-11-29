@@ -1,0 +1,64 @@
+{
+  "moveBeforeStart": 422,
+  "btnCount": 90,
+  "layoutBadA": [],
+  "layoutBadB": [],
+  "namesSample": [
+    "0,9 黑方暗子",
+    "1,9 黑方暗子",
+    "2,9 黑方暗子",
+    "3,9 黑方暗子",
+    "4,9 黑将",
+    "5,9 黑方暗子",
+    "6,9 黑方暗子",
+    "7,9 黑方暗子",
+    "8,9 黑方暗子",
+    "0,8 空",
+    "1,8 空",
+    "2,8 空"
+  ],
+  "myColorA": "red",
+  "myColorB": "black",
+  "statusA": {
+    "state": "对局中",
+    "turn": "红方",
+    "mine": "红方"
+  },
+  "statusB": {
+    "state": "对局中",
+    "turn": "红方",
+    "mine": "黑方"
+  },
+  "hiddenTypesInState": 0,
+  "hs1366": {
+    "sw": 1366,
+    "cw": 1366
+  },
+  "hs1920": {
+    "sw": 1920,
+    "cw": 1920
+  },
+  "hs390": {
+    "sw": 635,
+    "cw": 390
+  },
+  "blackSees22": "2,2 红炮",
+  "blackSees22text": "炮",
+  "sync_ms": 1027,
+  "blackTurn": "黑方",
+  "redOutOfTurn": {
+    "code": "ILLEGAL_ACTION",
+    "message": "还没轮到你走棋"
+  },
+  "redSees27": "2,7 黑卒",
+  "X1eqX2_A": true,
+  "X1eqX2_B": true,
+  "capturedListBlack": "",
+  "capturedListRed": "",
+  "leaks": 0,
+  "capturedResponses": {
+    "A": 76,
+    "B": 71
+  },
+  "storage": "{\"ls\":{},\"ss\":{}}"
+}

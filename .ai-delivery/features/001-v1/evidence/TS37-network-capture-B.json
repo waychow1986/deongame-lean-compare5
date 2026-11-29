@@ -1,0 +1,302 @@
+[
+  {
+    "url": "/api/rooms/f9d4qsj6no/state",
+    "t": 1795955273429,
+    "body": "{\"roomId\":\"f9d4qsj6no\",\"game\":\"chess\",\"mode\":\"online\",\"version\":2,\"host\":\"t0iwrzwa52\",\"members\":[{\"username\":\"t0iwrzwa52\",\"connected\":true},{\"username\":\"tk4rv6eszx\",\"connected\":true}],\"chess\":{\"status\":\"waiting\",\"players\":[{\"username\":\"t0iwrzwa52\",\"isAI\":false,\"color\":null,\"ready\":false,\"connected\":true},{\"username\":\"tk4rv6eszx\",\"isAI\":false,\"color\":null,\"ready\":false,\"connected\":true}],\"myColor\":null,\"turn\":null,\"inCheck\":null,\"board\":[],\"captured\":[],\"lastMove\":null,\"moveCount\":0,\"drawOffer\":null,\"result\":null}}"
+  },
+  {
+    "url": "/api/me",
+    "t": 1795955273431,
+    "body": "{\"user\":{\"id\":\"41\",\"username\":\"tk4rv6eszx\",\"chessRating\":1000,\"pokerBalance\":1000,\"chessStats\":{\"wins\":0,\"losses\":0,\"draws\":0,\"total\":0}},\"currentRoomId\":\"f9d4qsj6no\"}"
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=2",
+    "t": 1795955274429,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/chess/start",
+    "t": 1795955275307,
+    "body": "{\"roomId\":\"f9d4qsj6no\",\"game\":\"chess\",\"mode\":\"online\",\"version\":4,\"host\":\"t0iwrzwa52\",\"members\":[{\"username\":\"t0iwrzwa52\",\"connected\":true},{\"username\":\"tk4rv6eszx\",\"connected\":true}],\"chess\":{\"status\":\"playing\",\"players\":[{\"username\":\"t0iwrzwa52\",\"isAI\":false,\"color\":\"red\",\"ready\":false,\"connected\":true},{\"username\":\"tk4rv6eszx\",\"isAI\":false,\"color\":\"black\",\"ready\":false,\"connected\":true}],\"myColor\":\"black\",\"turn\":\"red\",\"inCheck\":null,\"board\":[{\"x\":0,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":3,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":0,\"color\":\"red\",\"revealed\":true,\"type\":\"king\"},{\"x\":5,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":2,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":2,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":7,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":7,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":3,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":9,\"color\":\"black\",\"revealed\":true,\"type\":\"king\"},{\"x\":5,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null}],\"captured\":[],\"lastMove\":null,\"moveCount\":0,\"drawOffer\":null,\"result\":null}}"
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=4",
+    "t": 1795955275433,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=4",
+    "t": 1795955276437,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=4",
+    "t": 1795955277440,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=4",
+    "t": 1795955278444,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=4",
+    "t": 1795955279450,
+    "body": "{\"roomId\":\"f9d4qsj6no\",\"game\":\"chess\",\"mode\":\"online\",\"version\":5,\"host\":\"t0iwrzwa52\",\"members\":[{\"username\":\"t0iwrzwa52\",\"connected\":true},{\"username\":\"tk4rv6eszx\",\"connected\":true}],\"chess\":{\"status\":\"playing\",\"players\":[{\"username\":\"t0iwrzwa52\",\"isAI\":false,\"color\":\"red\",\"ready\":false,\"connected\":true},{\"username\":\"tk4rv6eszx\",\"isAI\":false,\"color\":\"black\",\"ready\":false,\"connected\":true}],\"myColor\":\"black\",\"turn\":\"black\",\"inCheck\":null,\"board\":[{\"x\":0,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":3,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":0,\"color\":\"red\",\"revealed\":true,\"type\":\"king\"},{\"x\":5,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":2,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":2,\"color\":\"red\",\"revealed\":true,\"type\":\"cannon\"},{\"x\":7,\"y\":2,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":7,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":7,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":3,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":9,\"color\":\"black\",\"revealed\":true,\"type\":\"king\"},{\"x\":5,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null}],\"captured\":[],\"lastMove\":{\"color\":\"red\",\"from\":{\"x\":1,\"y\":0},\"to\":{\"x\":2,\"y\":2},\"revealedType\":\"cannon\",\"captured\":null},\"moveCount\":1,\"drawOffer\":null,\"result\":null}}"
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/chess/move",
+    "t": 1795955279805,
+    "body": "{\"roomId\":\"f9d4qsj6no\",\"game\":\"chess\",\"mode\":\"online\",\"version\":6,\"host\":\"t0iwrzwa52\",\"members\":[{\"username\":\"t0iwrzwa52\",\"connected\":true},{\"username\":\"tk4rv6eszx\",\"connected\":true}],\"chess\":{\"status\":\"playing\",\"players\":[{\"username\":\"t0iwrzwa52\",\"isAI\":false,\"color\":\"red\",\"ready\":false,\"connected\":true},{\"username\":\"tk4rv6eszx\",\"isAI\":false,\"color\":\"black\",\"ready\":false,\"connected\":true}],\"myColor\":\"black\",\"turn\":\"red\",\"inCheck\":null,\"board\":[{\"x\":0,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":3,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":0,\"color\":\"red\",\"revealed\":true,\"type\":\"king\"},{\"x\":5,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":0,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":2,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":2,\"color\":\"red\",\"revealed\":true,\"type\":\"cannon\"},{\"x\":7,\"y\":2,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":3,\"color\":\"red\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":6,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":1,\"y\":7,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":7,\"color\":\"black\",\"revealed\":true,\"type\":\"soldier\"},{\"x\":7,\"y\":7,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":0,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":2,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":3,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":4,\"y\":9,\"color\":\"black\",\"revealed\":true,\"type\":\"king\"},{\"x\":5,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":6,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":7,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":8,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null}],\"captured\":[],\"lastMove\":{\"color\":\"black\",\"from\":{\"x\":1,\"y\":9},\"to\":{\"x\":2,\"y\":7},\"revealedType\":\"soldier\",\"captured\":null},\"moveCount\":2,\"drawOffer\":null,\"result\":null}}"
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=6",
+    "t": 1795955280451,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=6",
+    "t": 1795955281457,
+    "body": "{\"roomId\":\"f9d4qsj6no\",\"game\":\"chess\",\"mode\":\"online\",\"version\":9,\"host\":\"t0iwrzwa52\",\"members\":[{\"username\":\"t0iwrzwa52\",\"connected\":true},{\"username\":\"tk4rv6eszx\",\"connected\":true}],\"chess\":{\"status\":\"playing\",\"players\":[{\"username\":\"t0iwrzwa52\",\"isAI\":false,\"color\":\"red\",\"ready\":false,\"connected\":true},{\"username\":\"tk4rv6eszx\",\"isAI\":false,\"color\":\"black\",\"ready\":false,\"connected\":true}],\"myColor\":\"black\",\"turn\":\"red\",\"inCheck\":null,\"board\":[{\"x\":4,\"y\":0,\"color\":\"red\",\"revealed\":true,\"type\":\"king\"},{\"x\":0,\"y\":7,\"color\":\"red\",\"revealed\":true,\"type\":\"chariot\"},{\"x\":0,\"y\":9,\"color\":\"black\",\"revealed\":false,\"type\":null},{\"x\":3,\"y\":9,\"color\":\"black\",\"revealed\":true,\"type\":\"king\"}],\"captured\":[],\"lastMove\":null,\"moveCount\":0,\"drawOffer\":null,\"result\":null}}"
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955282459,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955283462,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955284468,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955285470,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955286474,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955287477,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955288480,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955289483,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955290486,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955291489,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955292492,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955293495,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955294500,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955295504,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955296508,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955297512,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955298515,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955299520,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955300524,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955301529,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955302532,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955303536,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955304540,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955305545,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955306548,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955307553,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955308557,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955309561,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955310565,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955311569,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955312573,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955313577,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955314581,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955315585,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955316589,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955317593,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955318597,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955319601,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955320605,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955321609,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955322613,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955323617,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955324621,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955325626,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955326630,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955327634,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955328638,
+    "body": ""
+  },
+  {
+    "url": "/api/rooms/f9d4qsj6no/state?since=9",
+    "t": 1795955329642,
+    "body": ""
+  }
+]

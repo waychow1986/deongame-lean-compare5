@@ -1,0 +1,52 @@
+{
+  "anonRows": 3,
+  "anonLeader": 1,
+  "anonCreateBtn": 1,
+  "afterCreateUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/login",
+  "afterJoinUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/login",
+  "directUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/login",
+  "directBoard": 0,
+  "api": [
+    {
+      "s": 401,
+      "code": "UNAUTHENTICATED"
+    },
+    {
+      "s": 401,
+      "code": "UNAUTHENTICATED"
+    },
+    {
+      "s": 401,
+      "code": "UNAUTHENTICATED"
+    },
+    {
+      "s": 401,
+      "code": "UNAUTHENTICATED"
+    },
+    {
+      "s": 401,
+      "code": "UNAUTHENTICATED"
+    }
+  ],
+  "membersAfter": [
+    {
+      "username": "tlq195smtg",
+      "connected": true
+    }
+  ],
+  "roomsCount": 1,
+  "before": {
+    "r": "1230",
+    "b": "-40",
+    "rec": "我的战绩\n胜 3\n负 2\n和 1\n总场数 6"
+  },
+  "loggedOutCurUser": 0,
+  "oldCookieMe": 401,
+  "createAfterLogoutUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/login",
+  "afterReloadCurUser": 0,
+  "after": {
+    "r": "1230",
+    "b": "-40",
+    "rec": "我的战绩\n胜 3\n负 2\n和 1\n总场数 6"
+  }
+}

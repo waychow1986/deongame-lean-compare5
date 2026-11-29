@@ -1,0 +1,80 @@
+{
+  "rid": "ui27s97zz9",
+  "heading": [
+    "中国象棋盲棋",
+    "被吃的棋子",
+    "盲棋规则"
+  ],
+  "cSeeCreate_ms": 22,
+  "rowC1": "中国象棋盲棋\ttbfpat8eyt\t1/2\t可加入\t加入",
+  "rowB": "中国象棋盲棋\ttbfpat8eyt\t1/2\t可加入\t加入",
+  "membersB": "tbfpat8eyt\nt29v0c3qm8（我）",
+  "aSeeB_ms": 2,
+  "membersA": "tbfpat8eyt（我）\nt29v0c3qm8",
+  "rowC2": "中国象棋盲棋\ttbfpat8eyt\t2/2\t已满\t加入",
+  "joinBtnDisabledC": true,
+  "cJoinFull": {
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "ROOM_FULL",
+        "message": "房间已满"
+      }
+    }
+  },
+  "alertA": [
+    "你正在一个房间中，对局仍为你保留。回到房间"
+  ],
+  "aCreate2": {
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "ALREADY_IN_ROOM",
+        "message": "你已在另一个房间中，请先离开该房间",
+        "roomId": "ui27s97zz9"
+      }
+    }
+  },
+  "bUrlAfterLeave": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/",
+  "membersAafterB": "tbfpat8eyt（我）",
+  "rowC3": "中国象棋盲棋\ttbfpat8eyt\t1/2\t可加入\t加入",
+  "r2": "qbv2aexx8c",
+  "aJoinR2": {
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "ALREADY_IN_ROOM",
+        "message": "你已在另一个房间中，请先离开该房间",
+        "roomId": "ui27s97zz9"
+      }
+    }
+  },
+  "uiJoinAlerts": [
+    "你已在另一个房间中，请先离开该房间回到房间"
+  ],
+  "uiJoinUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/",
+  "r2State": [
+    {
+      "username": "t29v0c3qm8",
+      "connected": true
+    }
+  ],
+  "backUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/ui27s97zz9",
+  "cSeeClose_ms": 255,
+  "aJoinR2After": {
+    "status": 200,
+    "body": {
+      "roomId": "qbv2aexx8c"
+    }
+  },
+  "r2members2": [
+    {
+      "username": "t29v0c3qm8",
+      "connected": true
+    },
+    {
+      "username": "tbfpat8eyt",
+      "connected": true
+    }
+  ]
+}

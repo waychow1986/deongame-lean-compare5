@@ -1,0 +1,290 @@
+{
+  "perp": [
+    {
+      "c": "r",
+      "f": [
+        0,
+        7
+      ],
+      "t": [
+        0,
+        8
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": "black",
+      "result": null
+    },
+    {
+      "c": "b",
+      "f": [
+        3,
+        8
+      ],
+      "t": [
+        3,
+        9
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "r",
+      "f": [
+        0,
+        8
+      ],
+      "t": [
+        0,
+        9
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": "black",
+      "result": null
+    },
+    {
+      "c": "b",
+      "f": [
+        3,
+        9
+      ],
+      "t": [
+        3,
+        8
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "r",
+      "f": [
+        0,
+        9
+      ],
+      "t": [
+        0,
+        8
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": "black",
+      "result": null
+    },
+    {
+      "c": "b",
+      "f": [
+        3,
+        8
+      ],
+      "t": [
+        3,
+        9
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "r",
+      "f": [
+        0,
+        8
+      ],
+      "t": [
+        0,
+        9
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": "black",
+      "result": null
+    },
+    {
+      "c": "b",
+      "f": [
+        3,
+        9
+      ],
+      "t": [
+        3,
+        8
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "r",
+      "f": [
+        0,
+        9
+      ],
+      "t": [
+        0,
+        8
+      ],
+      "st": 200,
+      "status": "finished",
+      "inCheck": null,
+      "result": {
+        "winner": "black",
+        "reason": "perpetual-check",
+        "settled": false,
+        "ratingChanges": []
+      }
+    }
+  ],
+  "perpFinal": {
+    "winner": "black",
+    "reason": "perpetual-check",
+    "settled": true,
+    "ratingChanges": [
+      {
+        "username": "trnw9fdhnd",
+        "before": 1000,
+        "after": 1010,
+        "delta": 10
+      },
+      {
+        "username": "txwq5ejg29",
+        "before": 1000,
+        "after": 990,
+        "delta": -10
+      }
+    ]
+  },
+  "rep": [
+    {
+      "c": "r",
+      "f": [
+        0,
+        0
+      ],
+      "t": [
+        0,
+        1
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "b",
+      "f": [
+        8,
+        9
+      ],
+      "t": [
+        8,
+        8
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "r",
+      "f": [
+        0,
+        1
+      ],
+      "t": [
+        0,
+        0
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "b",
+      "f": [
+        8,
+        8
+      ],
+      "t": [
+        8,
+        9
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "r",
+      "f": [
+        0,
+        0
+      ],
+      "t": [
+        0,
+        1
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "b",
+      "f": [
+        8,
+        9
+      ],
+      "t": [
+        8,
+        8
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "r",
+      "f": [
+        0,
+        1
+      ],
+      "t": [
+        0,
+        0
+      ],
+      "st": 200,
+      "status": "playing",
+      "inCheck": null,
+      "result": null
+    },
+    {
+      "c": "b",
+      "f": [
+        8,
+        8
+      ],
+      "t": [
+        8,
+        9
+      ],
+      "st": 200,
+      "status": "finished",
+      "inCheck": null,
+      "result": {
+        "winner": null,
+        "reason": "repetition",
+        "settled": false,
+        "ratingChanges": []
+      }
+    }
+  ]
+}

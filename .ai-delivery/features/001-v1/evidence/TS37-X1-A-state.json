@@ -1,0 +1,102 @@
+{
+  "roomId": "f9d4qsj6no",
+  "game": "chess",
+  "mode": "online",
+  "version": 7,
+  "host": "t0iwrzwa52",
+  "members": [
+    {
+      "username": "t0iwrzwa52",
+      "connected": true
+    },
+    {
+      "username": "tk4rv6eszx",
+      "connected": true
+    }
+  ],
+  "chess": {
+    "status": "playing",
+    "players": [
+      {
+        "username": "t0iwrzwa52",
+        "isAI": false,
+        "color": "red",
+        "ready": false,
+        "connected": true
+      },
+      {
+        "username": "tk4rv6eszx",
+        "isAI": false,
+        "color": "black",
+        "ready": false,
+        "connected": true
+      }
+    ],
+    "myColor": "red",
+    "turn": "red",
+    "inCheck": null,
+    "board": [
+      {
+        "x": 0,
+        "y": 0,
+        "color": "red",
+        "revealed": false,
+        "type": null
+      },
+      {
+        "x": 4,
+        "y": 0,
+        "color": "red",
+        "revealed": true,
+        "type": "king"
+      },
+      {
+        "x": 8,
+        "y": 0,
+        "color": "red",
+        "revealed": false,
+        "type": null
+      },
+      {
+        "x": 0,
+        "y": 4,
+        "color": "red",
+        "revealed": true,
+        "type": "chariot"
+      },
+      {
+        "x": 0,
+        "y": 5,
+        "color": "black",
+        "revealed": true,
+        "type": "chariot"
+      },
+      {
+        "x": 0,
+        "y": 9,
+        "color": "black",
+        "revealed": false,
+        "type": null
+      },
+      {
+        "x": 3,
+        "y": 9,
+        "color": "black",
+        "revealed": true,
+        "type": "king"
+      },
+      {
+        "x": 8,
+        "y": 9,
+        "color": "black",
+        "revealed": false,
+        "type": null
+      }
+    ],
+    "captured": [],
+    "lastMove": null,
+    "moveCount": 0,
+    "drawOffer": null,
+    "result": null
+  }
+}

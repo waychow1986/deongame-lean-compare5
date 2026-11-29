@@ -1,0 +1,263 @@
+{
+  "pwType": "password",
+  "afterRegUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/login",
+  "afterLoginUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/",
+  "currentUser": "te0ez4oynr",
+  "rating": "1000",
+  "balance": "1,000",
+  "me": {
+    "user": {
+      "id": "15",
+      "username": "te0ez4oynr",
+      "chessRating": 1000,
+      "pokerBalance": 1000,
+      "chessStats": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "total": 0
+      }
+    },
+    "currentRoomId": null
+  },
+  "hs1440": {
+    "sw": 1440,
+    "cw": 1440
+  },
+  "hs390": {
+    "sw": 578,
+    "cw": 390
+  },
+  "dupAlert": [
+    "用户名已存在"
+  ],
+  "dupUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/register",
+  "loginP2": 401,
+  "loginP1": 200,
+  "loginP1me": {
+    "id": "15",
+    "username": "te0ez4oynr",
+    "chessRating": 1000,
+    "pokerBalance": 1000,
+    "chessStats": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "total": 0
+    }
+  },
+  "caseReg": {
+    "status": 201,
+    "body": {
+      "user": {
+        "id": "17",
+        "username": "Te0ez4oynr",
+        "chessRating": 1000,
+        "pokerBalance": 1000,
+        "chessStats": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "total": 0
+        }
+      }
+    }
+  },
+  "caseLogin": {
+    "user": {
+      "id": "17",
+      "username": "Te0ez4oynr",
+      "chessRating": 1000,
+      "pokerBalance": 1000,
+      "chessStats": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "total": 0
+      }
+    },
+    "currentRoomId": null
+  },
+  "wrongPwAlert": [
+    "用户名或密码错误"
+  ],
+  "wrongPwUrl": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/login",
+  "noUserAlert": [
+    "用户名或密码错误"
+  ],
+  "lobbyAfterFail_loginLink": 2,
+  "lobbyAfterFail_curUser": 0,
+  "bounds": [
+    {
+      "u": "a",
+      "len": 1,
+      "pwlen": 8,
+      "reg": 400,
+      "regBody": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "用户名需为 2～20 个字符",
+          "field": "username"
+        }
+      },
+      "loginAfter": 401
+    },
+    {
+      "u": "僳鍅",
+      "len": 2,
+      "pwlen": 8,
+      "reg": 201,
+      "regBody": {
+        "user": {
+          "id": "18",
+          "username": "僳鍅",
+          "chessRating": 1000,
+          "pokerBalance": 1000,
+          "chessStats": {
+            "wins": 0,
+            "losses": 0,
+            "draws": 0,
+            "total": 0
+          }
+        }
+      },
+      "loginAfter": 200
+    },
+    {
+      "u": "tw4up71q51uzzzzzzzzz",
+      "len": 20,
+      "pwlen": 8,
+      "reg": 201,
+      "regBody": {
+        "user": {
+          "id": "19",
+          "username": "tw4up71q51uzzzzzzzzz",
+          "chessRating": 1000,
+          "pokerBalance": 1000,
+          "chessStats": {
+            "wins": 0,
+            "losses": 0,
+            "draws": 0,
+            "total": 0
+          }
+        }
+      },
+      "loginAfter": 200
+    },
+    {
+      "u": "xxxxxxxxxxxxxxxxxxxxx",
+      "len": 21,
+      "pwlen": 8,
+      "reg": 400,
+      "regBody": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "用户名需为 2～20 个字符",
+          "field": "username"
+        }
+      },
+      "loginAfter": 401
+    },
+    {
+      "u": "测试_Ab12zbm",
+      "len": 10,
+      "pwlen": 8,
+      "reg": 201,
+      "regBody": {
+        "user": {
+          "id": "20",
+          "username": "测试_Ab12zbm",
+          "chessRating": 1000,
+          "pokerBalance": 1000,
+          "chessStats": {
+            "wins": 0,
+            "losses": 0,
+            "draws": 0,
+            "total": 0
+          }
+        }
+      },
+      "loginAfter": 200
+    },
+    {
+      "u": "ab cd9wm",
+      "len": 8,
+      "pwlen": 8,
+      "reg": 400,
+      "regBody": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "用户名只能包含汉字、英文字母、数字和下划线",
+          "field": "username"
+        }
+      },
+      "loginAfter": 401
+    },
+    {
+      "u": "ab-cdgaa",
+      "len": 8,
+      "pwlen": 8,
+      "reg": 400,
+      "regBody": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "用户名只能包含汉字、英文字母、数字和下划线",
+          "field": "username"
+        }
+      },
+      "loginAfter": 401
+    },
+    {
+      "u": "ab@cd2f2",
+      "len": 8,
+      "pwlen": 8,
+      "reg": 400,
+      "regBody": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "用户名只能包含汉字、英文字母、数字和下划线",
+          "field": "username"
+        }
+      },
+      "loginAfter": 401
+    },
+    {
+      "u": "tk8fcegem4",
+      "len": 10,
+      "pwlen": 5,
+      "reg": 400,
+      "regBody": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "密码至少 6 个字符",
+          "field": "password"
+        }
+      },
+      "loginAfter": 401
+    },
+    {
+      "u": "t1wqz7f2w5",
+      "len": 10,
+      "pwlen": 6,
+      "reg": 201,
+      "regBody": {
+        "user": {
+          "id": "21",
+          "username": "t1wqz7f2w5",
+          "chessRating": 1000,
+          "pokerBalance": 1000,
+          "chessStats": {
+            "wins": 0,
+            "losses": 0,
+            "draws": 0,
+            "total": 0
+          }
+        }
+      },
+      "loginAfter": 200
+    }
+  ],
+  "uiBoundAlert": [
+    "用户名需为 2～20 个字符"
+  ]
+}

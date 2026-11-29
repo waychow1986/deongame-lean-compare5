@@ -1,0 +1,657 @@
+{
+  "count": 50,
+  "top": [
+    {
+      "rank": 1,
+      "username": "tlb62qq8000",
+      "chessRating": 900520
+    },
+    {
+      "rank": 2,
+      "username": "tlbkrc0ms01",
+      "chessRating": 900510
+    },
+    {
+      "rank": 3,
+      "username": "tlb9vac3x02",
+      "chessRating": 900500
+    },
+    {
+      "rank": 4,
+      "username": "tlbwjw5ng03",
+      "chessRating": 900490
+    },
+    {
+      "rank": 5,
+      "username": "tlbsarjzm04",
+      "chessRating": 900480
+    },
+    {
+      "rank": 6,
+      "username": "tlbf4m0d205",
+      "chessRating": 900470
+    },
+    {
+      "rank": 7,
+      "username": "tlb47ijyi06",
+      "chessRating": 900460
+    },
+    {
+      "rank": 8,
+      "username": "tlbdx589007",
+      "chessRating": 900450
+    },
+    {
+      "rank": 9,
+      "username": "tlb8e0vhe08",
+      "chessRating": 900440
+    },
+    {
+      "rank": 10,
+      "username": "tlb4gi6ve09",
+      "chessRating": 900430
+    },
+    {
+      "rank": 11,
+      "username": "tlbf9ecri10",
+      "chessRating": 900420
+    },
+    {
+      "rank": 11,
+      "username": "tlbi5bdt411",
+      "chessRating": 900420
+    },
+    {
+      "rank": 13,
+      "username": "tlb4eb2l912",
+      "chessRating": 900400
+    },
+    {
+      "rank": 14,
+      "username": "tlbiypnwp13",
+      "chessRating": 900390
+    }
+  ],
+  "last": [
+    {
+      "rank": 48,
+      "username": "tlb3hrwqc47",
+      "chessRating": 900050
+    },
+    {
+      "rank": 49,
+      "username": "tlbijzi3048",
+      "chessRating": 900040
+    },
+    {
+      "rank": 50,
+      "username": "tlbhf35ee49",
+      "chessRating": 900030
+    }
+  ],
+  "inTop": [
+    [
+      50,
+      900020,
+      false
+    ],
+    [
+      51,
+      900010,
+      false
+    ]
+  ],
+  "lowInTop": false,
+  "sorted": true,
+  "tie": [
+    {
+      "rank": 11,
+      "username": "tlbf9ecri10",
+      "chessRating": 900420
+    },
+    {
+      "rank": 11,
+      "username": "tlbi5bdt411",
+      "chessRating": 900420
+    }
+  ],
+  "uiRowsAnon": 51,
+  "uiFirstRows": [
+    "名次\t用户名\t积分",
+    "1\ttlb62qq8000\t900520",
+    "2\ttlbkrc0ms01\t900510",
+    "3\ttlb9vac3x02\t900500",
+    "4\ttlbwjw5ng03\t900490",
+    "5\ttlbsarjzm04\t900480",
+    "6\ttlbf4m0d205\t900470",
+    "7\ttlb47ijyi06\t900460",
+    "8\ttlbdx589007\t900450",
+    "9\ttlb8e0vhe08\t900440",
+    "10\ttlb4gi6ve09\t900430",
+    "11\ttlbf9ecri10\t900420",
+    "11\ttlbi5bdt411\t900420",
+    "13\ttlb4eb2l912\t900400"
+  ],
+  "uiRowsLogged": 51,
+  "me5": 900470,
+  "lb5": {
+    "rank": 6,
+    "username": "tlbf4m0d205",
+    "chessRating": 900470
+  },
+  "w_before": {
+    "rank": 50,
+    "username": "tlbhf35ee49",
+    "chessRating": 900030
+  },
+  "w_after": {
+    "rank": 49,
+    "username": "tlbhf35ee49",
+    "chessRating": 900040
+  },
+  "l_after": null,
+  "full": [
+    {
+      "rank": 1,
+      "username": "tlb62qq8000",
+      "chessRating": 900520
+    },
+    {
+      "rank": 2,
+      "username": "tlbkrc0ms01",
+      "chessRating": 900510
+    },
+    {
+      "rank": 3,
+      "username": "tlb9vac3x02",
+      "chessRating": 900500
+    },
+    {
+      "rank": 4,
+      "username": "tlbwjw5ng03",
+      "chessRating": 900490
+    },
+    {
+      "rank": 5,
+      "username": "tlbsarjzm04",
+      "chessRating": 900480
+    },
+    {
+      "rank": 6,
+      "username": "tlbf4m0d205",
+      "chessRating": 900470
+    },
+    {
+      "rank": 7,
+      "username": "tlb47ijyi06",
+      "chessRating": 900460
+    },
+    {
+      "rank": 8,
+      "username": "tlbdx589007",
+      "chessRating": 900450
+    },
+    {
+      "rank": 9,
+      "username": "tlb8e0vhe08",
+      "chessRating": 900440
+    },
+    {
+      "rank": 10,
+      "username": "tlb4gi6ve09",
+      "chessRating": 900430
+    },
+    {
+      "rank": 11,
+      "username": "tlbf9ecri10",
+      "chessRating": 900420
+    },
+    {
+      "rank": 11,
+      "username": "tlbi5bdt411",
+      "chessRating": 900420
+    },
+    {
+      "rank": 13,
+      "username": "tlb4eb2l912",
+      "chessRating": 900400
+    },
+    {
+      "rank": 14,
+      "username": "tlbiypnwp13",
+      "chessRating": 900390
+    },
+    {
+      "rank": 15,
+      "username": "tlbcds3lj14",
+      "chessRating": 900380
+    },
+    {
+      "rank": 16,
+      "username": "tlbkoyfuy15",
+      "chessRating": 900370
+    },
+    {
+      "rank": 17,
+      "username": "tlbdw26k416",
+      "chessRating": 900360
+    },
+    {
+      "rank": 18,
+      "username": "tlbng6mc217",
+      "chessRating": 900350
+    },
+    {
+      "rank": 19,
+      "username": "tlb0y1ct818",
+      "chessRating": 900340
+    },
+    {
+      "rank": 20,
+      "username": "tlb7jzbkz19",
+      "chessRating": 900330
+    },
+    {
+      "rank": 21,
+      "username": "tlbnqrhq620",
+      "chessRating": 900320
+    },
+    {
+      "rank": 22,
+      "username": "tlb1c78tp21",
+      "chessRating": 900310
+    },
+    {
+      "rank": 23,
+      "username": "tlbwjxccb22",
+      "chessRating": 900300
+    },
+    {
+      "rank": 24,
+      "username": "tlbrzaed223",
+      "chessRating": 900290
+    },
+    {
+      "rank": 25,
+      "username": "tlbolk10724",
+      "chessRating": 900280
+    },
+    {
+      "rank": 26,
+      "username": "tlbuwftvz25",
+      "chessRating": 900270
+    },
+    {
+      "rank": 27,
+      "username": "tlby4kyqq26",
+      "chessRating": 900260
+    },
+    {
+      "rank": 28,
+      "username": "tlbd32jxh27",
+      "chessRating": 900250
+    },
+    {
+      "rank": 29,
+      "username": "tlbufvrxz28",
+      "chessRating": 900240
+    },
+    {
+      "rank": 30,
+      "username": "tlbaovcoq29",
+      "chessRating": 900230
+    },
+    {
+      "rank": 31,
+      "username": "tlbov95v430",
+      "chessRating": 900220
+    },
+    {
+      "rank": 32,
+      "username": "tlbc3x48g31",
+      "chessRating": 900210
+    },
+    {
+      "rank": 33,
+      "username": "tlbfa41yz32",
+      "chessRating": 900200
+    },
+    {
+      "rank": 34,
+      "username": "tlbcjdrnx33",
+      "chessRating": 900190
+    },
+    {
+      "rank": 35,
+      "username": "tlbpthc3g34",
+      "chessRating": 900180
+    },
+    {
+      "rank": 36,
+      "username": "tlb7sx3gh35",
+      "chessRating": 900170
+    },
+    {
+      "rank": 37,
+      "username": "tlbkkku7336",
+      "chessRating": 900160
+    },
+    {
+      "rank": 38,
+      "username": "tlbxtdpd937",
+      "chessRating": 900150
+    },
+    {
+      "rank": 39,
+      "username": "tlb52lqvu38",
+      "chessRating": 900140
+    },
+    {
+      "rank": 40,
+      "username": "tlb811xph39",
+      "chessRating": 900130
+    },
+    {
+      "rank": 41,
+      "username": "tlb96ana340",
+      "chessRating": 900120
+    },
+    {
+      "rank": 42,
+      "username": "tlbfkji2v41",
+      "chessRating": 900110
+    },
+    {
+      "rank": 43,
+      "username": "tlbhx6j1l42",
+      "chessRating": 900100
+    },
+    {
+      "rank": 44,
+      "username": "tlbq4ok3a43",
+      "chessRating": 900090
+    },
+    {
+      "rank": 45,
+      "username": "tlb0o43t844",
+      "chessRating": 900080
+    },
+    {
+      "rank": 46,
+      "username": "tlbgisj0b45",
+      "chessRating": 900070
+    },
+    {
+      "rank": 47,
+      "username": "tlbzhh5n046",
+      "chessRating": 900060
+    },
+    {
+      "rank": 48,
+      "username": "tlb3hrwqc47",
+      "chessRating": 900050
+    },
+    {
+      "rank": 49,
+      "username": "tlbijzi3048",
+      "chessRating": 900040
+    },
+    {
+      "rank": 50,
+      "username": "tlbhf35ee49",
+      "chessRating": 900030
+    }
+  ],
+  "full2": [
+    {
+      "rank": 1,
+      "username": "tlb62qq8000",
+      "chessRating": 900520
+    },
+    {
+      "rank": 2,
+      "username": "tlbkrc0ms01",
+      "chessRating": 900510
+    },
+    {
+      "rank": 3,
+      "username": "tlb9vac3x02",
+      "chessRating": 900500
+    },
+    {
+      "rank": 4,
+      "username": "tlbwjw5ng03",
+      "chessRating": 900490
+    },
+    {
+      "rank": 5,
+      "username": "tlbsarjzm04",
+      "chessRating": 900480
+    },
+    {
+      "rank": 6,
+      "username": "tlbf4m0d205",
+      "chessRating": 900470
+    },
+    {
+      "rank": 7,
+      "username": "tlb47ijyi06",
+      "chessRating": 900460
+    },
+    {
+      "rank": 8,
+      "username": "tlbdx589007",
+      "chessRating": 900450
+    },
+    {
+      "rank": 9,
+      "username": "tlb8e0vhe08",
+      "chessRating": 900440
+    },
+    {
+      "rank": 10,
+      "username": "tlb4gi6ve09",
+      "chessRating": 900430
+    },
+    {
+      "rank": 11,
+      "username": "tlbf9ecri10",
+      "chessRating": 900420
+    },
+    {
+      "rank": 11,
+      "username": "tlbi5bdt411",
+      "chessRating": 900420
+    },
+    {
+      "rank": 13,
+      "username": "tlb4eb2l912",
+      "chessRating": 900400
+    },
+    {
+      "rank": 14,
+      "username": "tlbiypnwp13",
+      "chessRating": 900390
+    },
+    {
+      "rank": 15,
+      "username": "tlbcds3lj14",
+      "chessRating": 900380
+    },
+    {
+      "rank": 16,
+      "username": "tlbkoyfuy15",
+      "chessRating": 900370
+    },
+    {
+      "rank": 17,
+      "username": "tlbdw26k416",
+      "chessRating": 900360
+    },
+    {
+      "rank": 18,
+      "username": "tlbng6mc217",
+      "chessRating": 900350
+    },
+    {
+      "rank": 19,
+      "username": "tlb0y1ct818",
+      "chessRating": 900340
+    },
+    {
+      "rank": 20,
+      "username": "tlb7jzbkz19",
+      "chessRating": 900330
+    },
+    {
+      "rank": 21,
+      "username": "tlbnqrhq620",
+      "chessRating": 900320
+    },
+    {
+      "rank": 22,
+      "username": "tlb1c78tp21",
+      "chessRating": 900310
+    },
+    {
+      "rank": 23,
+      "username": "tlbwjxccb22",
+      "chessRating": 900300
+    },
+    {
+      "rank": 24,
+      "username": "tlbrzaed223",
+      "chessRating": 900290
+    },
+    {
+      "rank": 25,
+      "username": "tlbolk10724",
+      "chessRating": 900280
+    },
+    {
+      "rank": 26,
+      "username": "tlbuwftvz25",
+      "chessRating": 900270
+    },
+    {
+      "rank": 27,
+      "username": "tlby4kyqq26",
+      "chessRating": 900260
+    },
+    {
+      "rank": 28,
+      "username": "tlbd32jxh27",
+      "chessRating": 900250
+    },
+    {
+      "rank": 29,
+      "username": "tlbufvrxz28",
+      "chessRating": 900240
+    },
+    {
+      "rank": 30,
+      "username": "tlbaovcoq29",
+      "chessRating": 900230
+    },
+    {
+      "rank": 31,
+      "username": "tlbov95v430",
+      "chessRating": 900220
+    },
+    {
+      "rank": 32,
+      "username": "tlbc3x48g31",
+      "chessRating": 900210
+    },
+    {
+      "rank": 33,
+      "username": "tlbfa41yz32",
+      "chessRating": 900200
+    },
+    {
+      "rank": 34,
+      "username": "tlbcjdrnx33",
+      "chessRating": 900190
+    },
+    {
+      "rank": 35,
+      "username": "tlbpthc3g34",
+      "chessRating": 900180
+    },
+    {
+      "rank": 36,
+      "username": "tlb7sx3gh35",
+      "chessRating": 900170
+    },
+    {
+      "rank": 37,
+      "username": "tlbkkku7336",
+      "chessRating": 900160
+    },
+    {
+      "rank": 38,
+      "username": "tlbxtdpd937",
+      "chessRating": 900150
+    },
+    {
+      "rank": 39,
+      "username": "tlb52lqvu38",
+      "chessRating": 900140
+    },
+    {
+      "rank": 40,
+      "username": "tlb811xph39",
+      "chessRating": 900130
+    },
+    {
+      "rank": 41,
+      "username": "tlb96ana340",
+      "chessRating": 900120
+    },
+    {
+      "rank": 42,
+      "username": "tlbfkji2v41",
+      "chessRating": 900110
+    },
+    {
+      "rank": 43,
+      "username": "tlbhx6j1l42",
+      "chessRating": 900100
+    },
+    {
+      "rank": 44,
+      "username": "tlbq4ok3a43",
+      "chessRating": 900090
+    },
+    {
+      "rank": 45,
+      "username": "tlb0o43t844",
+      "chessRating": 900080
+    },
+    {
+      "rank": 46,
+      "username": "tlbgisj0b45",
+      "chessRating": 900070
+    },
+    {
+      "rank": 47,
+      "username": "tlbzhh5n046",
+      "chessRating": 900060
+    },
+    {
+      "rank": 48,
+      "username": "tlb3hrwqc47",
+      "chessRating": 900050
+    },
+    {
+      "rank": 49,
+      "username": "tlbhf35ee49",
+      "chessRating": 900040
+    },
+    {
+      "rank": 49,
+      "username": "tlbijzi3048",
+      "chessRating": 900040
+    }
+  ]
+}

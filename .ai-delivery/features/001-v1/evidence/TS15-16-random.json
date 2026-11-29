@@ -1,0 +1,319 @@
+{
+  "types": [
+    "elephant",
+    "soldier",
+    "soldier",
+    "horse",
+    "soldier",
+    "horse",
+    "soldier",
+    "chariot",
+    "advisor",
+    "elephant",
+    "chariot",
+    "horse",
+    "soldier",
+    "horse",
+    "elephant",
+    "chariot",
+    "chariot",
+    "horse",
+    "cannon",
+    "soldier"
+  ],
+  "layoutOk": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "distinct": [
+    "elephant",
+    "soldier",
+    "horse",
+    "chariot",
+    "advisor",
+    "cannon"
+  ],
+  "reveals": {
+    "red": [
+      "soldier",
+      "chariot",
+      "elephant"
+    ],
+    "black": [
+      "soldier",
+      "elephant",
+      "cannon"
+    ]
+  },
+  "moveErr": [
+    [
+      "red",
+      [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "这步棋会让己方将帅被将军或照面"
+        }
+      }
+    ],
+    [
+      "black",
+      [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "还没轮到你走棋"
+        }
+      }
+    ],
+    [
+      "red",
+      [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "这步棋会让己方将帅被将军或照面"
+        }
+      }
+    ],
+    [
+      "black",
+      [
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "还没轮到你走棋"
+        }
+      }
+    ],
+    [
+      "red",
+      [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "这步棋会让己方将帅被将军或照面"
+        }
+      }
+    ],
+    [
+      "black",
+      [
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "还没轮到你走棋"
+        }
+      }
+    ],
+    [
+      "red",
+      [
+        [
+          7,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "这步棋会让己方将帅被将军或照面"
+        }
+      }
+    ],
+    [
+      "black",
+      [
+        [
+          7,
+          9
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "还没轮到你走棋"
+        }
+      }
+    ],
+    [
+      "red",
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "这步棋会让己方将帅被将军或照面"
+        }
+      }
+    ],
+    [
+      "black",
+      [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "还没轮到你走棋"
+        }
+      }
+    ],
+    [
+      "red",
+      [
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "这步棋会让己方将帅被将军或照面"
+        }
+      }
+    ],
+    [
+      "black",
+      [
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      {
+        "error": {
+          "code": "ILLEGAL_ACTION",
+          "message": "还没轮到你走棋"
+        }
+      }
+    ]
+  ],
+  "cnt": {
+    "red": {
+      "soldier": 1,
+      "chariot": 1,
+      "elephant": 1
+    },
+    "black": {
+      "soldier": 1,
+      "elephant": 1,
+      "cannon": 1
+    }
+  },
+  "withinLimits": true,
+  "board": [
+    "red:king",
+    "red:soldier",
+    "red:chariot",
+    "red:elephant",
+    "black:soldier",
+    "black:elephant",
+    "black:cannon",
+    "black:king"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "toActAtStart": 0,
+  "disconnect_ms": 10064,
+  "uiSeat0": "tg3i2iz94f\nD\n余额\n1,010\n本手投入\n0\n已断线\n行动中",
+  "uiMembers": "tg3i2iz94f\n已断线\ntodbelin5k（我）\nttqjccmzxy\n已断线",
+  "after30s": {
+    "toAct": 0,
+    "phase": "preflop",
+    "x": {
+      "kind": "human",
+      "username": "tg3i2iz94f",
+      "balance": 1010,
+      "connected": false,
+      "leavingAfterHand": false,
+      "inHand": true,
+      "folded": false,
+      "allIn": false,
+      "committedThisHand": 0,
+      "committedThisStreet": 0,
+      "holeCards": null
+    }
+  },
+  "yLeave": 204,
+  "afterYLeave": {
+    "seat1": null,
+    "toAct": 0,
+    "phase": "preflop"
+  },
+  "d_url": "https://cand-23e1c0ed4a71.eastus2.cloudapp.azure.com/rooms/ba03raf5n8",
+  "d": {
+    "toAct": 0,
+    "mySeat": 0,
+    "opts": true,
+    "phase": "preflop"
+  },
+  "d_act": 200,
+  "hand2": {
+    "deltas": [
+      {
+        "seat": 0,
+        "username": "tg3i2iz94f",
+        "kind": "human",
+        "delta": 30
+      },
+      {
+        "seat": null,
+        "username": "todbelin5k",
+        "kind": "human",
+        "delta": -10
+      },
+      {
+        "seat": 2,
+        "username": "ttqjccmzxy",
+        "kind": "human",
+        "delta": -20
+      }
+    ],
+    "sum": 0,
+    "Ybal": [
+      990,
+      980
+    ]
+  },
+  "e_hand3": {
+    "toAct": 2,
+    "xInHand": true
+  }
+}
